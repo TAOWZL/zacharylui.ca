@@ -43,9 +43,9 @@ export default function YinYangClipPage() {
       <section className="offer-card-paper mt-10">
         <h2 className="font-display text-3xl font-semibold text-charcoal-950">The full class is in the members&apos; folder</h2>
         <p className="mt-3 text-lg leading-relaxed text-charcoal-950">
-          Each unit is one class in three layers: the exam layer, cited to Maciocia, Kim&apos;s Handbook of Oriental
-          Medicine and the other books you&apos;d study for the Pan-Canadian boards; the qigong layer; and the magick layer.
-          The first week of December brings the thirteen ghost points.
+          Each class maps a state from the classical sources, then trains it as a practice you can call up on purpose.
+          Every class is also cut into short chunks, so you can go straight to the part you need. December 14 opens a meta
+          map of the mudras, worked through Spleen qi deficiency and Kūn (坤), the Earth seal.
         </p>
         <p className="mt-3 text-lg leading-relaxed text-charcoal-950">
           $75 a month + tax. Cancel anytime and you keep access to the end of your month.

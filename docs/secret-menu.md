@@ -30,7 +30,7 @@ From the palm seal video: Sun Simiao's ghost road seal, mapped on the hand, with
 
 The paid room, built on the Index. One recorded class a month, and each one trains a working. You learn to walk a point name as a place, feel it on your own channel, and work it.
 
-December 14 opens the map, the base every working stands on. The class takes a point name apart character by character, so you can find the place it names.
+December 14 opens a meta map of the mudras. A member asked for Spleen qi deficiency, so that's the worked example, run through Kūn (坤), the Earth seal.
 
 Each class closes with a short self-check against the sources, so you can see where you are.
 
@@ -40,7 +40,7 @@ Questions work the same way. One a week, by DM or email, and you get a voice mem
 
 Each class trains a practice. No specific results are promised.
 
-Every class is recorded and yours while you stay subscribed, back to the first one. Every monograph after garlic is members only. The next monograph is Salt (鹽).
+Every class is recorded, about an hour, and also cut into short chunks so you can go straight to the part you need. Audio versions are on the way. Every class is yours while you stay subscribed, back to the first one. Every monograph after garlic is members only. The next monograph is Salt (鹽).
 
 In the library now: Which Side of the Hill Are You On?, yin and yang before the textbook, and Ghost Road 01, The Ghost Under Your Nose, with the primer. [See the full library →](/membership)
 
