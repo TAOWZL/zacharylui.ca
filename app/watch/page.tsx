@@ -57,6 +57,18 @@ const GROUPS: { name: string; videos: Row[] }[] = [
   }
 ];
 
+// Short reels on Instagram. Plain links (no embed scripts) so search engines can find and index them.
+const REELS: { code: string; title: string }[] = [
+  { code: "DgMfAQtJ1f5", title: "Sun Simiao's thirteen ghost points and the Tang Imperial Medical Office" },
+  { code: "DgLg5ugSDEs", title: "Ghost Cave: the ghost point in your palm (Laogong, PC-8)" },
+  { code: "DgQLuiZMyGJ", title: "The Su Wen's court of officials, chapter 8" },
+  { code: "Dga741ct9ev", title: "Hand seals (shouyin) in the Tang medical office" },
+  { code: "Dgc1LvzAjKv", title: "The eight trigram seals and the Shuo Gua" },
+  { code: "DgfcVnkS7mm", title: "The Heaven seal: the trigram Qian, dryness and the lungs" },
+  { code: "Dgh-lOjyiDx", title: "The Lake seal: joy, metal and the po" },
+  { code: "DgJMrehtbMG", title: "Zusanli, ST-36: what the name tells you" }
+];
+
 const JSON_LD = {
   "@context": "https://schema.org",
   "@type": "ItemList",
@@ -101,6 +113,22 @@ export default function WatchPage() {
           </div>
         </section>
       ))}
+
+      <section id="instagram" className="mt-12 scroll-mt-6">
+        <h2 className="heading-2">Short reels on Instagram</h2>
+        <ul className="mt-6 grid gap-3 text-lg leading-relaxed sm:grid-cols-2">
+          {REELS.map((r) => (
+            <li key={r.code}>
+              <a href={`https://www.instagram.com/reel/${r.code}/`} className="text-cream-200 underline decoration-cinnabar-400/70 underline-offset-4 hover:text-cream-50">
+                {r.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4 text-lg text-zinc-300">
+          More on <a href="https://www.instagram.com/thezacharylui/" className="text-cream-200 underline decoration-cinnabar-400/70 underline-offset-4">@thezacharylui</a>.
+        </p>
+      </section>
 
       <section className="offer-card-paper mt-16">
         <h2 className="font-display text-3xl font-semibold text-charcoal-950">Work it with me</h2>
