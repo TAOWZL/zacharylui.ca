@@ -109,5 +109,33 @@ export default async function DocPage({ params }: PageProps) {
   if (slug.toLowerCase() !== doc.slug.toLowerCase()) {
     return <RedirectTo href={`/${doc.slug}/`} label={doc.data.title ?? "Continue"} />;
   }
-  return <MarkdownPage doc={doc} />;
+  // Lane Z pages carry an Article tied to the homepage Person, so AI and search engines
+  // credit each chapter and lesson to the same Zachary Lui. Clinic and noindex pages carry none.
+  const path = `/${doc.slug}`;
+  const isLegal = /(^|\/)(terms|course-terms|privacy)$/.test(doc.slug);
+  const showSchema = isLaneZPath(path) && !doc.data.noindex && !isLegal;
+  const rawDate = doc.data.date as unknown;
+  const datePublished =
+    rawDate instanceof Date ? rawDate.toISOString().slice(0, 10) : rawDate ? String(rawDate) : undefined;
+  const articleLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: doc.data.title ?? "Zachary Lui",
+    description: inferDescription(doc),
+    url: `https://zacharylui.ca${path}/`,
+    mainEntityOfPage: `https://zacharylui.ca${path}/`,
+    ...(datePublished ? { datePublished } : {}),
+    inLanguage: "en",
+    author: { "@type": "Person", "@id": "https://zacharylui.ca/#person", name: "Zachary Lui", url: "https://zacharylui.ca/" },
+    publisher: { "@id": "https://zacharylui.ca/#person" },
+    isPartOf: { "@id": "https://zacharylui.ca/#website" }
+  };
+  return (
+    <>
+      {showSchema ? (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
+      ) : null}
+      <MarkdownPage doc={doc} />
+    </>
+  );
 }

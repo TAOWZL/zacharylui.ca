@@ -183,7 +183,7 @@ export default function HomePage() {
                   className="h-10 w-10 shrink-0 rounded-md border border-charcoal-800 object-cover opacity-90 transition group-hover:opacity-100 sm:h-[4.5rem] sm:w-[4.5rem]"
                 />
                 <span className="min-w-0">
-                  <span className="display block text-[0.95rem] leading-snug sm:text-lg">{f.show}</span>
+                  <span className="display block text-base leading-snug sm:text-lg">{f.show}</span>
                   <span className="mt-1 hidden text-zinc-300 sm:block">{f.title}</span>
                 </span>
                 </span>
@@ -191,7 +191,7 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-[0.95rem] text-zinc-300">
+        <p className="mt-4 text-base text-zinc-300">
           <span className="kicker mr-3 whitespace-nowrap">Cited in</span>
           Benebell Wen,{" "}
           <a href="https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/" rel="noopener">
@@ -203,7 +203,7 @@ export default function HomePage() {
           </a>
           , on qigong (2020).
         </p>
-        <p className="mt-2 text-[0.95rem] leading-relaxed text-zinc-300">
+        <p className="mt-2 text-base leading-relaxed text-zinc-300">
           <span className="kicker mr-3 whitespace-nowrap">Taught at</span>
           {TAUGHT_AT.map((v, i) => (
             <span key={v}>
