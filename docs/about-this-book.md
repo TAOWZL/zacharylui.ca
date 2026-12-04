@@ -43,9 +43,9 @@ Reading the book does not create a practitioner-patient relationship of any kind
 
 I work across more than one tradition, and they do not share a door.
 
-**Acupuncture and Chinese medicine** is regulated work, done under my registration, with its own intake, its own records, and its own standards.
+**Acupuncture** is regulated health care, practised at the clinic, with its own intake, its own records, and its own standards.
 
-**Ritual, divination and cultivation work** is not health care, is not provided under that registration, and is not offered as treatment for anything. It has its own intake and its own consent, it is never billed as acupuncture, and it is never part of a course of acupuncture care.
+**Ritual, divination and cultivation work** is not health care and is not offered as treatment for anything. It has its own intake and its own consent, it is never billed as acupuncture, and it is never part of a course of acupuncture care.
 
 **Teaching and writing**, including this book, is neither of those.
 
@@ -67,9 +67,9 @@ Apprenticed to my teachers since 2008, beginning with three years under a Nanjin
 
 Continuing study beyond the core curriculum in classical Chinese medicine, including advanced needling technique studied with the late Professor Jin Zhang, a UNESCO-recognized representative of the Traditional Chinese Acupuncture Intangible Cultural Heritage of Humanity.
 
-**Master of Medical Qigong. A non-clinical designation, separate from my R.Ac registration.** It is not a medical qualification. It is not on my acupuncture registration and it confers nothing inside the regulated door.
+**Master of Medical Qigong.** A non-clinical designation. It is not a medical qualification, and it confers nothing inside the regulated door.
 
-**Mao Shan Shangqing (茅山上清) transmission.** A Daoist lineage transmission, received privately. Religious and cultivational, not clinical. It diagnoses nothing, treats nothing, and decides nothing inside my acupuncture practice.
+**Mao Shan Shangqing (茅山上清) transmission.** A Daoist lineage transmission, received privately. Religious and cultivational, not clinical. It diagnoses nothing, treats nothing, and decides nothing inside the regulated door.
 
 And I date my own lineage the same way this book dates everybody else's. The TCM training is a post-1950s curriculum and I say so throughout, including where it disagrees with me. The qigong and the transmission are living lines that carry their own claims about their own age, and I make no historical claim for either one beyond what I can put in front of you.
 
