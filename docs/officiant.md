@@ -48,7 +48,7 @@ A $200 + HST urgency surcharge applies to brief or custom ceremonies booked for 
 
 ## Booking
 
-Email **admin@wujixuan.org** with:
+Email **zac@zacharylui.ca** with:
 
 - Names of both partners
 - Preferred date and time, with one or two alternatives

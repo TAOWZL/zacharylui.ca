@@ -32,15 +32,6 @@ type Offer = {
   primary?: boolean;
 };
 
-const JSON_LD = {
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  name: "Zachary Lui",
-  url: "https://zacharylui.ca",
-  description: DESCRIPTION,
-  areaServed: "Worldwide"
-};
-
 const OFFERS: Offer[] = [
   {
     kicker: "Membership",
@@ -81,7 +72,6 @@ const TAUGHT_AT = [
   "Toronto and Hamilton Pagan Pride"
 ];
 
-
 // Lane Z appearances only, four max so the section stays light. Clinic press stays on /press.
 // Cover art loads from Apple Podcasts' artwork CDN (160px squares).
 const art = (path: string) => `https://is1-ssl.mzstatic.com/image/thumb/${path}/160x160bb.jpg`;
@@ -111,6 +101,50 @@ const FEATURED = [
     img: art("Podcasts123/v4/d0/bb/4d/d0bb4d3d-1c6f-6d7f-9b2c-86852da64667/mza_8988145111910738095.jpg")
   }
 ];
+
+// One Person entity for AI and search engines to attach the podcasts and channels to.
+// Lane Z rules: lineage, not licence. No clinic name, address, R.Ac or clinic URLs here.
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://zacharylui.ca/#person",
+      name: "Zachary Lui",
+      alternateName: "Zac Lui",
+      url: "https://zacharylui.ca/",
+      image: "https://zacharylui.ca/images/og-magick.jpg",
+      description:
+        "Wu shaman and Daoist priest of the Mao Shan Shangqing transmission, and a Tangmi practitioner. Teaches Chinese medicine as magick.",
+      homeLocation: { "@type": "Place", name: "Toronto, Ontario, Canada" },
+      knowsAbout: [
+        "Chinese medicine as magick",
+        "Daoist ritual",
+        "Mao Shan Shangqing Daoism",
+        "Chinese esoteric Buddhism (Tangmi)",
+        "Wu shamanism",
+        "Divination",
+        "Qigong"
+      ],
+      sameAs: ["https://www.youtube.com/@thezacharylui", "https://www.instagram.com/thezacharylui/"],
+      // Guest episodes, plus the show he co-hosts.
+      subjectOf: FEATURED.map((f) =>
+        f.title.startsWith("Co-host")
+          ? { "@type": "PodcastSeries", name: f.show, url: f.href }
+          : { "@type": "PodcastEpisode", name: f.title, url: f.href, partOfSeries: { "@type": "PodcastSeries", name: f.show } }
+      )
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://zacharylui.ca/#website",
+      url: "https://zacharylui.ca/",
+      name: "Zachary Lui",
+      description: DESCRIPTION,
+      publisher: { "@id": "https://zacharylui.ca/#person" },
+      inLanguage: "en"
+    }
+  ]
+};
 
 export default function HomePage() {
   return (

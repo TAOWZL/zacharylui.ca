@@ -1,4 +1,5 @@
 ---
+redirect: https://wujixuan.ca/acupuncture
 title: Acupuncture in Riverdale Toronto | Zachary Lui, R.Ac
 description: Registered acupuncture care with Zachary Lui, R.Ac, at Wuji Xuan Life Wellness in Riverdale, Toronto.
 cover: /images/hero-acupuncture.jpg

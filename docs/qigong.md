@@ -1,4 +1,5 @@
 ---
+redirect: https://torontoqigong.ca/
 title: Qigong / Neigong Coaching | Zachary Lui, Toronto
 description: Private qigong and neigong coaching with Zachary Lui in Riverdale, Toronto.
 ---

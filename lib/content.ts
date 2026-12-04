@@ -17,6 +17,8 @@ export type Frontmatter = {
   date?: string;
   showNewsletter?: boolean;
   noindex?: boolean;
+  // Clinic pages: forward to this URL on the clinic sites and stay out of search.
+  redirect?: string;
   // Writing index: pieces in a series group under it, ordered by part.
   series?: string;
   part?: number;

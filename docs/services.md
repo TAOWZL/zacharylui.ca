@@ -1,4 +1,5 @@
 ---
+redirect: https://wujixuan.ca/
 title: Services and Fees | Zachary Lui
 description: Services and fees for acupuncture, Tui Na, Reiki, qigong instruction, divination, and ritual work with Zachary Lui in Toronto.
 permalink: services

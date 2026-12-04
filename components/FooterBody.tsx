@@ -26,8 +26,7 @@ const LANE_Z_LINKS: [string, string][] = [
   ["/ritual", "Commissioned Ritual"],
   ["/speaking", "Speaking"],
   ["/watch", "Watch"],
-  ["/writing", "Writing"],
-  ["/in-person", "In person, Toronto"]
+  ["/writing", "Writing"]
 ];
 
 export function FooterNav() {

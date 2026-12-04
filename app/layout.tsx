@@ -12,17 +12,21 @@ import { FooterNav, FooterDisclaimer } from "@/components/FooterBody";
 // Cookie-free page counts (GoatCounter). Set the site code to switch it on; empty means off.
 const GOATCOUNTER_CODE = "";
 
+// Fallback for any page that sets no description of its own.
+const SITE_DESCRIPTION =
+  "Zachary Lui teaches Chinese medicine as magick, with every operation traced to named sources. Wu shaman and Daoist priest by transmission, based in Toronto.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default: "Zachary Lui",
     template: "%s | Zachary Lui"
   },
-  description: "Zachary Lui, Toronto.",
+  description: SITE_DESCRIPTION,
   openGraph: {
     type: "website",
     title: "Zachary Lui",
-    description: "Zachary Lui, Toronto.",
+    description: SITE_DESCRIPTION,
     url: siteConfig.url,
     images: ["/images/og-plain.jpg"]
   },
