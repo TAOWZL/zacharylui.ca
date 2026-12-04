@@ -63,6 +63,6 @@ Benebell Wen names me in her 2026 essay [Are Asian Folk Traditions "Pagan"?](htt
 
 Every commission starts with a Divination Coaching session, 60 minutes, on Zoom or in person in Toronto, $175 CAD + tax.
 
-[Book a Divination Coaching session →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
+[Book a Divination Coaching session →](https://buy.stripe.com/3cI6oGaz4a8z3b05ux3Nm0H)
 
 If you have already had a reading and want to talk about commissioned work, email [zac@zacharylui.ca](mailto:zac@zacharylui.ca).

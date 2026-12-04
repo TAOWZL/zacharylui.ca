@@ -18,7 +18,7 @@ This is for decisions where being wrong has consequences. Divination is used her
 
 60 minutes on Zoom or in person in Toronto. \$175 CAD + tax.
 
-[Book a Divination Coaching session →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
+[Book a Divination Coaching session →](https://buy.stripe.com/3cI6oGaz4a8z3b05ux3Nm0H)
 
 [Or book Mahjong Wealth Divination →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/57)
 
@@ -83,7 +83,7 @@ This work includes tarot readings, Mahjong-based divination, and mediumship. Ses
 
 If you need to see the situation clearly before acting: 60 minutes, on Zoom or in person in Toronto, your choice. $175 CAD + tax. Pick your time on the calendar when you book. Sessions run in Eastern time, and online sessions get a Zoom link by email.
 
-[Book a Divination Coaching session](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
+[Book a Divination Coaching session](https://buy.stripe.com/3cI6oGaz4a8z3b05ux3Nm0H)
 
 [Or book Mahjong Wealth Divination](https://wujixuan.janeapp.com/#/staff_member/1/treatment/57)
 

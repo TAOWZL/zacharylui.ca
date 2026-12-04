@@ -56,7 +56,7 @@ Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout 
 
 Bring a decision to a reading: Mahjong tiles or tarot, read with mediumship, 60 minutes on Zoom. \$175 CAD + tax.
 
-[Book Divination Coaching →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
+[Book Divination Coaching →](https://buy.stripe.com/3cI6oGaz4a8z3b05ux3Nm0H)
 
 ## The lessons
 
