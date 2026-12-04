@@ -1,4 +1,5 @@
 ---
+redirect: https://wujixuan.ca/zachary-lui
 title: About | Zachary Lui
 description: Zachary Lui is a Toronto practitioner working across classical Chinese medicine, qigong, Reiki, and ritual traditions. Registered Acupuncturist, TCM faculty, and returning member of the Traditional Chinese Medicine Ontario board.
 ---

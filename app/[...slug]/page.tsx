@@ -5,6 +5,11 @@ import { getAllDocs, getDocBySlug, inferDescription } from "@/lib/content";
 import { isLaneZPath } from "@/lib/laneZ";
 import RedirectTo from "@/components/RedirectTo";
 
+// Name of the site a clinic page forwards to.
+function redirectName(url: string): string {
+  return url.includes("torontoqigong.ca") ? "Toronto Qigong" : "Wuji Xuan Life Wellness";
+}
+
 type PageProps = {
   params: Promise<{ slug: string[] }>;
 };
@@ -45,6 +50,15 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const slug = slugParts.join("/");
   const doc = getDocBySlug(slug);
   if (!doc) return {};
+  // Clinic pages forward to the clinic sites (frontmatter `redirect:`), point their
+  // canonical there and stay out of search and the sitemap.
+  if (doc.data.redirect) {
+    return {
+      title: { absolute: redirectName(doc.data.redirect) },
+      robots: { index: false, follow: true },
+      alternates: { canonical: doc.data.redirect }
+    };
+  }
   // Old or duplicate URLs forward to the one live page and stay out of search.
   if (slug.toLowerCase() !== doc.slug.toLowerCase()) {
     return { robots: { index: false, follow: true }, alternates: { canonical: `/${doc.slug}` } };
@@ -89,6 +103,9 @@ export default async function DocPage({ params }: PageProps) {
   const slug = slugParts.join("/");
   const doc = getDocBySlug(slug);
   if (!doc) notFound();
+  if (doc.data.redirect) {
+    return <RedirectTo href={doc.data.redirect} label={`Continue to ${redirectName(doc.data.redirect)}`} />;
+  }
   if (slug.toLowerCase() !== doc.slug.toLowerCase()) {
     return <RedirectTo href={`/${doc.slug}/`} label={doc.data.title ?? "Continue"} />;
   }

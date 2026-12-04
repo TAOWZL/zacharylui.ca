@@ -1,4 +1,5 @@
 ---
+redirect: https://wujixuan.ca/reiki-toronto
 title: Reiki | Zachary Lui, Toronto
 description: Reiki sessions with Zachary Lui, Usui Reiki Master Teacher, at Wuji Xuan Life Wellness in Riverdale, Toronto.
 cover: /images/hero-reiki.jpg

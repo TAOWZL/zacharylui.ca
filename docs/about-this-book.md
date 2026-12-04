@@ -73,7 +73,7 @@ Continuing study beyond the core curriculum in classical Chinese medicine, inclu
 
 And I date my own lineage the same way this book dates everybody else's. The TCM training is a post-1950s curriculum and I say so throughout, including where it disagrees with me. The qigong and the transmission are living lines that carry their own claims about their own age, and I make no historical claim for either one beyond what I can put in front of you.
 
-More at [About](https://zacharylui.ca/about).
+More at [zacharylui.ca](https://zacharylui.ca/).
 
 ## On the sources
 
