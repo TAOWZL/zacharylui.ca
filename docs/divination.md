@@ -1,16 +1,18 @@
 ---
-title: "Mahjong Readings with Zachary Lui"
-description: "Private mahjong readings on Zoom with Zachary Lui, Wu and Daoist priest by transmission (Mao Shan Shangqing). 60 minutes, $175 CAD plus tax, paid when you book."
+title: "Mahjong Divination with Zachary Lui"
+description: "Mahjong divination with Zachary Lui, Wu and Daoist priest by transmission (Mao Shan Shangqing). Online or in person in Toronto, 60 minutes, $175 CAD plus tax, paid when you book."
 permalink: /divination
 draft: false
 ogImage: /images/og-divination.jpg
 ---
 
-# Mahjong readings with Zachary Lui
+# Mahjong Divination with Zachary Lui
 
 A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
 
-[Book a reading →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+[Book online →](https://buy.stripe.com/3cI6oGaz4a8z3b05ux3Nm0H)
+
+[Or book in person in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 ![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/zac-divination-reading.jpg)
 
@@ -22,9 +24,9 @@ Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune
 
 ## How a reading runs
 
-1. You book and pay. The intake asks for your question, and your birth date, time and place if you have them.
+1. You pay, then pick your time. The intake asks for your question, and your birth date, time and place if you have them.
 2. I sit with your question before we meet.
-3. We meet on Zoom for 60 minutes. I draw the tiles and read them in front of you, and I tell you why each one says what it says.
+3. We meet for 60 minutes, by video call or in person in Toronto. I draw the tiles and read them in front of you, and I tell you why each one says what it says.
 4. You leave with one thing to do, taken from the operations I teach: a talisman, a banishing, or spirit work, depending on what the tiles show.
 5. Bring a notebook. Readings aren't recorded and I don't send notes afterwards.
 
@@ -54,7 +56,9 @@ Your intake details are used only to prepare your reading and are kept for 12 mo
 
 Sold by Wuji Xuan Life Wellness Ltd., 255 Broadview Ave, Toronto, Ontario M4M 2G6. Questions: zac@zacharylui.ca. Your card statement will show WUJI XUAN LIFE.
 
-[Book a reading](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+[Book online](https://buy.stripe.com/3cI6oGaz4a8z3b05ux3Nm0H)
+
+[Or book in person in Toronto](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 Want the hour spent on your practice itself: energy work, correspondences, herbal magick? That is [Private Coaching →](/coaching)
 

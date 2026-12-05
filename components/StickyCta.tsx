@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 // Phone-only bar that keeps the one action in reach while people read a long sales page.
 const ACTIONS: Record<string, { label: string; href: string }> = {
   "/membership": { label: "Join The Secret Menu", href: "/join" },
-  "/divination": { label: "Book a reading", href: "https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" },
+  "/divination": { label: "Book a reading", href: "https://buy.stripe.com/3cI6oGaz4a8z3b05ux3Nm0H" },
   "/coaching": { label: "Book a session", href: "https://buy.stripe.com/3cI6oGdLggwXcLA2il3Nm0B" }
 };
 
