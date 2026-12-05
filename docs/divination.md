@@ -1,18 +1,16 @@
 ---
 title: "Mahjong Readings with Zachary Lui"
-description: "Private mahjong readings on Zoom with Zachary Lui, Wu and Daoist priest by transmission (Mao Shan Shangqing). 60 minutes, $175 CAD plus tax, four readings a month."
+description: "Private mahjong readings on Zoom with Zachary Lui, Wu and Daoist priest by transmission (Mao Shan Shangqing). 60 minutes, $175 CAD plus tax, paid when you book."
 permalink: /divination
 draft: false
 ogImage: /images/og-divination.jpg
 ---
 
-**Now booking: January 2027. Four readings a month.**
-
 # Mahjong readings with Zachary Lui
 
 A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
 
-[Book a January reading →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+[Book a reading →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 ![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/zac-divination-reading.jpg)
 
@@ -50,13 +48,13 @@ A reading is spiritual guidance. It is not medical, psychological, legal or fina
 * If I have to move or cancel your reading, or a technical fault on my side stops it, you choose a new date or a full refund.
 * Not recorded.
 
-Four readings open each month, and only the next month opens at a time. Secret Menu members see each month 48 hours before anyone else.
+Readings fit around my teaching and ritual work, so openings vary week to week. If none suit you, check back or write to zac@zacharylui.ca.
 
 Your intake details are used only to prepare your reading and are kept for 12 months. Write to zac@zacharylui.ca to see or delete them.
 
 Sold by Wuji Xuan Life Wellness Ltd., 255 Broadview Ave, Toronto, Ontario M4M 2G6. Questions: zac@zacharylui.ca. Your card statement will show WUJI XUAN LIFE.
 
-[Book a January reading](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+[Book a reading](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 Want the hour spent on your practice itself: energy work, correspondences, herbal magick? That is [Private Coaching →](/coaching)
 
