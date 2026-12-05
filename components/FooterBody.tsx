@@ -21,7 +21,7 @@ const DEFAULT_LINKS: [string, string][] = [
 const LANE_Z_LINKS: [string, string][] = [
   ["/free-index", "The Free Index"],
   ["/membership", "The Secret Menu"],
-  ["/divination", "Mahjong Readings"],
+  ["/divination", "Mahjong Divination"],
   ["/coaching", "Private Coaching"],
   ["/ritual", "Commissioned Ritual"],
   ["/speaking", "Speaking"],
