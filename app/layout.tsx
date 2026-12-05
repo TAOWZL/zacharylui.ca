@@ -33,6 +33,10 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true
+  },
+  // Google Search Console, property https://zacharylui.ca/ (scholarwarriordragon@gmail.com). Do not remove.
+  verification: {
+    google: "GzKr111SA-dMCGsS4fg1IcrlDpC3OnPdsUZQrNMQhH8"
   }
 };
 
