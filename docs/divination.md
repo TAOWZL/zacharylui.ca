@@ -20,7 +20,7 @@ This is for decisions where being wrong has consequences. Divination is used her
 
 [Book a Divination Coaching session →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
 
-[Or book Mahjong Wealth Divination →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/57)
+[Or book a private mahjong reading, online →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 ![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/zac-divination-reading.jpg)
 
@@ -85,7 +85,7 @@ If you need to see the situation clearly before acting: 60 minutes, on Zoom or i
 
 [Book a Divination Coaching session](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
 
-[Or book Mahjong Wealth Divination](https://wujixuan.janeapp.com/#/staff_member/1/treatment/57)
+[Or book a private mahjong reading, online](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 Want the hour spent on your practice itself: energy work, correspondences, herbal magick? That is [Private Coaching →](/coaching)
 
