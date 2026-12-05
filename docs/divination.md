@@ -1,95 +1,64 @@
 ---
-title: "Divination Coaching"
-description: "Clarity when the decision matters. Tarot and Mahjong divination with mediumship, for decisions where being wrong has consequences. 60 minutes on Zoom or in person in Toronto."
+title: "Mahjong Readings with Zachary Lui"
+description: "Private mahjong readings on Zoom with Zachary Lui, Wu and Daoist priest by transmission (Mao Shan Shangqing). 60 minutes, $175 CAD plus tax, four readings a month."
 permalink: /divination
 draft: false
 ogImage: /images/og-divination.jpg
 ---
 
-# Divination Coaching
+**Now booking: January 2027. Four readings a month.**
 
-*Spiritual work offered as a Daoist folk priest, Wu, and Tangmi practitioner. Not Traditional Chinese Medicine.*
+# Mahjong readings with Zachary Lui
 
-## Clarity when the decision matters
+A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
 
-Sometimes a situation does not respond the way it should. You think it through. You act. The result is inconsistent.
-
-This is for decisions where being wrong has consequences. Divination is used here to see what is actually present, so you can act with more clarity.
-
-60 minutes on Zoom or in person in Toronto. \$175 CAD + tax.
-
-[Book a Divination Coaching session →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
-
-[Or book a private mahjong reading, online →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+[Book a January reading →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 ![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/zac-divination-reading.jpg)
 
-## When to use this
+## What the tiles carry
 
-* multiple options, no clear direction
-* inconsistent results despite effort
-* timing feels off
-* interference you cannot identify
-* decisions with real consequence
+In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. How I read the three suits, the dragons and the flowers is the system I teach inside the [Secret Menu](/membership), so members who book already know the language I'm reading in.
 
-## What this work does
+Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune-telling with tiles in China, including a divination manual printed in Canton in 1865. Mahjong, a later tile game, took shape in the second half of the 1800s.
 
-* a map of possible paths
-* how each path is likely to unfold
-* identification of interference
-* which path best matches your goal
+## How a reading runs
 
-The purpose is to help you see the situation more clearly before you act. It is guidance, not a guaranteed result.
+1. You book and pay. The intake asks for your question, and your birth date, time and place if you have them.
+2. I sit with your question before we meet.
+3. We meet on Zoom for 60 minutes. I draw the tiles and read them in front of you, and I tell you why each one says what it says.
+4. You leave with one thing to do, taken from the operations I teach: a talisman, a banishing, or spirit work, depending on what the tiles show.
+5. Bring a notebook. Readings aren't recorded and I don't send notes afterwards.
 
-## How sessions are done
+## Who reads
 
-The system used is Tarot or Mahjong, chosen by the situation. Both are read for pattern, structure, and outcome. Mahjong divination is the rarer of the two and most readers do not offer it.
+I'm a Wu 巫 (wū) and a Daoist priest by transmission, Mao Shan Shangqing. I've been apprenticed to my teachers since 2008, and I trained in ritual and magick under my spiritual master, Andrieh Vitimus.
 
-Mediumship is part of the process. Where relevant, communication with spirits is used to clarify influence or interference, and only when it improves the read.
+## What a reading is for
 
-## What to expect
+People book me for a decision they can't settle, a question of timing, a situation that won't move, or spiritual work they're already in the middle of.
 
-Your situation is clarified. Paths are mapped. Key factors are identified. Direction is given.
+A reading is spiritual guidance. It is not medical, psychological, legal or financial advice. It does not diagnose, assess or treat anything, and health questions are outside its scope. No particular outcome is promised.
 
-You leave with:
+## Price and booking
 
-* clear options
-* the path that best fits your goal
-* what to avoid
-* specific recommendations and exercises
+\$175 CAD per reading. Applicable tax is added at checkout and shown before you pay. You're charged in Canadian dollars, so your bank may add a conversion fee.
 
-## Empowerment first
+* Paid in full when you book. Payment holds your date.
+* Non-refundable.
+* One reschedule, with at least 48 hours' notice. Less notice, or a missed session (not joined within 15 minutes of the start), uses the reading.
+* If I have to move or cancel your reading, or a technical fault on my side stops it, you choose a new date or a full refund.
+* Not recorded.
 
-The goal is to give you a clear read and methods you can apply. Not dependency. I point the way. You do the work. Further work is only suggested if it is genuinely required.
+Four readings open each month, and only the next month opens at a time. Secret Menu members see each month 48 hours before anyone else.
 
-## Why this matters
+Your intake details are used only to prepare your reading and are kept for 12 months. Write to zac@zacharylui.ca to see or delete them.
 
-Most mistakes come from the wrong read: wrong timing, wrong direction, missed interference. Divination is there to clarify the read before the move is made.
+Sold by Wuji Xuan Life Wellness Ltd., 255 Broadview Ave, Toronto, Ontario M4M 2G6. Questions: zac@zacharylui.ca. Your card statement will show WUJI XUAN LIFE.
 
-## This is not
-
-* entertainment
-* emotional processing or counselling
-* vague interpretation
-* therapy, medical or mental-health care, or financial or legal advice
-
-This is applied clarity for real decisions. It does not diagnose or treat anything.
-
-## Sessions
-
-This work includes tarot readings, Mahjong-based divination, and mediumship. Sessions run 60 minutes, on Zoom wherever you are or in person in Toronto, for clients who want a clear read before making a decision.
-
-## Book a session
-
-If you need to see the situation clearly before acting: 60 minutes, on Zoom or in person in Toronto, your choice. $175 CAD + tax. Pick your time on the calendar when you book. Sessions run in Eastern time, and online sessions get a Zoom link by email.
-
-[Book a Divination Coaching session](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
-
-[Or book a private mahjong reading, online](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+[Book a January reading](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 Want the hour spent on your practice itself: energy work, correspondences, herbal magick? That is [Private Coaching →](/coaching)
-
-If you are looking for a tarot reading, a reading with a medium, or Mahjong divination online or in Toronto, this work provides structured insight to support your own decision.
 
 ---
 
