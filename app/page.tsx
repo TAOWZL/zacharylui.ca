@@ -10,7 +10,7 @@ import { getWriting } from "@/lib/content";
 
 const TITLE = "Zachary Lui | Chinese Magick and Divination Online";
 const DESCRIPTION =
-  "Wu shaman and Daoist priest by transmission. The Secret Menu membership, and divination coaching on Zoom, in Chinese medicine as magick.";
+  "Wu shaman and Daoist priest by transmission. The Secret Menu membership, and mahjong readings on Zoom, in Chinese medicine as magick.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -46,7 +46,7 @@ const OFFERS: Offer[] = [
   {
     kicker: "One to one",
     name: "Private Sessions",
-    body: "Sixty minutes, spent one of two ways. A divination reading on a decision, with mediumship and mahjong tiles or tarot. Or coaching on your own practice: energy work, correspondences, herbal magick. You leave with a practice to work afterward.",
+    body: "Sixty minutes, spent one of two ways. A mahjong reading on a decision, with mediumship. Or coaching on your own practice: energy work, correspondences, herbal magick. You leave with a practice to work afterward.",
     detail: "$175 CAD + tax. On Zoom wherever you are. Readings also in person in Toronto.",
     cta: "Work your practice",
     href: "/coaching",
