@@ -107,7 +107,7 @@ const llms = [
   "",
   `> ${homeDesc}`,
   "",
-  "Zachary Lui teaches Chinese medicine as magick: Wu shaman and Daoist priest of the Mao Shan Shangqing transmission, and a Tangmi practitioner, based in Toronto. Sessions run online on Zoom. This is education and energy practice, not medical treatment or diagnosis.",
+  "Zachary Lui teaches Chinese medicine as magick: Wu shaman and Daoist priest of the Mao Shan Shangqing transmission, and a Tangmi practitioner, based in Toronto. Private sessions run on Zoom, and readings also run in person in Toronto. This is education and energy practice, not medical treatment or diagnosis.",
   "",
   "## Work with Zachary Lui",
   ...llmsGroups.offers,
