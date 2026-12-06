@@ -68,6 +68,32 @@ Sold by Wuji Xuan Life Wellness Ltd., 255 Broadview Ave, Toronto, Ontario M4M 2G
 
 Want the hour spent on your practice itself: energy work, correspondences, herbal magick? That is [Private Coaching →](/coaching)
 
+## Questions
+
+### What is mahjong divination?
+
+A reading of the 144 tiles in a mahjong set through the five-phase correspondences. The East wind tile carries wood and spring, and the red dragon, 紅中, carries the centre. Fortune-telling with tiles is recorded in China in the 1800s, including a divination manual printed in Canton in 1865.
+
+### Can I get a reading online?
+
+Yes. Readings run by video call wherever you are, or in person in Toronto. Each one is 60 minutes.
+
+### How much is a reading?
+
+\$175 CAD plus tax, paid in full when you book. You get one reschedule with at least 48 hours' notice.
+
+### What should I bring?
+
+Your question, your birth date, time and place if you have them, and a notebook. Readings aren't recorded and no notes are sent afterwards.
+
+### What do I leave with?
+
+One thing to do, taken from the operations I teach: a talisman, a banishing, or spirit work, depending on what the tiles show.
+
+### Is a reading medical or psychological advice?
+
+No. A reading is spiritual guidance. Health questions are outside its scope, and no particular outcome is promised.
+
 ---
 
 *Spiritual work offered as a Daoist folk priest (Mao Shan Shangqing 茅山上清), Wu 巫, and Tangmi 唐密 practitioner. Sits outside of Traditional Chinese Medicine. Not a substitute for medical, mental-health, financial, legal, or professional advice of any kind. No specific outcomes are promised.*

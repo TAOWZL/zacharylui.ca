@@ -162,7 +162,30 @@ export default async function DocPage({ params }: PageProps) {
         }
       }
     : null;
-  const pageLd = serviceLd ?? articleLd;
+  // A "## Questions" section of "### question" headings becomes FAQPage markup, built from
+  // the visible text so the two never drift.
+  const plain = (t: string) =>
+    t
+      .replace(/\\\$/g, "$")
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+      .replace(/[*_`]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  const faqSection = doc.content.match(/^## Questions\s*\n([\s\S]*?)(?=^## |^---\s*$|^\*[^*\s]|(?![\s\S]))/m)?.[1] ?? "";
+  const faqs = [...faqSection.matchAll(/^### (.+)\n([\s\S]*?)(?=^### |(?![\s\S]))/gm)]
+    .map((m) => ({ q: plain(m[1]), a: plain(m[2]) }))
+    .filter((f) => f.q && f.a);
+  const faqLd = faqs.length
+    ? {
+        "@type": "FAQPage",
+        "@id": `${url}#faq`,
+        mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } }))
+      }
+    : null;
+  const mainLd = serviceLd ?? articleLd;
+  const pageLd = faqLd
+    ? { "@context": "https://schema.org", "@graph": [{ ...mainLd, "@context": undefined }, faqLd] }
+    : mainLd;
   return (
     <>
       {showSchema ? (
