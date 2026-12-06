@@ -64,6 +64,32 @@ Doing public Ritual work since 2016. Ongoing work with specific deities and cour
 
 Benebell Wen names me in her 2026 essay [Are Asian Folk Traditions "Pagan"?](https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/) as a practitioner of Buddhist ritual magic and shamanism.
 
+## Questions
+
+### What is commissioned ritual work?
+
+Spirit work, protection and cleansing, ancestor work, and deity petition and offering, from the Chinese Esoteric Buddhist, Daoist and Wu lineages.
+
+### How do I start?
+
+Every commission starts with a 60-minute Divination Coaching session, \$175 CAD plus tax, on Zoom or in person in Toronto. The reading decides whether ritual is the right response or whether something else fits better.
+
+### How much does ritual work cost?
+
+Commissioned ritual begins at \$1,500 and scales with scope, timing and materials. You know the fee before anything begins and before any material is bought on your behalf.
+
+### Which lineages does the work come from?
+
+Chaos magic under Andrieh Vitimus and the Results Over Image Institute, the Mao Shan Shangqing (茅山上清) and folk Daoist transmission received in 2020, and Chinese Esoteric Buddhist (唐密) and Wu (巫) practice.
+
+### Is every request taken?
+
+No. Some work needs a different practitioner, and if so you will be told and pointed somewhere useful where possible.
+
+### Is ritual a substitute for medical care?
+
+No. Ritual is spiritual work, and it is no substitute for medical, mental health, legal or other professional care.
+
 ---
 
 ## Begin the conversation
