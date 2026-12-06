@@ -11,7 +11,7 @@ import { FooterNav, FooterDisclaimer } from "@/components/FooterBody";
 
 // Cookie-free analytics (Umami Cloud, free Hobby plan). Paste the Website ID from
 // cloud.umami.is to switch it on; empty means off.
-const UMAMI_WEBSITE_ID = "";
+const UMAMI_WEBSITE_ID = "352369a4-0fbc-4fa1-b35c-1378ebc411bb";
 
 // Fallback for any page that sets no description of its own.
 const SITE_DESCRIPTION =
