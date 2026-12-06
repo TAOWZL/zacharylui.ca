@@ -85,7 +85,7 @@ a:hover {
 }
 
 .kicker {
-  @apply text-xs uppercase tracking-[0.2em] text-cinnabar-400;
+  @apply text-xs uppercase tracking-[0.2em] text-gold-400;
 }
 
 .display {

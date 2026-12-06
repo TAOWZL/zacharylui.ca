@@ -9,8 +9,9 @@ import StickyCta from "@/components/StickyCta";
 import HeaderNav, { HeaderHomeLink } from "@/components/HeaderNav";
 import { FooterNav, FooterDisclaimer } from "@/components/FooterBody";
 
-// Cookie-free page counts (GoatCounter). Set the site code to switch it on; empty means off.
-const GOATCOUNTER_CODE = "";
+// Cookie-free analytics (Umami Cloud, free Hobby plan). Paste the Website ID from
+// cloud.umami.is to switch it on; empty means off.
+const UMAMI_WEBSITE_ID = "";
 
 // Fallback for any page that sets no description of its own.
 const SITE_DESCRIPTION =
@@ -43,12 +44,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <a href="#main" className="skip-link">Skip to content</a>
-        {GOATCOUNTER_CODE ? (
-          <script
-            data-goatcounter={`https://${GOATCOUNTER_CODE}.goatcounter.com/count`}
-            async
-            src="https://gc.zgo.at/count.js"
-          />
+        {UMAMI_WEBSITE_ID ? (
+          <>
+            <script defer src="https://cloud.umami.is/script.js" data-website-id={UMAMI_WEBSITE_ID} />
+            {/* Events for the clicks that make money: Stripe checkouts, Jane bookings, Index signups. */}
+            <script
+              dangerouslySetInnerHTML={{
+                __html: `document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||!window.umami)return;var h=a.href,n=/stripe\\.com|systeme\\.io/.test(h)?"Checkout click":/janeapp\\.com/.test(h)?"Jane click":null;if(n)window.umami.track(n,{page:location.pathname,button:(a.textContent||"").trim().slice(0,60)})});document.addEventListener("submit",function(e){if(window.umami&&/kit|convertkit/.test(e.target.action||""))window.umami.track("Index signup",{page:location.pathname})},true);`
+              }}
+            />
+          </>
         ) : null}
         <div className="mx-auto flex min-h-screen w-full max-w-6xl flex-col px-4 py-4 sm:px-6 sm:py-8 lg:px-8">
           <header className="header-shell">
