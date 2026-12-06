@@ -19,6 +19,8 @@ const SITE_DESCRIPTION =
   "Zachary Lui teaches Chinese medicine as magick, with every operation traced to named sources. Wu shaman and Daoist priest by transmission, based in Toronto.";
 
 export const metadata: Metadata = {
+  // Google Search Console ownership (URL-prefix property https://zacharylui.ca/).
+  verification: { google: "GzKr111SA-dMCGsS4fg1IcrlDpC3OnPdsUZQrNMQhH8" },
   metadataBase: new URL(siteConfig.url),
   title: {
     default: "Zachary Lui",
