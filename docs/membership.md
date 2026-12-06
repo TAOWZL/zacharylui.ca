@@ -2,6 +2,10 @@
 title: The Secret Menu
 description: "One recorded class a month on Chinese medicine as magick, questions answered in the next class, every new monograph after garlic. $75 CAD a month + tax. Cancel any time."
 permalink: membership
+service:
+  type: Online membership in Chinese medicine as magick
+  price: 75
+  billing: month
 ---
 # The Secret Menu
 

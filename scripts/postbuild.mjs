@@ -81,6 +81,46 @@ fs.writeFileSync(
   "utf8"
 );
 
+// llms.txt: a plain map of the Lane Z pages for AI engines. Clinic pages stay out, same
+// firewall as lib/laneZ.ts (its CLINIC_PREFIXES list is read here so the two never drift).
+const laneZSrc = fs.readFileSync(path.join(process.cwd(), "lib", "laneZ.ts"), "utf8");
+const clinicPrefixes = [...(laneZSrc.match(/CLINIC_PREFIXES = \[([\s\S]*?)\]/)?.[1] ?? "").matchAll(/"([^"]+)"/g)].map((m) => m[1]);
+const isClinic = (route) => clinicPrefixes.some((p) => route === p || route.startsWith(p + "/"));
+const decode = (t) =>
+  t.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+const llmsGroups = { offers: [], writing: [], other: [] };
+const offerRoutes = new Set(["/membership", "/coaching", "/divination", "/ritual", "/speaking", "/free-index"]);
+for (const route of pages) {
+  if (route === "/" || isClinic(route) || /(^|\/)(terms|course-terms|privacy)$/.test(route)) continue;
+  const html = fs.readFileSync(path.join(outDir, route.slice(1), "index.html"), "utf8");
+  const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? route).replace(/ \| Zachary Lui$/, "");
+  const desc = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "");
+  const line = `- [${title}](${baseUrl}${route}/)${desc ? `: ${desc}` : ""}`;
+  if (offerRoutes.has(route)) llmsGroups.offers.push(line);
+  else if (html.includes('"@type":"Article"') && html.includes("datePublished")) llmsGroups.writing.push(line);
+  else llmsGroups.other.push(line);
+}
+const homeHtml = fs.readFileSync(path.join(outDir, "index.html"), "utf8");
+const homeDesc = decode(homeHtml.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "");
+const llms = [
+  "# Zachary Lui",
+  "",
+  `> ${homeDesc}`,
+  "",
+  "Zachary Lui teaches Chinese medicine as magick: Wu shaman and Daoist priest of the Mao Shan Shangqing transmission, and a Tangmi practitioner, based in Toronto. Private sessions run on Zoom, and readings also run in person in Toronto. This is education and energy practice, not medical treatment or diagnosis.",
+  "",
+  "## Work with Zachary Lui",
+  ...llmsGroups.offers,
+  "",
+  "## Writing",
+  ...llmsGroups.writing,
+  "",
+  "## Optional",
+  ...llmsGroups.other,
+  ""
+].join("\n");
+fs.writeFileSync(path.join(outDir, "llms.txt"), llms, "utf8");
+
 const cnamePath = path.join(docsDir, "CNAME");
 if (fs.existsSync(cnamePath)) {
   fs.copyFileSync(cnamePath, path.join(outDir, "CNAME"));
