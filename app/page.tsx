@@ -244,7 +244,7 @@ export default function HomePage() {
               <div className="mt-5 flex flex-wrap gap-3">
                 <a
                   href={offer.href}
-                  className={offer.primary || offer.href.startsWith("https://") ? "btn-buy" : "btn-secondary"}
+                  className={offer.primary ? "btn-buy-outline" : offer.href.startsWith("https://") ? "btn-buy" : "btn-secondary"}
                 >
                   {offer.cta} →
                 </a>
