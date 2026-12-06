@@ -76,6 +76,28 @@ Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout 
 
 Want to read before you join? [The Index is free](/free-index).
 
+## Questions
+
+### What is The Secret Menu?
+
+A monthly membership in Chinese medicine as magick. You get one recorded class a month on one operation from the Index, a drill by email every Monday, and voice-memo answers within seven days. Every new monograph after garlic goes to members only.
+
+### Who is it for?
+
+Practitioners who use qi, shen and the five phases and want to work the rest of the tradition in their own lives. It is not open to anyone in a clinical relationship with me.
+
+### How much does it cost?
+
+\$75 CAD a month plus tax, \$84.75 in total. The first 20 members keep that rate for as long as they stay subscribed.
+
+### How do I cancel?
+
+Email zac@zacharylui.ca with the subject line "Cancel" and every future charge stops. Recordings stay yours while you're subscribed.
+
+### Is this a clinical course?
+
+No. The Secret Menu is spiritual and educational work for your own use, and subscribing creates no practitioner-patient relationship.
+
 *This is education and energy practice, for your own use, not medical treatment or diagnosis. Nothing here replaces care from your doctor. No specific results are promised.*
 
 *The Secret Menu is spiritual and educational work. It is not a clinical course, it is not open to anyone in a clinical relationship with me, and subscribing creates no practitioner-patient relationship.*
