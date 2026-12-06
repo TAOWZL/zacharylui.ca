@@ -10,7 +10,7 @@ import HeaderNav, { HeaderHomeLink } from "@/components/HeaderNav";
 import { FooterNav, FooterDisclaimer } from "@/components/FooterBody";
 
 // Cookie-free page counts (GoatCounter). Set the site code to switch it on; empty means off.
-const GOATCOUNTER_CODE = "";
+const GOATCOUNTER_CODE = "zacharylui";
 
 // Fallback for any page that sets no description of its own.
 const SITE_DESCRIPTION =
