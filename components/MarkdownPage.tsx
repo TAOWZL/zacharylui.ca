@@ -29,6 +29,18 @@ export function MarkdownPage({ doc }: Props) {
   const heroDescription =
     description && !norm(firstParagraph).startsWith(norm(description).slice(0, 60)) ? description : null;
   const showNewsletter = doc.data.showNewsletter === true;
+  // Dated pages (the chapters) show their date, so readers and AI engines can tell how current they are.
+  const rawDate = doc.data.date as unknown;
+  const isoDate =
+    rawDate instanceof Date ? rawDate.toISOString().slice(0, 10) : rawDate ? String(rawDate).slice(0, 10) : null;
+  const dateLabel = isoDate
+    ? new Date(`${isoDate}T12:00:00Z`).toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })
+    : null;
+  const dateLine = isoDate ? (
+    <p className="hero-kicker self-start">
+      <time dateTime={isoDate}>{dateLabel}</time>
+    </p>
+  ) : null;
 
   // react-markdown strips raw HTML, so a <details> block in the source never
   // reaches the page and its contents render as loose paragraphs. Lift the
@@ -147,11 +159,13 @@ export function MarkdownPage({ doc }: Props) {
           />
           <div className="hero-overlay" />
           <div className="hero-content">
+            {dateLine}
             <h1 className="hero-title">{title.split(" | ")[0]}</h1>
             {heroDescription ? <p className="hero-description">{heroDescription}</p> : null}
           </div>
         </article>
       ) : null}
+      {!hasHero && dateLine ? <div>{dateLine}</div> : null}
       <article className="content-shell prose prose-lg max-w-none">
         {renderMarkdown(markdown)}
       </article>

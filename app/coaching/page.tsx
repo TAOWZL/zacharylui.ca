@@ -55,6 +55,35 @@ const FAQ: [string, string][] = [
   ]
 ];
 
+// Service and FAQ for AI and search engines, built from the copy above so the two never drift.
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://zacharylui.ca/coaching/#service",
+      name: "Private Coaching",
+      serviceType: "Coaching in Chinese magick and personal practice",
+      description: DESCRIPTION,
+      url: "https://zacharylui.ca/coaching/",
+      provider: { "@id": "https://zacharylui.ca/#person" },
+      areaServed: { "@type": "Place", name: "Online" },
+      offers: {
+        "@type": "Offer",
+        url: "https://zacharylui.ca/coaching/",
+        price: 175,
+        priceCurrency: "CAD",
+        priceSpecification: { "@type": "UnitPriceSpecification", price: 175, priceCurrency: "CAD", valueAddedTaxIncluded: false }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://zacharylui.ca/coaching/#faq",
+      mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } }))
+    }
+  ]
+};
+
 function BookButton({ className = "" }: { className?: string }) {
   return (
     <a href={SESSION_URL} className={`btn-buy ${className}`}>
@@ -67,6 +96,7 @@ export default function CoachingPage() {
   return (
     <article className="mx-auto max-w-4xl py-2 sm:py-10">
       <StripeRef />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
 
       <header className="grid grid-cols-1 items-center gap-8 sm:grid-cols-[1.25fr_1fr]">
         <div>

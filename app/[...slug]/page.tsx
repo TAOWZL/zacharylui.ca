@@ -130,10 +130,43 @@ export default async function DocPage({ params }: PageProps) {
     publisher: { "@id": "https://zacharylui.ca/#person" },
     isPartOf: { "@id": "https://zacharylui.ca/#website" }
   };
+  // Offer pages (frontmatter `service:`) carry a Service with its price instead of an
+  // Article, so AI and search engines read them as something to book, not a blog post.
+  const service = (doc.data as Record<string, unknown>).service as
+    | { type: string; price: number; billing?: "month"; from?: boolean; area?: string[] }
+    | undefined;
+  const url = `https://zacharylui.ca${path}/`;
+  const serviceLd = service
+    ? {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": `${url}#service`,
+        name: (doc.data.title ?? service.type).split(" | ")[0],
+        serviceType: service.type,
+        description: inferDescription(doc),
+        url,
+        provider: { "@id": "https://zacharylui.ca/#person" },
+        areaServed: (service.area ?? ["Online"]).map((name) => ({ "@type": "Place", name })),
+        offers: {
+          "@type": "Offer",
+          url,
+          priceCurrency: "CAD",
+          ...(service.from ? {} : { price: service.price }),
+          priceSpecification: {
+            "@type": "UnitPriceSpecification",
+            priceCurrency: "CAD",
+            ...(service.from ? { minPrice: service.price } : { price: service.price }),
+            valueAddedTaxIncluded: false,
+            ...(service.billing === "month" ? { billingDuration: "P1M", unitCode: "MON" } : {})
+          }
+        }
+      }
+    : null;
+  const pageLd = serviceLd ?? articleLd;
   return (
     <>
       {showSchema ? (
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageLd) }} />
       ) : null}
       <MarkdownPage doc={doc} />
     </>

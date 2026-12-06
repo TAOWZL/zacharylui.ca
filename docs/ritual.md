@@ -2,6 +2,13 @@
 title: Ritual Work
 description: Commissioned ritual work from Chinese Esoteric Buddhist, Daoist, and Wu lineages, offered by Zachary Lui. Begins with a divination session.
 cover: /images/hero-ritual.png
+service:
+  type: Commissioned ritual work
+  price: 1500
+  from: true
+  area:
+    - Online
+    - Toronto, Ontario, Canada
 ---
 # Ritual Work
 

@@ -127,12 +127,27 @@ const JSON_LD = {
         "Qigong"
       ],
       sameAs: ["https://www.youtube.com/@thezacharylui", "https://www.instagram.com/thezacharylui/"],
-      // Guest episodes, plus the show he co-hosts.
-      subjectOf: FEATURED.map((f) =>
-        f.title.startsWith("Co-host")
-          ? { "@type": "PodcastSeries", name: f.show, url: f.href }
-          : { "@type": "PodcastEpisode", name: f.title, url: f.href, partOfSeries: { "@type": "PodcastSeries", name: f.show } }
-      )
+      // Guest episodes, the show he co-hosts, and the "Cited in" articles below.
+      subjectOf: [
+        ...FEATURED.map((f) =>
+          f.title.startsWith("Co-host")
+            ? { "@type": "PodcastSeries", name: f.show, url: f.href }
+            : { "@type": "PodcastEpisode", name: f.title, url: f.href, partOfSeries: { "@type": "PodcastSeries", name: f.show } }
+        ),
+        {
+          "@type": "Article",
+          headline: "Are Asian Folk Traditions “Pagan”?",
+          url: "https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/",
+          datePublished: "2026-02-19",
+          author: { "@type": "Person", name: "Benebell Wen" }
+        },
+        {
+          "@type": "NewsArticle",
+          url: "https://www.theglobeandmail.com/life/adv/article-best-exercises-to-aid-in-digestion/",
+          publisher: { "@type": "Organization", name: "The Globe and Mail" },
+          about: "Qigong"
+        }
+      ]
     },
     {
       "@type": "WebSite",

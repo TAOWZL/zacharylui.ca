@@ -4,6 +4,12 @@ description: "Mahjong divination with Zachary Lui, Wu and Daoist priest by trans
 permalink: /divination
 draft: false
 ogImage: /images/og-divination.jpg
+service:
+  type: Mahjong divination reading
+  price: 175
+  area:
+    - Online
+    - Toronto, Ontario, Canada
 ---
 
 # Mahjong Divination with Zachary Lui
