@@ -10,12 +10,9 @@ import HeaderNav, { HeaderHomeLink } from "@/components/HeaderNav";
 import { FooterNav, FooterDisclaimer } from "@/components/FooterBody";
 
 // Cookie-free analytics (Umami Cloud, free Hobby plan). Paste the Website ID from
-// cloud.umami.is to switch it on; empty means off. Events are sent to Umami.
+// cloud.umami.is to switch it on; empty means off.
 const UMAMI_WEBSITE_ID = "352369a4-0fbc-4fa1-b35c-1378ebc411bb";
 
-// Cookie-free page counts (GoatCounter), switched on Dec 6 2026. Runs alongside Umami;
-// empty means off.
-const GOATCOUNTER_CODE = "zacharylui";
 
 // Fallback for any page that sets no description of its own.
 const SITE_DESCRIPTION =
@@ -48,13 +45,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <a href="#main" className="skip-link">Skip to content</a>
-        {GOATCOUNTER_CODE ? (
-          <script
-            data-goatcounter={`https://${GOATCOUNTER_CODE}.goatcounter.com/count`}
-            async
-            src="https://gc.zgo.at/count.js"
-          />
-        ) : null}
         {UMAMI_WEBSITE_ID ? (
           <>
             <script defer src="https://cloud.umami.is/script.js" data-website-id={UMAMI_WEBSITE_ID} />
