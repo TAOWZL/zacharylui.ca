@@ -18,7 +18,7 @@ A mahjong set has 144 tiles. I read them the way I was taught to read any set of
 
 \$175 CAD + tax, 60 minutes. Online, or in person in Toronto.
 
-[Book online →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
+[Book online →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/65)
 
 [Or book in person in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
@@ -68,7 +68,7 @@ Your intake details are used only to prepare your reading and are kept for 12 mo
 
 Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout page and your card statement. Questions: zac@zacharylui.ca.
 
-[Book online](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
+[Book online](https://wujixuan.janeapp.com/#/staff_member/1/treatment/65)
 
 [Or book in person in Toronto](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
