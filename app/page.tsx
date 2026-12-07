@@ -249,6 +249,18 @@ export default function HomePage() {
         </p>
       </section>
 
+      <section aria-label="Word of mouth" className="mx-auto max-w-3xl pt-16 sm:pt-24">
+        <div className="lz-rule" aria-hidden="true"><span /></div>
+        <p lang="zh-Hant" className="zh mt-5 pl-[0.6em] text-[1.9rem] tracking-[0.6em] text-[#d4ad5f]">口碑</p>
+        <p className="lz-cap m-0 text-[#d9bf92]">Word of mouth</p>
+        <figure className="m-0 mt-8">
+          <blockquote className="m-0 font-display text-[1.45rem] leading-snug text-[#f1dcb8] sm:text-[1.8rem]">
+            &ldquo;&hellip;listening to many of his interviews and lectures before deciding to try him out for myself. His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner&hellip;&rdquo;
+          </blockquote>
+          <figcaption className="lz-cap mt-5 text-[#d4ad5f]">Josh N.</figcaption>
+        </figure>
+      </section>
+
       <section aria-label="The Secret Menu" className="pt-16 sm:pt-24">
         <div className="lz-rule" aria-hidden="true"><span /></div>
         <div className="mx-auto mt-10 grid max-w-5xl overflow-hidden border border-[#d4ad5f] bg-[#1c0907] text-left md:grid-cols-2">
