@@ -25,9 +25,9 @@ People book me for a decision they can't settle, a question of timing, a situati
 
 Both buttons open my booking page on Jane. Terms are below, under Price and booking.
 
-A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
+A mahjong set has 144 tiles. I read what's in front of me first, then the pattern the tiles make, then what you can do about it. You watch me do it, and you can stop me and ask why.
 
-![Zachary Lui in Daoist robes and cap behind a mahjong spread on a red cloth](/images/lane-z/reading-red.webp)
+![Zachary Lui at the table, shuffling mahjong tiles](/images/lane-z/teaching.webp)
 
 ## From the table
 

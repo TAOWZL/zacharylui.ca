@@ -12,7 +12,7 @@ service:
 
 Work the medicine you already practise.
 
-\$75 CAD a month + tax, \$84.75 in total. Cancel any time.
+\$75 CAD a month + tax, shown at checkout. Cancel any time.
 
 [Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
 
@@ -47,7 +47,7 @@ Each class trains a practice. No specific results are promised. Recordings and m
 - **Class 2, October 2026: Ghost Road 01, The Ghost Under Your Nose, 鬼宮 (Ghost Palace), with the primer.** The context for working the Thirteen Ghost Points from Sun Simiao's formulary. Recording released in November.
 - **December 2026 class, December 14: a meta map of the mudras.** Worked through Kūn (坤), the Earth seal, at a member's request.
 
-October opened the series **Walking the Ghost Road: The 13 Ghost Points of Sun Simiao**, one point per class in his order. Each class gives the etymology of the point's name, maps the state it holds, and works that state for inner transformation.
+October opened the series **Walking the Ghost Road: The 13 Ghost Points of Sun Simiao**, one point at a time in his order, between the classes members ask for, like December's. Each class gives the etymology of the point's name, maps the state it holds, and works that state for inner transformation.
 
 The library grows by one class every month.
 
@@ -93,7 +93,7 @@ Practitioners who use qi, shen and the five phases and want to work the rest of 
 
 ### How much does it cost?
 
-\$75 CAD a month plus tax, \$84.75 in total. The first 20 members keep that rate for as long as they stay subscribed.
+\$75 CAD a month plus tax, shown at checkout. The first 20 members keep that rate for as long as they stay subscribed.
 
 ### How do I cancel?
 

@@ -27,7 +27,7 @@ export default function OperationsMap() {
       <ol className="grid list-none grid-cols-1 gap-2 p-0 min-[480px]:auto-rows-fr min-[480px]:grid-cols-3 min-[480px]:gap-3">
         {OPS.map((op) => {
           const inner = (
-            // Stacked seal tiles; two across on phones so the nine stay short.
+            // Seal tiles: one per row on phones, three across from 480px.
             <span className="block">
               <span className="flex items-baseline justify-between gap-2">
               <span
@@ -58,7 +58,7 @@ export default function OperationsMap() {
             op.status === "cut" ? "border-cinnabar-600 bg-cinnabar-600/10" : "border-charcoal-800 bg-charcoal-950/60"
           }`;
           return (
-            <li key={op.n} className={op.status === "held" ? "col-span-2 min-w-0 min-[480px]:col-span-1" : "min-w-0"}>
+            <li key={op.n} className="min-w-0">
               {op.watch ? (
                 <a href={`/watch#${op.watch}`} className={`${box} hover:border-gold-400`}>
                   {inner}

@@ -227,9 +227,10 @@ export default function HomePage() {
           <a href="/divination"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">占卜</span><span className="display text-xl">Readings</span><span className="lz-cap text-[#d9bf92]">$175</span></a>
           <a href="/membership"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">隱藏菜單</span><span className="display text-xl">Secret Menu</span><span className="lz-cap text-[#d9bf92]">$75 a month</span></a>
           <a href="/coaching"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">指點</span><span className="display text-xl">Coaching</span><span className="lz-cap text-[#d9bf92]">$175</span></a>
-          <a href="/ritual"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">法事</span><span className="display text-xl">Ritual work</span><span className="lz-cap text-[#d9bf92]">Quotes from $1,500</span></a>
+          <a href="/ritual"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">法事</span><span className="display text-xl">Ritual work</span><span className="lz-cap text-[#d9bf92]">From $1,500</span></a>
           <a href="/free-index"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">免費</span><span className="display text-xl">The Index</span><span className="lz-cap text-[#d4ad5f]">Free</span></a>
         </div>
+        <p className="lz-cap mt-4 text-[#d9bf92]">Prices in CAD, plus tax</p>
       </section>
 
       <section aria-label="The room" className="pt-12 sm:pt-20">
@@ -242,7 +243,7 @@ export default function HomePage() {
 
       <section id="readings" className="grid items-center gap-10 pt-16 text-left sm:pt-24 md:grid-cols-2 md:gap-14">
         <div className="border border-[#a8843f] p-2">
-          <img src="/images/lane-z/reading-red.webp" alt="Zachary Lui in a red robe and cap behind a mahjong spread on a red cloth" width={700} height={875} loading="lazy" className="block aspect-[4/5] w-full object-cover" />
+          <img src="/images/lane-z/teaching.webp" alt="Zachary Lui laughing as he shuffles mahjong tiles at a reading" width={1040} height={780} loading="lazy" className="block aspect-[4/3] w-full object-cover" />
         </div>
         <div>
           <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">後房占卜</p>

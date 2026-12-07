@@ -58,7 +58,6 @@ The Daoist transmission came on the basis of that work. **Daoist folk priest**, 
 
 LINEAGE_CHART_DIAGRAM
 
-![Zachary Lui in Daoist ritual robes, standing in the room where the work is done](/images/lane-z/ritual-robe.webp)
 
 Benebell Wen names me in her 2026 essay [Are Asian Folk Traditions "Pagan"?](https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/) as a practitioner of Buddhist ritual magic and shamanism.
 

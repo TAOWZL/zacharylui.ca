@@ -129,7 +129,7 @@ export default function CoachingPage() {
           alt="Zachary Lui's hands held in the Earth seal against a maroon robe"
           width={600}
           height={450}
-          className="w-full max-h-[420px] border border-[#a8843f] p-1.5 object-cover"
+          className="mx-auto w-full max-w-[600px] max-h-[420px] border border-[#a8843f] p-1.5 object-cover"
         />
       </header>
 
@@ -179,9 +179,9 @@ export default function CoachingPage() {
         <div>
           <p className="lz-sub">Zachary Lui</p>
           <p className="mt-1 leading-relaxed text-zinc-300">
-            巫 (Wu), a shaman and Daoist folk priest, and a chaos magician working inside the Chinese system. He holds a Master
-            of Medical Qigong from Robert Youngs, and carries 茅山上清 Mao Shan Shangqing Daoist
-            transmission.
+            巫 (Wu), a shaman and Daoist folk priest, and a chaos magician working inside the Chinese system. His Master of Medical Qigong
+            and his 茅山上清 Mao Shan Shangqing Daoist
+            transmission come from Robert Youngs.
           </p>
                   </div>
       </section>
