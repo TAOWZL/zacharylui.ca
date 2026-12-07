@@ -1,24 +1,47 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 
 // Phone-only bar that keeps the one action in reach while people read a long sales page.
 const ACTIONS: Record<string, { label: string; href: string }> = {
   "/membership": { label: "Join The Secret Menu", href: "/join" },
-  "/divination": { label: "Book a reading", href: "https://buy.stripe.com/3cI6oGaz4a8z3b05ux3Nm0H" },
+  "/divination": { label: "Book a reading", href: "https://wujixuan.janeapp.com/#/staff_member/1/treatment/3" },
   "/coaching": { label: "Book a session", href: "https://buy.stripe.com/3cI6oGdLggwXcLA2il3Nm0B" }
 };
+
+// The bar steps aside while a booking or join button on the page itself is on screen,
+// so it never covers that button or sits as a second copy of it.
+const PAGE_CTA = "#main .btn-buy, #main .btn-buy-outline, #main .button-link, #main .btn-primary";
 
 export default function StickyCta() {
   const pathname = (usePathname() ?? "").replace(/\/$/, "");
   const action = ACTIONS[pathname];
+  const [hidden, setHidden] = useState(false);
+
+  useEffect(() => {
+    if (!action || typeof IntersectionObserver === "undefined") return;
+    const targets = Array.from(document.querySelectorAll(PAGE_CTA));
+    if (!targets.length) return;
+    const visible = new Set<Element>();
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target));
+      setHidden(visible.size > 0);
+    });
+    targets.forEach((t) => io.observe(t));
+    return () => io.disconnect();
+  }, [action]);
+
   if (!action) return null;
   return (
     <>
-      {/* Spacer so the bar never covers the end of the footer. */}
+      {/* Spacer the height of the bar, so it never covers the end of the page. */}
       <div aria-hidden="true" className="h-24 sm:hidden" />
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-charcoal-800 bg-charcoal-950/95 px-4 py-3 backdrop-blur sm:hidden">
-        <a href={action.href} className="btn-buy flex w-full justify-center self-auto">
+      <div
+        className={`fixed inset-x-0 bottom-0 z-40 border-t border-charcoal-800 bg-charcoal-950/95 px-4 py-3 backdrop-blur transition-transform duration-200 sm:hidden ${hidden ? "translate-y-full" : ""}`}
+        aria-hidden={hidden}
+      >
+        <a href={action.href} className="btn-buy flex w-full justify-center self-auto" tabIndex={hidden ? -1 : undefined}>
           {action.label} →
         </a>
       </div>

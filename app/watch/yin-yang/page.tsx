@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 const TITLE = "Three free minutes from the yin and yang class";
 const DESCRIPTION =
   "Watch the theory of yin and yang turn into a state you can call up on demand. A free clip from the Secret Menu class by Zachary Lui.";
-const STRIPE = "https://buy.stripe.com/3cI8wObD81C38vkg9b3Nm0w";
+const STRIPE = "https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=yin-yang";
 
 export const metadata: Metadata = {
   title: TITLE,

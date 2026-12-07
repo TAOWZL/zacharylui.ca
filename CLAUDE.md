@@ -27,7 +27,7 @@ Previous versions of this file described an older "three doors" clinic site, wit
 - Exceptions already in place, leave them as they are: the "Payments are processed by Wuji Xuan Life Wellness Ltd." line on checkout and offer pages, and the seller name on /terms and /course-terms.
 - Clinic pages: do not shrink, restructure or rework them. They only need to point to JaneApp for acupuncture.
 - Wuji Xuan's own site and assets are off-limits. Never edit, copy or reuse them.
-- Divination bookings go through Jane, not Stripe or cal.com.
+- Divination bookings go through Jane, not Stripe or cal.com (Zac, Dec 7 2026). Online: Jane treatment/3. In person: Jane treatment/63. Every other page links /divination, and the offer is called a "reading" everywhere.
 - llms.txt reads `CLINIC_PREFIXES` and leaves clinic pages out. Keep it that way.
 
 ## Copy rules (everything on the site)
@@ -50,6 +50,8 @@ Defined in `tailwind.config.ts` and `app/globals.css`.
 - **Cinnabar** marks anything paid. Only one filled cinnabar button (`.btn-buy`) per page, and on the homepage that is The Secret Menu. Other paid actions use `.btn-buy-outline`. "Book a reading" leads the homepage hero as `.btn-buy-outline` (Dec 7 2026); review Umami checkout clicks after 30 days to decide whether it takes the filled button.
 - **Paper** (`bg-paper-100`) is the single talisman-paper block, The Secret Menu card. Use it nowhere else.
 - The Secret Menu pill in the Lane Z nav is cinnabar.
+- Readings (/divination) leads the Lane Z nav (Dec 7 2026). Repeat paid buttons inside a markdown page render as `.btn-buy-outline` automatically; links starting "Download" render as gold `.btn-primary`.
+- Lane Z-only styles hang off `.lane-z` (set by `components/LaneZRoot.tsx`), so they never reach clinic pages.
 - Exception: "Cut from the curriculum" tiles in the nine operations grid stay cinnabar on purpose.
 
 ## Structured data (AI and search)

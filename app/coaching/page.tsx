@@ -84,9 +84,10 @@ const JSON_LD = {
   ]
 };
 
-function BookButton({ className = "" }: { className?: string }) {
+// One filled cinnabar button per page: the first is filled, any repeat is the outline.
+function BookButton({ className = "", outline = false }: { className?: string; outline?: boolean }) {
   return (
-    <a href={SESSION_URL} className={`btn-buy ${className}`}>
+    <a href={SESSION_URL} className={`${outline ? "btn-buy-outline" : "btn-buy"} ${className}`}>
       Book a session →
     </a>
   );
@@ -116,9 +117,9 @@ export default function CoachingPage() {
           <p className="mt-5 text-sm text-zinc-400">
             Need a read on a decision instead?{" "}
             <a href="/divination" className="underline decoration-zinc-500 underline-offset-4 hover:text-zinc-50">
-              Divination coaching
+              A reading
             </a>{" "}
-            is the same hour, spent on the reading.
+            is the same hour, spent on the tiles.
           </p>
         </div>
         <img
@@ -201,7 +202,7 @@ export default function CoachingPage() {
         <p className="mt-3 text-lg font-semibold text-zinc-50">
           $175 + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
         </p>
-        <BookButton className="mt-5" />
+        <BookButton className="mt-5" outline />
         <p className="mt-6 leading-relaxed text-zinc-300">
           Want to keep working between sessions?{" "}
           <a href="/membership" className="underline decoration-zinc-500 underline-offset-4 hover:text-zinc-50">

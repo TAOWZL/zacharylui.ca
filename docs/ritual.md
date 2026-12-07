@@ -36,11 +36,11 @@ service:
 
 There are two steps, and the first one often settles the question.
 
-### Divination coaching as a first step
+### A reading as a first step
 
-For private questions, start with a Divination Coaching session. This is where we look at the situation, figure out what the work actually is, and decide together whether commissioned Ritual is the right response or whether something else fits better. Often it is something else. Divination coaching is $175 CAD + tax for a 60-minute session and resolves many questions on its own.
+For private questions, start with a reading. This is where we look at the situation, figure out what the work actually is, and decide together whether commissioned Ritual is the right response or whether something else fits better. Often it is something else. A reading is $175 CAD + tax for a 60-minute session and resolves many questions on its own.
 
-[Divination coaching →](/divination)
+[Book a reading →](/divination)
 
 ### Commissioned Ritual
 
@@ -52,15 +52,13 @@ Not every request is taken. Some work I don't do. Some work isn't mine to do, it
 
 ## Lineages and training
 
-The work begins in chaos magic. Andrieh Vitimus is my sifu (師父) in this work, the Chinese frame I use for the teacher relationship that holds across years and across traditions. The methodology comes through him and the Results Over Image Institute, where I continue to study and now also teach as a trainer. From that foundation, I have applied the approach across multiple traditions, including Chinese Esoteric Buddhist (唐密), Wu (巫), Daoist, and Reiki frameworks, across years of public practice.
+The work begins in chaos magic. Andrieh Vitimus is my sifu (師父) in this work, the Chinese frame I use for the teacher relationship that holds across years and across traditions. The methodology comes through him and the Results Over Image Institute, where I continue to study and now also teach as a trainer. From that foundation, I have applied the approach across multiple traditions, including Chinese Esoteric Buddhist (唐密), Wu (巫) and Daoist frameworks.
 
 The Daoist transmission came on the basis of that work. **Mao Shan Shangqing (茅山上清) and folk Daoist lineage holder**, formal transmission received in 2020. Mao Shan Shangqing is a foundational Daoist Ritual tradition, rooted in the Mao mountains and the Shangqing school, with classical lineage going back to the fourth century. Folk Daoism carries the village and household practices alongside the institutional tradition.
 
 LINEAGE_CHART_DIAGRAM
 
-**Usui Reiki Master Teacher.**
-
-Doing public Ritual work since 2016. Ongoing work with specific deities and courts across the traditions named above.
+Ongoing work with specific deities and courts across the traditions named above.
 
 Benebell Wen names me in her 2026 essay [Are Asian Folk Traditions "Pagan"?](https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/) as a practitioner of Buddhist ritual magic and shamanism.
 
@@ -72,7 +70,7 @@ Spirit work, protection and cleansing, ancestor work, and deity petition and off
 
 ### How do I start?
 
-Every commission starts with a 60-minute Divination Coaching session, \$175 CAD plus tax, on Zoom or in person in Toronto. The reading decides whether ritual is the right response or whether something else fits better.
+Every commission starts with a 60-minute reading, \$175 CAD plus tax, on Zoom or in person in Toronto. The reading decides whether ritual is the right response or whether something else fits better.
 
 ### How much does ritual work cost?
 
@@ -94,8 +92,8 @@ No. Ritual is spiritual work, and it is no substitute for medical, mental health
 
 ## Begin the conversation
 
-Every commission starts with a Divination Coaching session, 60 minutes, on Zoom or in person in Toronto, $175 CAD + tax.
+Every commission starts with a reading, 60 minutes, on Zoom or in person in Toronto, $175 CAD + tax.
 
-[Book a Divination Coaching session →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
+[Book a reading →](/divination)
 
 If you have already had a reading and want to talk about commissioned work, email [zac@zacharylui.ca](mailto:zac@zacharylui.ca).

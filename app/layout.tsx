@@ -5,6 +5,7 @@ import "@fontsource/eb-garamond/600.css";
 import "@fontsource/eb-garamond/700.css";
 import { siteConfig } from "@/site.config";
 import FooterContact from "@/components/FooterContact";
+import LaneZRoot from "@/components/LaneZRoot";
 import StickyCta from "@/components/StickyCta";
 import HeaderNav, { HeaderHomeLink } from "@/components/HeaderNav";
 import { FooterNav, FooterDisclaimer } from "@/components/FooterBody";
@@ -61,12 +62,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             {/* Events for the clicks that make money: Stripe checkouts, Jane bookings, Index signups. */}
             <script
               dangerouslySetInnerHTML={{
-                __html: `document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||!window.umami)return;var h=a.href,n=/stripe\\.com|systeme\\.io/.test(h)?"Checkout click":/janeapp\\.com/.test(h)?"Jane click":null;if(n)window.umami.track(n,{page:location.pathname,button:(a.textContent||"").trim().slice(0,60)})});document.addEventListener("submit",function(e){if(window.umami&&/kit|convertkit/.test(e.target.action||""))window.umami.track("Index signup",{page:location.pathname})},true);`
+                __html: `document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||!window.umami)return;var h=a.href,n=/stripe\\.com|systeme\\.io/.test(h)?"Checkout click":/janeapp\\.com/.test(h)?"Jane click":null;if(n)window.umami.track(n,{page:location.pathname,button:(a.textContent||"").trim().slice(0,60),offer:/3cI6oGaz4a8z3b05ux3Nm0H|treatment\\/(63|3)\\b/.test(h)?"reading":/systeme\\.io|3cI8wObD81C38vkg9b3Nm0w/.test(h)?"secret-menu":/3cI6oGdLggwXcLA2il3Nm0B/.test(h)?"coaching":"other",href:h.slice(0,120)})});document.addEventListener("submit",function(e){if(window.umami&&/kit|convertkit/.test(e.target.action||""))window.umami.track("Index signup",{page:location.pathname})},true);`
               }}
             />
           </>
         ) : null}
-        <div className="mx-auto flex min-h-screen w-full max-w-6xl flex-col px-4 py-4 sm:px-6 sm:py-8 lg:px-8">
+        <LaneZRoot className="mx-auto flex min-h-screen w-full max-w-6xl flex-col px-4 py-4 sm:px-6 sm:py-8 lg:px-8">
           <header className="header-shell">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <HeaderHomeLink className="inline-flex min-h-[44px] items-center gap-[0.25em] text-xl font-display font-semibold tracking-wide text-cream-50 visited:text-cream-50 no-underline md:text-2xl">
@@ -95,7 +96,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </p>
             </div>
           </footer>
-        </div>
+        </LaneZRoot>
       </body>
     </html>
   );

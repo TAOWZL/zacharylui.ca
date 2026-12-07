@@ -55,7 +55,9 @@ const config: Config = {
         }
       },
       fontFamily: {
-        display: ["\"EB Garamond\"", "Georgia", "\"Noto Serif TC\"", "serif"]
+        display: ["\"EB Garamond\"", "Georgia", "\"Noto Serif TC\"", "serif"],
+        // Latin first, then traditional Chinese faces so characters never fall back to simplified shapes.
+        sans: ["ui-sans-serif", "system-ui", "-apple-system", "\"Segoe UI\"", "Roboto", "\"Helvetica Neue\"", "Arial", "\"PingFang TC\"", "\"Noto Sans TC\"", "\"Microsoft JhengHei\"", "sans-serif"]
       }
     }
   },

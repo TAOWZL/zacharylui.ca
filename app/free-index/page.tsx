@@ -121,8 +121,8 @@ export default function FreeIndexPage() {
           <li>
             <a href="/divination" className="chapter-card h-full">
               <span className="kicker block">One to one</span>
-              <span className="display mt-2 block text-xl">Divination Coaching</span>
-              <span className="mt-2 block text-zinc-300">Mahjong or tarot, read with mediumship, 60 minutes.</span>
+              <span className="display mt-2 block text-xl">Readings</span>
+              <span className="mt-2 block text-zinc-300">Mahjong tiles on a red cloth, 60 minutes, online or in Toronto.</span>
             </a>
           </li>
           <li>

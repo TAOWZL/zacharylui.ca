@@ -6,9 +6,11 @@ import { isLaneZPath } from "@/lib/laneZ";
 
 // On Lane Z pages the top menu stays inside Lane Z: no links to the clinic
 // pages (About, Services, Press carry the clinic and acupuncture details).
+// Readings are the main door, so they lead the menu.
 const LANE_Z_NAV = [
+  { label: "Readings", short: "Readings", href: "/divination" },
   { label: "Free Index", short: "Index", href: "/free-index" },
-  { label: "The Secret Menu", short: "Membership", href: "/membership", sale: true },
+  { label: "The Secret Menu", short: "Secret Menu", href: "/membership", sale: true },
   { label: "One to One", short: "1-to-1", href: "/coaching" },
   { label: "Watch", short: "Watch", href: "/watch" },
   { label: "Writing", short: "Read", href: "/writing" }
@@ -16,7 +18,7 @@ const LANE_Z_NAV = [
 
 // The Secret Menu is the main sale, so its pill carries the cinnabar of anything paid.
 const saleClass =
-  "inline-flex min-h-[44px] items-center rounded-md border border-cinnabar-500 bg-cinnabar-600/25 px-2 py-1.5 text-base sm:px-3 text-cream-50 visited:text-cream-50 no-underline hover:bg-cinnabar-600 hover:text-cream-50";
+  "inline-flex min-h-[44px] items-center rounded-md border border-cinnabar-500 bg-cinnabar-600/25 px-2 py-1.5 text-base font-semibold sm:px-3 text-cream-50 visited:text-cream-50 no-underline hover:bg-cinnabar-600 hover:text-cream-50";
 
 const linkClass =
   "inline-flex min-h-[44px] items-center rounded-md border border-charcoal-800 bg-charcoal-950/70 px-2 py-1.5 text-base sm:px-3 text-cream-200 visited:text-cream-200 no-underline hover:border-cinnabar-500 hover:text-cream-50";
@@ -33,7 +35,7 @@ export default function HeaderNav() {
         <a key={item.href} href={item.href} className={item.sale && pathname.replace(/\/$/, "") !== item.href ? saleClass : linkClass}>
           {item.short ? (
             <>
-              {/* Short labels keep the phone menu to one row. */}
+              {/* Short labels keep the phone menu compact. */}
               <span className="sm:hidden">{item.short}</span>
               <span className="hidden sm:inline">{item.label}</span>
             </>
