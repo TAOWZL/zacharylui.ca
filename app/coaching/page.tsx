@@ -5,7 +5,7 @@ import StripeRef from "@/components/StripeRef";
 // Scope: magick and personal practice coaching, never health care.
 
 const DESCRIPTION =
-  "Private coaching in Chinese magick with Zachary Lui. Sixty minutes online, one on one. You leave with a practice built for your own life. $175 + tax.";
+  "Private coaching in Chinese magick with Zachary Lui. Sixty minutes online, one on one. You leave with a practice built for your own life. $175 CAD + tax.";
 
 // Stripe payment link (Wuji Xuan Life Wellness Ltd account). Charges tax at checkout.
 // Private sessions: pay first by Stripe; Stripe then redirects to cal.com/zacharylui/coaching to book.
@@ -31,7 +31,7 @@ const TOPICS: [string, string][] = [
 ];
 
 const STEPS: [string, string][] = [
-  ["Pay", "$175 + tax by card. Stripe adds the tax at checkout."],
+  ["Pay", "$175 CAD + tax by card. Stripe adds the tax at checkout."],
   ["Pick your time", "The next screen opens my calendar. Sessions are scheduled in Eastern time."],
   ["Meet on Zoom", "Sixty minutes. You tell me what you want to change. We end by going back over the exercises, so you know what to do next."]
 ];
@@ -111,7 +111,7 @@ export default function CoachingPage() {
             you can do at home.
           </p>
           <p className="mt-6 text-lg font-semibold text-zinc-50">
-            $175 + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
+            $175 CAD + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
           </p>
           <BookButton className="mt-4" outline />
           <p className="mt-5 text-sm text-zinc-400">
@@ -151,7 +151,7 @@ export default function CoachingPage() {
           {STEPS.map(([title, body], i) => (
             <li key={title} className="border border-[#a8843f]/50 bg-[#1c0907]/60 p-5">
               <p lang="zh-Hant" className="zh m-0 text-[1.8rem] text-[#d4ad5f]">{["一", "二", "三"][i]}</p>
-              <p className="mt-1 font-semibold text-zinc-100">{title}</p>
+              <p className="lz-sub mt-1">{title}</p>
               <p className="mt-2 leading-relaxed text-zinc-300">{body}</p>
             </li>
           ))}
@@ -175,10 +175,10 @@ export default function CoachingPage() {
           className="h-28 w-24 border border-[#a8843f] object-cover object-top"
         />
         <div>
-          <p className="font-semibold text-zinc-100">Zachary Lui</p>
+          <p className="lz-sub">Zachary Lui</p>
           <p className="mt-1 leading-relaxed text-zinc-300">
             巫 (Wu), a shaman and Daoist folk priest, and a chaos magician working inside the Chinese system. He holds a Master
-            of Medical Qigong, carries 茅山上清 Mao Shan Shangqing Daoist transmission, and teaches Chinese medicine to
+            of Medical Qigong from Robert Youngs, carries 茅山上清 Mao Shan Shangqing Daoist transmission, and teaches Chinese medicine to
             the people who practise it.
           </p>
                   </div>

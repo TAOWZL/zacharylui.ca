@@ -15,6 +15,8 @@ service:
 
 # Mahjong Divination with Zachary Lui
 
+People book me for a decision they can't settle, a question of timing, a situation that won't move, or spiritual work they're already in the middle of.
+
 A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
 
 \$175 CAD + tax, 60 minutes. Online, or in person in Toronto.
@@ -22,6 +24,8 @@ A mahjong set has 144 tiles. I read them the way I was taught to read any set of
 [Book online →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/65)
 
 [Or book in person in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+
+Both buttons open my booking page on Jane. Non-refundable, one reschedule with 48 hours' notice.
 
 ![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/lane-z/reading-robe.webp)
 
@@ -45,13 +49,17 @@ I'm a Wu 巫 (wū), a shaman, and a Daoist folk priest. My Mao Shan Shangqing tr
 
 ## From the table
 
-In a reading, I told someone they had a knack for a particular spirit. They'd never have picked it for themselves. They worked it. That spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.
+In a reading, I told someone they had a knack for a particular spirit. They'd never have picked it for themselves. They worked it, and that spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.
 
 ## What a reading is for
 
-People book me for a decision they can't settle, a question of timing, a situation that won't move, or spiritual work they're already in the middle of.
-
 A reading is spiritual guidance. It is not medical, psychological, legal or financial advice. It does not diagnose, assess or treat anything, and health questions are outside its scope. No particular outcome is promised.
+
+> "…listening to many of his interviews and lectures before deciding to try him out for myself. His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner…"
+>
+> Josh N.
+
+Heard on Qiological, Black Beryl, Learn Feng Shui and Deeper Down the Rabbit Hole, and named by Benebell Wen in [Are Asian Folk Traditions "Pagan"?](https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/)
 
 ## Price and booking
 
@@ -61,7 +69,7 @@ A reading is spiritual guidance. It is not medical, psychological, legal or fina
 * Non-refundable.
 * One reschedule, with at least 48 hours' notice. Less notice, or a missed session (not joined within 15 minutes of the start), uses the reading.
 * If I have to move or cancel your reading, or a technical fault on my side stops it, you choose a new date or a full refund.
-* Not recorded.
+* Not recorded, and no notes are sent afterwards.
 
 I take eight readings a week, and Secret Menu members get first pick of the slots. If none suit you, check back or write to zac@zacharylui.ca.
 

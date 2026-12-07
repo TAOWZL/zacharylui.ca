@@ -16,7 +16,7 @@ const OPS: Op[] = [
 ];
 
 const STATUS = {
-  clinic: "In your clinic, unlabeled",
+  clinic: "In your training, unlabelled",
   cut: "Cut from the curriculum",
   held: "Held back"
 };

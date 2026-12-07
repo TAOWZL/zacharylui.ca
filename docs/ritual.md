@@ -28,9 +28,7 @@ Protection, cleansing, ancestor and deity work from the Tangmi, Daoist and Wu li
 
 **Ancestor work:** setting up and tending the altar, making offerings, and working directly with the line you come from, whether you know the names yet or not.
 
-**Deity petition and offering** to a particular deity or court, for a particular need. You come with a particular question and a particular relationship, or you come to build one. We figure out what fits.
-
-**Situations that call for ceremony.**
+**Deity petition and offering** to a chosen deity or court, for a specific need. You come with a question and a relationship, or you come to build one. We figure out what fits.
 
 ---
 
@@ -54,9 +52,9 @@ I don't take every request. Some work is yours to do, and some needs a different
 
 ## Lineages and training
 
-The work begins in chaos magic. Andrieh Vitimus is my sifu (師父) in this work, the Chinese frame I use for the teacher relationship that holds across years and across traditions. The methodology comes through him and the Results Over Image Institute, where I continue to study and now also teach as a trainer. I have since worked it in Chinese Esoteric Buddhist (唐密), Wu (巫) and Daoist practice.
+The work begins in chaos magic. Andrieh Vitimus is my sifu (師父) in this work, the Chinese word for a teacher of many years. The methodology comes through him and the Results Over Image Institute, where I continue to study and now also teach as a trainer. I have since worked it in Chinese Esoteric Buddhist (唐密), Wu (巫) and Daoist practice.
 
-The Daoist transmission came on the basis of that work. **Mao Shan Shangqing (茅山上清) and folk Daoist lineage holder**, formal transmission received in 2020. Mao Shan Shangqing is a foundational Daoist Ritual tradition, rooted in the Mao mountains and the Shangqing school, with classical lineage going back to the fourth century. Folk Daoism carries the village and household practices alongside the institutional tradition.
+The Daoist transmission came on the basis of that work. **Daoist folk priest**, Mao Shan Shangqing (茅山上清) transmission received in 2020. Mao Shan Shangqing is a Daoist ritual tradition, rooted in the Mao mountains and the Shangqing school, with classical lineage going back to the fourth century. Folk Daoism carries the village and household practices alongside the institutional tradition.
 
 LINEAGE_CHART_DIAGRAM
 
@@ -82,11 +80,11 @@ Commissioned ritual begins at \$1,500 and scales with scope, timing and material
 
 ### Which lineages does the work come from?
 
-Chaos magic under Andrieh Vitimus and the Results Over Image Institute, the Mao Shan Shangqing (茅山上清) and folk Daoist transmission received in 2020, and Chinese Esoteric Buddhist (唐密) and Wu (巫) practice.
+Chaos magic under Andrieh Vitimus and the Results Over Image Institute, the Daoist folk priest transmission of Mao Shan Shangqing (茅山上清) received in 2020, and Chinese Esoteric Buddhist (唐密) and Wu (巫) practice.
 
 ### Is every request taken?
 
-No. Some work needs a different practitioner, and if so you will be told and pointed somewhere useful where possible.
+No. Some work needs a different practitioner, and if so you will be told and pointed somewhere useful.
 
 ### Is ritual a substitute for medical care?
 

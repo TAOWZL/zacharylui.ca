@@ -17,19 +17,30 @@ const PAGE_CTA = "#main .btn-buy, #main .btn-buy-outline, #main .button-link, #m
 export default function StickyCta() {
   const pathname = (usePathname() ?? "").replace(/\/$/, "");
   const action = ACTIONS[pathname];
-  const [hidden, setHidden] = useState(false);
+  const [hidden, setHidden] = useState(true);
 
   useEffect(() => {
     if (!action || typeof IntersectionObserver === "undefined") return;
     const targets = Array.from(document.querySelectorAll(PAGE_CTA));
     if (!targets.length) return;
     const visible = new Set<Element>();
+    // The bar waits until the first booking button has scrolled off the top, then steps aside
+    // whenever another booking button on the page is on screen.
+    const update = () => {
+      const past = targets[0].getBoundingClientRect().bottom < 0;
+      setHidden(!past || visible.size > 0);
+    };
     const io = new IntersectionObserver((entries) => {
       for (const e of entries) (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target));
-      setHidden(visible.size > 0);
+      update();
     });
     targets.forEach((t) => io.observe(t));
-    return () => io.disconnect();
+    window.addEventListener("scroll", update, { passive: true });
+    update();
+    return () => {
+      io.disconnect();
+      window.removeEventListener("scroll", update);
+    };
   }, [action]);
 
   if (!action) return null;

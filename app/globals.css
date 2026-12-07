@@ -544,7 +544,7 @@ body:has(.lane-z) {
 .lz-bleed { width: 100vw; position: relative; left: 50%; margin-left: -50vw; }
 .lz-rule { display: flex; align-items: center; justify-content: center; gap: 14px; }
 .lz-rule::before, .lz-rule::after { content: ""; flex: 1 1 auto; max-width: 420px; border-top: 1px solid var(--lz-gold2); }
-.lz-rule span { width: 8px; height: 8px; background: var(--lz-gold); transform: rotate(45deg); }
+.lz-rule span { width: 6px; height: 6px; border-radius: 50%; background: var(--lz-gold); }
 .lz-cap { font-size: max(0.7rem, 13px); letter-spacing: 0.24em; text-transform: uppercase; }
 .lz-menu { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid rgba(212, 173, 95, 0.35); border-bottom: 1px solid rgba(212, 173, 95, 0.35); }
 .lz-menu a { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 1.2rem 0.5rem; text-decoration: none; border-left: 1px solid rgba(212, 173, 95, 0.35); }
@@ -560,7 +560,8 @@ body:has(.lane-z) {
   .lz-menu a:nth-child(5) { border-left: 0; grid-column: span 2; }
   .lz-steps { grid-template-columns: 1fr; }
   .lz-steps > div + div { border-left: 0; border-top: 1px solid rgba(212, 173, 95, 0.35); }
-  .lz-gal { grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 6px; }
+  .lz-gal { grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px; }
+  .lz-gal img:first-child { grid-column: span 2; aspect-ratio: 4 / 3 !important; }
 }
 
 /* Lane Z: pages open straight onto the room. No panel around the body,
@@ -632,3 +633,14 @@ body:has(.lane-z) { overflow-x: clip; }
 .lane-z .prose p:has(> em:only-child) { font-size: 0.95rem; line-height: 1.55; color: var(--lz-dim); }
 /* Booking buttons in page text sit side by side. */
 .lane-z .prose p:has(> a.button-link:only-child) { display: inline-block; margin: 0.4rem 0.75rem 0.4rem 0; }
+
+/* Accents on the oxblood room are gold, not cinnabar. */
+.lane-z .heading-3 { border-left-color: var(--lz-gold2); }
+.lane-z .prose li::marker, .lane-z li::marker { color: var(--lz-gold); }
+.lane-z .lz-rule span { border-radius: 50% !important; }
+/* Subheads set in Jost bold read as a template; give them the room's serif. */
+.lane-z .lz-sub { font-family: "Bodoni Moda", Didot, serif; font-weight: 600; font-size: 1.3rem; color: var(--lz-cream); }
+@media (min-width: 768px) {
+  .lane-z nav[aria-label="Main"] { flex-wrap: nowrap; }
+  .lane-z nav[aria-label="Main"] a { letter-spacing: 0.12em; padding-left: 0.55rem !important; padding-right: 0.55rem !important; }
+}

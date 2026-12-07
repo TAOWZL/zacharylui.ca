@@ -49,7 +49,7 @@ export default function FreeIndexPage() {
 
       <section className="mt-10 rounded-lg border border-cinnabar-500/40 bg-charcoal-950/70 p-5">
         <p className="kicker">Entry 01, from the Index</p>
-        <p className="mt-3 text-lg font-semibold text-zinc-50">Divination</p>
+        <p className="lz-sub mt-3">Divination</p>
         <p className="mt-2 leading-relaxed text-zinc-300">
           Reading one surface for information it has no business carrying. Chinese medicine reads the pulse as 脈象,
           pulse image. 象 is the character the Yijing uses for what a diviner reads out of a hexagram.
@@ -65,10 +65,10 @@ export default function FreeIndexPage() {
       </section>
       <section className="mt-14">
         <img
-        src="/images/15_nine_operations.jpg"
-        alt="Nine objects laid out on a dark wooden table: brush, sealed paper packet, bronze mirror, dried herbs, porcelain dish, red cord, stone, cup"
-        width={1672}
-        height={941}
+        src="/images/lane-z/talisman.webp"
+        alt="A red-ink talisman on yellow paper beside a dark bowl, written by Zachary Lui"
+        width={1200}
+        height={960}
         className="w-full rounded-lg border border-charcoal-800"
       />
         <h2 className="heading-2 mt-8">What&apos;s in it</h2>
@@ -78,7 +78,7 @@ export default function FreeIndexPage() {
               key={name}
               className="flex items-baseline gap-3 rounded-md border border-charcoal-800 bg-charcoal-950/60 px-4 py-3"
             >
-              <span className="font-mono text-sm text-cinnabar-400">{String(i + 1).padStart(2, "0")}</span>
+              <span className="text-sm text-[#d4ad5f]">{String(i + 1).padStart(2, "0")}</span>
               <span className="min-w-0 text-zinc-100 [overflow-wrap:anywhere]">{name}</span>
             </li>
           ))}
@@ -91,14 +91,14 @@ export default function FreeIndexPage() {
 
       <section className="mt-14 flex flex-col items-start gap-5 rounded-lg border border-charcoal-800 bg-charcoal-950/60 p-5 sm:flex-row sm:items-center">
         <img
-          src="/images/zachary-headshot-2.jpg"
+          src="/images/lane-z/zac-portrait.webp"
           alt="Zachary Lui"
           width={96}
           height={96}
-          className="h-24 w-24 rounded-full object-cover"
+          className="h-28 w-24 border border-[#a8843f] object-cover object-top"
         />
         <div>
-          <p className="font-semibold text-zinc-100">Zachary Lui</p>
+          <p className="lz-sub">Zachary Lui</p>
           <p className="mt-1 text-zinc-300">Wu (巫) and Daoist folk priest, Mao Shan Shangqing (茅山上清)</p>
           <p className="text-zinc-300">Tangmi (唐密), Chinese Esoteric Buddhism</p>
         </div>

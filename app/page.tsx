@@ -42,7 +42,7 @@ const OFFERS: Offer[] = [
   {
     kicker: "Membership",
     name: "The Secret Menu",
-    body: "One recorded class a month, also cut into short chunks, and each one trains a working. December 14 opens a meta map of the mudras, worked through Kūn (坤), the Earth seal. Every Monday a drill on the month's working arrives by email, and I answer what you send by voice memo within seven days.",
+    body: "One recorded class a month, also cut into short chunks, and each one trains a working. December 14 opens a meta map of the mudras, worked through Kūn (坤), the Earth seal. Every Monday a drill on the month's working arrives by email, and I answer what you send by voice memo within seven days, or in one weekly recorded reply above 25 members.",
     detail: "$75 CAD a month + tax. The first 20 members keep that rate. Cancel any time.",
     cta: "Join The Secret Menu",
     href: "https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu",
@@ -154,32 +154,30 @@ export default function HomePage() {
     <article className="pb-4 text-center">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
 
-      {/* The plaque over the door. */}
-      <div className="pt-2 sm:pt-6">
+      {/* Title card: the plaque and the offer over a real reading, hand on the tiles. */}
+      <div className="lz-bleed relative -mt-4 overflow-hidden sm:-mt-8">
+        <img
+          src="/images/lane-z/reading-film.webp"
+          alt="Zachary Lui in a red robe, his hand over mahjong tiles mid-reading"
+          width={1600}
+          height={670}
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+        <div aria-hidden="true" className="absolute inset-0 bg-[rgba(20,6,4,0.72)] shadow-[inset_0_0_160px_40px_rgba(0,0,0,0.8)]" />
+        <div className="relative px-4 pb-12 pt-10 sm:pb-16 sm:pt-14">
         <div className="inline-block border-[6px] border-[#3a1a0e] bg-[#120605] px-8 pb-4 pt-5 shadow-[0_14px_30px_rgba(0,0,0,0.45)] outline outline-2 -outline-offset-[12px] outline-[#a8843f] sm:px-14">
-          <p lang="zh-Hant" className="zh m-0 pl-[0.3em] text-[2.6rem] leading-none tracking-[0.3em] text-[#d4ad5f] sm:text-[4.4rem]">巫占卜</p>
+          <p lang="zh-Hant" className="zh m-0 pl-[0.3em] text-[2.6rem] leading-none tracking-[0.3em] text-[#d4ad5f] sm:text-[3.4rem]">巫占卜</p>
           <p className="lz-cap mb-0 mt-3 whitespace-nowrap text-[#d9bf92] max-sm:!tracking-[0.12em]">Readings · Teaching · Ritual</p>
         </div>
-        <p className="display mx-auto mb-0 mt-7 max-w-xl text-[1.5rem] leading-snug text-[#d4ad5f] sm:text-[1.8rem]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
-        <p className="mx-auto mb-0 mt-4 max-w-xl text-lg text-[#f1dcb8]">Mahjong divination with Zachary Lui. 60 minutes, $175 + tax, on Zoom or in Toronto.</p>
-        <div className="mt-4 flex flex-wrap justify-center gap-3">
+        <p className="display mx-auto mb-0 mt-7 max-w-xl text-[1.5rem] leading-snug text-[#d4ad5f] sm:text-[1.6rem]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
+        <p className="lz-cap mb-0 mt-2 text-[#d9bf92]">What I tell people at the table</p>
+        <p className="mx-auto mb-0 mt-5 max-w-xl text-lg text-[#f1dcb8]">Mahjong divination with Zachary Lui. 60 minutes, $175 + tax, on Zoom or in Toronto.</p>
+        <div className="mt-4 flex flex-wrap justify-center gap-3 [&>a]:min-w-[15rem] [&>a]:justify-center">
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
         </div>
-      </div>
-
-      {/* The film frame: a real reading, hand on the tiles. */}
-      <div className="lz-bleed mt-8 bg-black py-4 sm:mt-12 sm:py-10">
-        <div className="relative mx-auto max-w-[1600px]">
-          <img
-            src="/images/lane-z/reading-film.webp"
-            alt="Zachary Lui in a red robe, his hand over mahjong tiles mid-reading"
-            width={1600}
-            height={670}
-            className="block aspect-[4/3] w-full object-cover sm:aspect-[2.39/1]"
-          />
-          <div aria-hidden="true" className="pointer-events-none absolute inset-0 shadow-[inset_0_0_140px_30px_rgba(0,0,0,0.7)]" />
-        </div>
+        <p className="mb-0 mt-3 text-sm text-[#d9bf92]">Opens my booking page on Jane. Non-refundable, one reschedule with 48 hours&apos; notice.</p>
+              </div>
       </div>
 
       <section className="mx-auto grid max-w-5xl items-center gap-8 pt-10 sm:pt-14 md:grid-cols-[300px_1fr] md:gap-12 md:text-left">
