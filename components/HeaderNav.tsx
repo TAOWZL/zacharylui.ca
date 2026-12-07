@@ -11,7 +11,7 @@ const LANE_Z_NAV = [
   { label: "Readings", short: "Readings", href: "/divination" },
   { label: "Free Index", short: "Index", href: "/free-index" },
   { label: "The Secret Menu", short: "Secret Menu", href: "/membership", sale: true },
-  { label: "One to One", short: "1-to-1", href: "/coaching", more: true },
+  { label: "Coaching", short: "Coaching", href: "/coaching", more: true },
   { label: "Watch", short: "Watch", href: "/watch", more: true },
   { label: "Writing", short: "Read", href: "/writing", more: true }
 ];

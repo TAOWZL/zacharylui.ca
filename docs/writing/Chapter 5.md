@@ -88,7 +88,7 @@ Now the fair skeptic's objection, because it's the good one. Every divination sy
 
 So I handed the skeptic his best punch and kept my scene anyway. Now I owe you the other file. And this one isn't a case where the read was wrong. The read was fine. The frame had already done its damage before I ever opened my mouth.
 
-A woman came to see me with Parkinson's. She didn't drive. So getting to me was most of a day on transit, each way. Why would anybody spend it? She spent it because I'm a Master of Medical Qigong. That's a non-clinical designation, it's the credential that brought her in the door, and it is not the regulated one. And that matters here more than it usually does.
+A woman came to see me with Parkinson's. She came because I'm a Master of Medical Qigong. That's a non-clinical designation, it's the credential that brought her in the door, and it is not the regulated one. And that matters here more than it usually does.
 
 She's like, can you fix me? I'm like, I can't fix you. I said I can work on how you're carrying it. I can't change the disease. It's Parkinson's. It's a neurodegenerative disease.
 

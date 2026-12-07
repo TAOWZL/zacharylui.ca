@@ -31,7 +31,7 @@ type Offer = {
 
 const OFFERS: Offer[] = [
   {
-    kicker: "One to one",
+    kicker: "Readings",
     name: "Readings",
     body: "I read mahjong tiles on a red cloth. You bring your questions: a business call, a move, the decisions you keep circling back to. I read what's going on and the paths in front of you, and you leave with your next moves.",
     detail: "$175 CAD + tax, 60 minutes. On Zoom, or in person in Toronto. Eight readings a week, and Secret Menu members get first pick.",
@@ -42,7 +42,7 @@ const OFFERS: Offer[] = [
   {
     kicker: "Membership",
     name: "The Secret Menu",
-    body: "One recorded class a month, also cut into short chunks, and each one trains a working. December 14 opens a meta map of the mudras, worked through Spleen qi deficiency and Kūn (坤), the Earth seal. Every Monday a drill on the month's working arrives by email, and I answer what you send by voice memo within seven days.",
+    body: "One recorded class a month, also cut into short chunks, and each one trains a working. December 14 opens a meta map of the mudras, worked through Kūn (坤), the Earth seal. Every Monday a drill on the month's working arrives by email, and I answer what you send by voice memo within seven days.",
     detail: "$75 CAD a month + tax. The first 20 members keep that rate. Cancel any time.",
     cta: "Join The Secret Menu",
     href: "https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu",
@@ -160,6 +160,11 @@ export default function HomePage() {
           <p lang="zh-Hant" className="zh m-0 pl-[0.3em] text-[2.6rem] leading-none tracking-[0.3em] text-[#d4ad5f] sm:text-[4.4rem]">巫占卜</p>
           <p className="lz-cap mb-0 mt-3 text-[#d9bf92]">Readings · Teaching · Ritual</p>
         </div>
+        <p className="mx-auto mb-0 mt-6 max-w-xl text-lg text-[#f1dcb8]">Mahjong divination with Zachary Lui. 60 minutes, $175 + tax, on Zoom or in Toronto.</p>
+        <div className="mt-4 flex flex-wrap justify-center gap-3">
+          <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
+          <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
+        </div>
       </div>
 
       {/* The film frame: a real reading, hand on the tiles. */}
@@ -194,11 +199,32 @@ export default function HomePage() {
         <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[#d4ad5f] md:mx-0">
           Daoist folk priest of the Mao Shan Shangqing (<span lang="zh-Hant">茅山上清</span>) transmission and Master of Medical Qigong, from Robert Youngs. Magick under Andrieh Vitimus.
         </p>
-        <div className="mt-7 flex flex-wrap justify-center gap-3 md:justify-start">
-          <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
-          <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
+        <p className="mt-6 text-base md:text-left"><a href="/divination">How a reading runs</a></p>
         </div>
-        </div>
+      </section>
+
+      <section aria-label="Word of mouth" className="mx-auto max-w-3xl pt-16 sm:pt-24">
+        <div className="lz-rule" aria-hidden="true"><span /></div>
+        <p lang="zh-Hant" className="zh mt-5 pl-[0.6em] text-[1.9rem] tracking-[0.6em] text-[#d4ad5f]">口碑</p>
+        <p className="lz-cap m-0 text-[#d9bf92]">Word of mouth</p>
+        <figure className="m-0 mt-8">
+          <blockquote className="m-0 font-display text-[1.45rem] leading-snug text-[#f1dcb8] sm:text-[1.8rem]">
+            &ldquo;&hellip;listening to many of his interviews and lectures before deciding to try him out for myself. His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner&hellip;&rdquo;
+          </blockquote>
+          <figcaption className="lz-cap mt-5 text-[#d4ad5f]">Josh N.</figcaption>
+        </figure>
+        <p className="lz-cap mt-12 text-[#d9bf92]">Heard on</p>
+        <ul className="mx-auto mt-4 grid max-w-2xl grid-cols-2 gap-4 p-0 sm:grid-cols-4">
+          {FEATURED.map((f) => (
+            <li key={f.show} className="list-none">
+              <a href={f.href} className="block no-underline">
+                <img src={f.img} alt={`${f.show} podcast cover`} width={160} height={160} loading="lazy" className="mx-auto block h-auto w-full max-w-[140px] border border-[#a8843f]" />
+                <span className="mt-2 block text-sm text-[#d9bf92]">{f.show}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-6 text-base text-[#d9bf92]">Named by Benebell Wen in <a href="https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/">Are Asian Folk Traditions &ldquo;Pagan&rdquo;?</a></p>
       </section>
 
       <section aria-label="The menu" className="pt-16 sm:pt-24">
@@ -208,6 +234,7 @@ export default function HomePage() {
         <div className="lz-menu mt-5">
           <a href="/divination"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">占卜</span><span className="display text-xl">Readings</span><span className="lz-cap text-[#d9bf92]">$175</span></a>
           <a href="/membership"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">隱藏菜單</span><span className="display text-xl">The Secret Menu</span><span className="lz-cap text-[#d9bf92]">$75 a month</span></a>
+          <a href="/coaching"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">指點</span><span className="display text-xl">Coaching</span><span className="lz-cap text-[#d9bf92]">$175</span></a>
           <a href="/ritual"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">法事</span><span className="display text-xl">Ritual work</span><span className="lz-cap text-[#d9bf92]">From $1,500</span></a>
           <a href="/free-index"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">免費</span><span className="display text-xl">The Index</span><span className="lz-cap text-[#d4ad5f]">Free</span></a>
         </div>
@@ -251,17 +278,6 @@ export default function HomePage() {
         </p>
       </section>
 
-      <section aria-label="Word of mouth" className="mx-auto max-w-3xl pt-16 sm:pt-24">
-        <div className="lz-rule" aria-hidden="true"><span /></div>
-        <p lang="zh-Hant" className="zh mt-5 pl-[0.6em] text-[1.9rem] tracking-[0.6em] text-[#d4ad5f]">口碑</p>
-        <p className="lz-cap m-0 text-[#d9bf92]">Word of mouth</p>
-        <figure className="m-0 mt-8">
-          <blockquote className="m-0 font-display text-[1.45rem] leading-snug text-[#f1dcb8] sm:text-[1.8rem]">
-            &ldquo;&hellip;listening to many of his interviews and lectures before deciding to try him out for myself. His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner&hellip;&rdquo;
-          </blockquote>
-          <figcaption className="lz-cap mt-5 text-[#d4ad5f]">Josh N.</figcaption>
-        </figure>
-      </section>
 
       <section aria-label="The Secret Menu" className="pt-16 sm:pt-24">
         <div className="lz-rule" aria-hidden="true"><span /></div>
@@ -271,14 +287,14 @@ export default function HomePage() {
             <span lang="zh-Hant" aria-hidden="true" className="zh absolute right-5 top-5 flex h-14 w-14 rotate-[-4deg] items-center justify-center bg-[#c8281f] text-center text-[0.95rem] leading-tight text-cream-50">會員<br />專用</span>
             <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">隱藏菜單</p>
             <h2 className="display mt-3 pr-16 text-[2.2rem] leading-tight sm:text-[2.8rem]">The Secret Menu</h2>
-            <p className="display mt-4 text-[1.2rem] leading-snug text-[#d9bf92]">My grandfather gave his recipes to a Chinatown restaurant. I can still order them. They&apos;re not on the menu.</p>
+            <p className="display mt-4 text-[1.2rem] leading-snug text-[#d9bf92]">My grandfather gave his recipes to a Chinatown restaurant, and I can still order the dishes that never made the menu.</p>
             <p className="lz-cap mb-0 mt-5 text-[#d4ad5f]">On the menu this month</p>
             <p className="mt-2 text-base leading-relaxed">{secret.body}</p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <a href={secret.href} className="btn-buy">Join</a>
               <a href="/membership" className="text-base">What&apos;s inside</a>
             </div>
-            <p className="display mb-0 mt-4 text-[1.3rem]">It&apos;s $75 a month. That&apos;s it.</p>
+            <p className="display mb-0 mt-4 text-[1.3rem]">$75 a month.</p>
             <p className="mb-0 mt-1 text-sm text-[#d9bf92]">{secret.detail}</p>
           </div>
         </div>
@@ -295,7 +311,7 @@ export default function HomePage() {
           </p>
         </div>
         <p className="mt-8 text-base text-[#d9bf92]">
-          Guest on Qiological and Learn Feng Shui, co-host of Deeper Down the Rabbit Hole, and named by Benebell Wen. Questions first? DM me MAP on Instagram, <a href="https://www.instagram.com/thezacharylui/">@thezacharylui</a>.
+          Questions first? DM me MAP on Instagram, <a href="https://www.instagram.com/thezacharylui/">@thezacharylui</a>.
         </p>
       </section>
     </article>

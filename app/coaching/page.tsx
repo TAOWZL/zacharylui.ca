@@ -103,7 +103,7 @@ export default function CoachingPage() {
         <div>
           <p className="kicker">Private coaching</p>
           <h1 className="display mt-2 text-[1.7rem] leading-tight text-zinc-50 sm:text-[2.6rem]">
-            One hour. You leave with a practice you can do on your own.
+            An hour on your own practice, and a working you can do at home without me.
           </h1>
           <p className="mt-4 text-base leading-relaxed text-zinc-300 sm:text-lg">
             Chinese medicine is magick. The map it uses to read the body, the five phases and the channels, also works on
@@ -123,11 +123,11 @@ export default function CoachingPage() {
           </p>
         </div>
         <img
-          src="/images/zac-coaching.jpg"
+          src="/images/lane-z/coaching.webp"
           alt="Zachary Lui in a black Chinese jacket, standing with palms open as he explains a qigong form"
           width={864}
           height={1080}
-          className="w-full rounded-lg border border-charcoal-800 object-cover"
+          className="w-full border border-[#a8843f] p-1.5 object-cover"
         />
       </header>
 
@@ -136,7 +136,7 @@ export default function CoachingPage() {
         <h2 className="heading-2 mt-2">Bring any of these</h2>
         <ul className="mt-5 grid grid-cols-1 gap-2">
           {TOPICS.map(([name, detail]) => (
-            <li key={name} className="rounded-md border border-charcoal-800 bg-charcoal-950/60 px-4 py-3">
+            <li key={name} className="border border-[#a8843f]/50 bg-[#1c0907]/60 px-4 py-3">
               <span className="text-zinc-100">{name}</span>
               <span className="text-zinc-400">, {detail}</span>
             </li>
@@ -149,7 +149,7 @@ export default function CoachingPage() {
         <h2 className="heading-2">How it works</h2>
         <ol className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
           {STEPS.map(([title, body], i) => (
-            <li key={title} className="rounded-lg border border-charcoal-800 bg-charcoal-950/60 p-5">
+            <li key={title} className="border border-[#a8843f]/50 bg-[#1c0907]/60 p-5">
               <p className="kicker">Step {i + 1}</p>
               <p className="mt-1 font-semibold text-zinc-100">{title}</p>
               <p className="mt-2 leading-relaxed text-zinc-300">{body}</p>
@@ -166,13 +166,13 @@ export default function CoachingPage() {
         </p>
       </section>
 
-      <section className="mt-14 flex flex-col items-start gap-5 rounded-lg border border-charcoal-800 bg-charcoal-950/60 p-5 sm:flex-row sm:items-center">
+      <section className="mt-14 flex flex-col items-start gap-5 border border-[#a8843f]/50 bg-[#1c0907]/60 p-5 sm:flex-row sm:items-center">
         <img
-          src="/images/zachary-headshot-2.jpg"
+          src="/images/lane-z/zac-portrait.webp"
           alt="Zachary Lui"
           width={96}
           height={96}
-          className="h-24 w-24 rounded-full object-cover"
+          className="h-28 w-24 border border-[#a8843f] object-cover object-top"
         />
         <div>
           <p className="font-semibold text-zinc-100">Zachary Lui</p>

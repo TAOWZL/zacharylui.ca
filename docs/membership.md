@@ -25,11 +25,11 @@ Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout 
 
 ## What you get
 
-- One recorded class a month, about an hour, on an operation from the Index, also cut into short chunks so you can go straight to the part you need. Audio versions are on the way.
+- One recorded class a month, about an hour, on an operation from the Index, also cut into short chunks so you can go straight to the part you need.
 - The recording of every class, yours while you stay subscribed.
 - Every new monograph after garlic. They go to members only. Garlic is 24 pages on one herb, sources itemised edition by edition, and it's [free with the Index](/free-index) so you can see the format first.
 - A short self-check at the end of each class, against the sources.
-- One drill by email every Monday morning, on the month's working. Practise it, send me what happened, and I send back a voice memo within seven days.
+- One drill by email every Monday morning, on the month's working. Practise it, send me what happened, and I send back a voice memo within seven days. Above 25 members, one recorded reply each week answers every message sent that week.
 
 Send your questions to zac@zacharylui.ca, and I answer them in the next class. You can also send one question a week by Instagram DM to @thezacharylui or by email, and get a voice memo back within seven days. Put SM at the start so I know it's yours, and leave out health details.
 
@@ -39,12 +39,12 @@ Each class trains a practice. No specific results are promised. Recordings and m
 
 - **Class 1, September 2026: Which Side of the Hill Are You On?** Yin and yang before the textbook. Opens the series **Before the Textbook**.
 - **Class 2, October 2026: Ghost Road 01, The Ghost Under Your Nose, 鬼宮 (Ghost Palace), with the primer.** The context for working the Thirteen Ghost Points from Sun Simiao's formulary. Recording released in November.
-- **December 14, 2026: a meta map of the mudras.** Worked through Spleen qi deficiency and Kūn (坤), the Earth seal, at a member's request.
+- **December 14, 2026: a meta map of the mudras.** Worked through Kūn (坤), the Earth seal, at a member's request.
 - **Next monograph: 鹽 (salt).** Members only, in the members' area when it lands.
 
 October opened the series **Walking the Ghost Road: The 13 Ghost Points of Sun Simiao**, one point per class in his order. Each class gives the etymology of the point's name, maps the state it holds, and works that state for inner transformation. Every class in the Secret Menu works this way: map the state, then work it.
 
-The library grows by one class every month. Join and every recording in it is yours.
+The library grows by one class every month. Join and every recording in it is yours while you stay subscribed.
 
 ## What the classes work
 

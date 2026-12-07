@@ -12,21 +12,19 @@ service:
 ---
 # Ritual Work
 
-*Ritual is spiritual work, not healthcare, and not a substitute for medical, mental health, legal, or other professional care. That line stays clean.*
-
-![An altar set with bronze figures, red candles, gold offering cups and spirits for offering](/images/altar.jpg)
+![Zac's working altar: deity statues on a red cloth, offerings in front](/images/lane-z/altar-deities.webp)
 
 ---
 
 ## What I do
 
-**Spirit work.** Spiritual and energetic work offered as Ritual, distinct from any clinical treatment. Not healthcare. Not a substitute for medical or mental health care.
+**Spirit work.** Spiritual and energetic work, offered as Ritual.
 
-**Protection and cleansing.** Spaces, objects, and situations. Not decorative, not for entertainment.
+**Protection and cleansing.** Spaces, objects, and situations.
 
 **Ancestor work.** Setting up the altar. Tending it. Offerings. Direct engagement with the line you come from, whether you know the names yet or not.
 
-**Deity petition and offering.** Specific deities, specific courts, specific needs. Not spiritual tourism. You come with a particular question and a particular relationship, or you come to build one. We figure out what fits.
+**Deity petition and offering.** Specific deities, specific courts, specific needs. You come with a particular question and a particular relationship, or you come to build one. We figure out what fits.
 
 **Situations that call for ceremony.** The ones where you already know nothing else will do the work.
 
@@ -38,13 +36,13 @@ There are two steps, and the first one often settles the question.
 
 ### A reading as a first step
 
-For private questions, start with a reading. This is where we look at the situation, figure out what the work actually is, and decide together whether commissioned Ritual is the right response or whether something else fits better. Often it is something else. A reading is $175 CAD + tax for a 60-minute session and resolves many questions on its own.
+For private questions, start with a reading. This is where we look at the situation, figure out what the work actually is, and decide together whether commissioned Ritual is the right response or whether something else fits better. Often it is something else. A reading is $175 CAD + tax for a 60-minute session.
 
 [Book a reading →](/divination)
 
 ### Commissioned Ritual
 
-If the Divination shows commissioned work is the right path, we move into Ritual. Commissioned Ritual begins at **$1,500** and scales from there based on scope, timing, and materials. Short and focused runs one way. Long and layered runs another. You will know the fee before anything begins and before any material is purchased on your behalf.
+If the Divination shows commissioned work is the right path, we move into Ritual. Commissioned Ritual begins at **$1,500** and scales from there based on scope, timing, and materials. You will know the fee before anything begins and before any material is purchased on your behalf.
 
 Not every request is taken. Some work I don't do. Some work isn't mine to do, it's yours. Some work needs a different practitioner, and if that is the case I will tell you so and point you somewhere useful if I can.
 
@@ -97,3 +95,5 @@ Every commission starts with a reading, 60 minutes, on Zoom or in person in Toro
 [Book a reading →](/divination)
 
 If you have already had a reading and want to talk about commissioned work, email [zac@zacharylui.ca](mailto:zac@zacharylui.ca).
+
+*Ritual is spiritual work, not healthcare, and not a substitute for medical, mental health, legal, or other professional care.*
