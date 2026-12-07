@@ -5,7 +5,7 @@ import StripeRef from "@/components/StripeRef";
 // Scope: magick and personal practice coaching, never health care.
 
 const DESCRIPTION =
-  "Private coaching in Chinese magick with Zachary Lui. Sixty minutes online, one on one. You leave with a practice built for your own life. $175 + tax.";
+  "Private coaching in Chinese magick with Zachary Lui. Sixty minutes online, one on one. You leave with a practice built for your own life. $175 CAD + tax.";
 
 // Stripe payment link (Wuji Xuan Life Wellness Ltd account). Charges tax at checkout.
 // Private sessions: pay first by Stripe; Stripe then redirects to cal.com/zacharylui/coaching to book.
@@ -31,7 +31,7 @@ const TOPICS: [string, string][] = [
 ];
 
 const STEPS: [string, string][] = [
-  ["Pay", "$175 + tax by card. Stripe adds the tax at checkout."],
+  ["Pay", "$175 CAD + tax by card. Stripe adds the tax at checkout."],
   ["Pick your time", "The next screen opens my calendar. Sessions are scheduled in Eastern time."],
   ["Meet on Zoom", "Sixty minutes. You tell me what you want to change. We end by going back over the exercises, so you know what to do next."]
 ];
@@ -96,14 +96,15 @@ function BookButton({ className = "", outline = false }: { className?: string; o
 export default function CoachingPage() {
   return (
     <article className="mx-auto max-w-4xl py-2 sm:py-10">
+      <span className="lz-plaque" aria-hidden="true"><span lang="zh-Hant" className="zh">指點</span></span>
       <StripeRef />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
 
-      <header className="grid grid-cols-1 items-center gap-8 sm:grid-cols-[1.25fr_1fr]">
+      <header className="grid grid-cols-1 gap-8">
         <div>
           <p className="kicker">Private coaching</p>
-          <h1 className="display mt-2 text-[1.7rem] leading-tight text-zinc-50 sm:text-[2.6rem]">
-            One hour. You leave with a practice you can do on your own.
+          <h1 className="display mt-2 text-[1.45rem] leading-tight text-zinc-50 sm:text-[2.6rem]">
+            An hour on your own practice, and a working you can do at home without me.
           </h1>
           <p className="mt-4 text-base leading-relaxed text-zinc-300 sm:text-lg">
             Chinese medicine is magick. The map it uses to read the body, the five phases and the channels, also works on
@@ -111,9 +112,10 @@ export default function CoachingPage() {
             you can do at home.
           </p>
           <p className="mt-6 text-lg font-semibold text-zinc-50">
-            $175 + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
+            $175 CAD + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
           </p>
-          <BookButton className="mt-4" />
+          <BookButton className="mt-4" outline />
+          <p className="mt-3 text-sm text-zinc-400">Pay, then pick your time on the next screen.</p>
           <p className="mt-5 text-sm text-zinc-400">
             Need a read on a decision instead?{" "}
             <a href="/divination" className="underline decoration-zinc-500 underline-offset-4 hover:text-zinc-50">
@@ -123,11 +125,11 @@ export default function CoachingPage() {
           </p>
         </div>
         <img
-          src="/images/zac-coaching.jpg"
-          alt="Zachary Lui in a black Chinese jacket, standing with palms open as he explains a qigong form"
-          width={864}
-          height={1080}
-          className="w-full rounded-lg border border-charcoal-800 object-cover"
+          src="/images/lane-z/coaching-seal.webp"
+          alt="Zachary Lui's hands held in the Earth seal against a maroon robe"
+          width={600}
+          height={450}
+          className="w-full max-h-[420px] border border-[#a8843f] p-1.5 object-cover"
         />
       </header>
 
@@ -136,9 +138,9 @@ export default function CoachingPage() {
         <h2 className="heading-2 mt-2">Bring any of these</h2>
         <ul className="mt-5 grid grid-cols-1 gap-2">
           {TOPICS.map(([name, detail]) => (
-            <li key={name} className="rounded-md border border-charcoal-800 bg-charcoal-950/60 px-4 py-3">
+            <li key={name} className="border border-[#a8843f]/50 bg-[#1c0907]/60 px-4 py-3">
               <span className="text-zinc-100">{name}</span>
-              <span className="text-zinc-400">, {detail}</span>
+              <span className="text-zinc-400">. {detail.charAt(0).toUpperCase() + detail.slice(1)}</span>
             </li>
           ))}
         </ul>
@@ -149,9 +151,9 @@ export default function CoachingPage() {
         <h2 className="heading-2">How it works</h2>
         <ol className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
           {STEPS.map(([title, body], i) => (
-            <li key={title} className="rounded-lg border border-charcoal-800 bg-charcoal-950/60 p-5">
-              <p className="kicker">Step {i + 1}</p>
-              <p className="mt-1 font-semibold text-zinc-100">{title}</p>
+            <li key={title} className="border border-[#a8843f]/50 bg-[#1c0907]/60 p-5">
+              <p lang="zh-Hant" className="zh m-0 text-[1.8rem] text-[#d4ad5f]">{["一", "二", "三"][i]}</p>
+              <p className="lz-sub mt-1">{title}</p>
               <p className="mt-2 leading-relaxed text-zinc-300">{body}</p>
             </li>
           ))}
@@ -166,23 +168,22 @@ export default function CoachingPage() {
         </p>
       </section>
 
-      <section className="mt-14 flex flex-col items-start gap-5 rounded-lg border border-charcoal-800 bg-charcoal-950/60 p-5 sm:flex-row sm:items-center">
+      <section className="mt-14 flex flex-col items-start gap-5 border border-[#a8843f]/50 bg-[#1c0907]/60 p-5 sm:flex-row sm:items-center">
         <img
-          src="/images/zachary-headshot-2.jpg"
+          src="/images/lane-z/zac-portrait.webp"
           alt="Zachary Lui"
           width={96}
           height={96}
-          className="h-24 w-24 rounded-full object-cover"
+          className="h-28 w-24 border border-[#a8843f] object-cover object-top"
         />
         <div>
-          <p className="font-semibold text-zinc-100">Zachary Lui</p>
+          <p className="lz-sub">Zachary Lui</p>
           <p className="mt-1 leading-relaxed text-zinc-300">
-            巫 (Wu), a shaman and folk priest, and a chaos magician working inside the Chinese system. He holds a Master
-            of Medical Qigong, carries 茅山上清 Mao Shan Shangqing Daoist transmission, and teaches Chinese medicine to
-            the people who practise it.
+            巫 (Wu), a shaman and Daoist folk priest, and a chaos magician working inside the Chinese system. He holds a Master
+            of Medical Qigong from Robert Youngs, and carries 茅山上清 Mao Shan Shangqing Daoist
+            transmission.
           </p>
-          <p className="mt-2 text-sm text-zinc-400">Every claim carries its source, edition named.</p>
-        </div>
+                  </div>
       </section>
 
       <section className="mt-14">
@@ -190,7 +191,7 @@ export default function CoachingPage() {
         <dl className="mt-5 space-y-5">
           {FAQ.map(([q, a]) => (
             <div key={q}>
-              <dt className="font-semibold text-zinc-100">{q}</dt>
+              <dt className="heading-3 m-0">{q}</dt>
               <dd className="mt-1 leading-relaxed text-zinc-300">{a}</dd>
             </div>
           ))}

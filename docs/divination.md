@@ -2,6 +2,7 @@
 title: "Mahjong Divination with Zachary Lui"
 description: "Mahjong divination with Zachary Lui, Wu and Daoist folk priest (Mao Shan Shangqing). Online or in person in Toronto, 60 minutes, $175 CAD plus tax, paid when you book."
 permalink: /divination
+zh: 占卜
 draft: false
 ogImage: /images/og-divination.jpg
 service:
@@ -14,19 +15,31 @@ service:
 
 # Mahjong Divination with Zachary Lui
 
-A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
+People book me for a decision they can't settle, a question of timing, a situation that won't move, or spiritual work they're already in the middle of.
 
 \$175 CAD + tax, 60 minutes. Online, or in person in Toronto.
 
 [Book online →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/65)
 
-[Or book in person in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+[Book in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+
+Both buttons open my booking page on Jane. Terms are below, under Price and booking.
+
+A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
 
 ![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/lane-z/reading-robe.webp)
 
+## From the table
+
+In a reading, I told someone they had a knack for a particular spirit. They'd never have picked it for themselves. They worked it, and that spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.
+
+> “His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner…”
+
+*Josh N.*
+
 ## What the tiles carry
 
-In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. The correspondences the tiles carry, the phases, directions and seasons, are what I teach inside the [Secret Menu](/membership), so members who book already know the language. How I read a spread stays at the table.
+In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. The correspondences the tiles carry, the phases, directions and seasons, are what I teach inside the [Secret Menu](/membership), so members who book already know the language. I don't teach how I read a spread.
 
 Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune-telling with tiles in China, including a divination manual printed in Canton in 1865. Mahjong, a later tile game, took shape in the second half of the 1800s.
 
@@ -36,21 +49,18 @@ Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune
 2. I sit with your question before we meet.
 3. We meet for 60 minutes, on Zoom or in person in Toronto. For Zoom, I email you the link before the reading. I draw the tiles and read them in front of you, and I tell you why each one says what it says.
 4. You leave with one thing to do, taken from the operations I teach: a talisman, a banishing, or spirit work, depending on what the tiles show.
-5. Bring a notebook. Readings aren't recorded and I don't send notes afterwards.
+5. Bring a notebook.
 
 ## Who reads
 
 I'm a Wu 巫 (wū), a shaman, and a Daoist folk priest. My Mao Shan Shangqing transmission and Master of Medical Qigong come from Robert Youngs, and I trained in ritual and magick under my master, Andrieh Vitimus.
 
-## From the table
-
-In a reading, I told someone they had a knack for a particular spirit. They'd never have picked it for themselves. They worked it. That spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.
-
 ## What a reading is for
 
-People book me for a decision they can't settle, a question of timing, a situation that won't move, or spiritual work they're already in the middle of.
-
 A reading is spiritual guidance. It is not medical, psychological, legal or financial advice. It does not diagnose, assess or treat anything, and health questions are outside its scope. No particular outcome is promised.
+
+
+Heard on Qiological, Black Beryl, Learn Feng Shui and Deeper Down the Rabbit Hole, and named by Benebell Wen in [Are Asian Folk Traditions "Pagan"?](https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/)
 
 ## Price and booking
 
@@ -60,7 +70,7 @@ A reading is spiritual guidance. It is not medical, psychological, legal or fina
 * Non-refundable.
 * One reschedule, with at least 48 hours' notice. Less notice, or a missed session (not joined within 15 minutes of the start), uses the reading.
 * If I have to move or cancel your reading, or a technical fault on my side stops it, you choose a new date or a full refund.
-* Not recorded.
+* Not recorded, and no notes are sent afterwards.
 
 I take eight readings a week, and Secret Menu members get first pick of the slots. If none suit you, check back or write to zac@zacharylui.ca.
 
@@ -70,7 +80,7 @@ Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout 
 
 [Book online](https://wujixuan.janeapp.com/#/staff_member/1/treatment/65)
 
-[Or book in person in Toronto](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+[Book in Toronto](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 Want the hour spent on your practice itself: energy work, correspondences, herbal magick? That is [Private Coaching →](/coaching)
 

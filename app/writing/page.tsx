@@ -107,8 +107,8 @@ export default function WritingPage() {
       <section className="offer-card-paper mt-16">
         <h2 className="font-display text-3xl font-semibold text-charcoal-950">The Secret Menu</h2>
         <p className="mt-3 text-lg leading-relaxed text-charcoal-950">
-          <strong>Free.</strong> The Secret Menu Index maps every operation running unlabeled in your training: what it
-          was, when it was cut, and where it is restored. Subscribers also get the sample monograph, garlic (大蒜).
+          <strong>Free.</strong> The Secret Menu Index maps the nine operations in your training: which still
+          run under other names, which were cut, and which is held back. Index sign-ups also get the sample monograph, garlic (大蒜).
         </p>
         <p className="mt-3 text-lg leading-relaxed text-charcoal-950">
           <strong>Paid.</strong> One recorded class a month from the Index, plus every monograph after garlic. $75 CAD a

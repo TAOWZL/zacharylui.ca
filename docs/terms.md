@@ -35,7 +35,7 @@ Recordings and monographs are for your personal use. Do not share, resell or rep
 
 ## Price and billing
 
-Founding rate: the three members who joined at $45 CAD a month plus 13% HST ($5.85), $50.85 CAD a month in total, by Friday, October 9, 2026 at 11:59 pm Eastern keep it for as long as they stay subscribed. The founding rate is not offered to new members.
+Founding rate: the three members who joined by Friday, October 9, 2026 at 11:59 pm Eastern pay $45 CAD a month plus 13% HST ($5.85), $50.85 CAD in total, for as long as they stay subscribed. The founding rate is not offered to new members.
 
 From Saturday, October 10, 2026 at 12:00 am Eastern, the price for new members is \$75 CAD a month plus 13% HST (\$9.75), \$84.75 CAD a month in total. This rate is limited to the first 20 members who join at it, and those 20 keep it for as long as they stay subscribed. Once 20 members have joined at this rate, the price for new members goes up, and the new price is shown on the checkout page before you join.
 

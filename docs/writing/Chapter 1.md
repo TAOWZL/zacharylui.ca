@@ -134,7 +134,7 @@ Who I am, what the credentials cover, how I handle the Chinese, and the full sco
 
 The classical readings here follow the translations named below; where none is named, the rendering is mine. Practitioners from other streams read some of these passages differently.
 
-*Zachary Lui, Daoist priest by transmission, Mao Shan Shangqing (茅山上清). The reading, ritual and teaching work described on this page is not health care.*
+*Zachary Lui, Daoist folk priest by transmission, Mao Shan Shangqing (茅山上清). The reading, ritual and teaching work described on this page is not health care.*
 
 ---
 
