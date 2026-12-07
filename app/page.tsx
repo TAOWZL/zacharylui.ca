@@ -170,7 +170,7 @@ export default function HomePage() {
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
         </div>
-        <p className="mb-0 mt-3 text-sm text-[#d9bf92]">Opens my booking page on Jane. Non-refundable, one reschedule with 48 hours&apos; notice.</p>
+        <p className="mb-0 mt-3 text-sm text-[#d9bf92]">Opens my booking page on Jane. One reschedule with 48 hours&apos; notice.</p>
               </div>
       </div>
 
@@ -243,7 +243,7 @@ export default function HomePage() {
 
       <section id="readings" className="grid items-center gap-10 pt-16 text-left sm:pt-24 md:grid-cols-2 md:gap-14">
         <div className="border border-[#a8843f] p-2">
-          <img src="/images/lane-z/teaching.webp" alt="Zachary Lui laughing as he shuffles mahjong tiles at a reading" width={1040} height={780} loading="lazy" className="block aspect-[4/3] w-full object-cover" />
+          <img src="/images/lane-z/teaching.webp" alt="Zachary Lui in a red robe and cap, smiling as he shuffles mahjong tiles" width={1040} height={780} loading="lazy" className="block aspect-[4/3] w-full object-cover" />
         </div>
         <div>
           <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">後房占卜</p>
@@ -275,7 +275,7 @@ export default function HomePage() {
       <section aria-label="The Secret Menu" className="pt-16 sm:pt-24">
         <div className="lz-rule" aria-hidden="true"><span /></div>
         <div className="mx-auto mt-10 grid max-w-5xl overflow-hidden border border-[#d4ad5f] bg-[#1c0907] text-left md:grid-cols-2">
-          <img src="/images/lane-z/altar-red.webp" alt="Zachary Lui's working altar: Caishen, deity statues, lanterns and offerings on a red cloth" width={1139} height={908} loading="lazy" className="h-full min-h-[280px] w-full object-cover" />
+          <img src="/images/lane-z/altar-deities.webp" alt="Zachary Lui's altar: porcelain Fu, Lu, Shou and a gold Caishen with gold cups on red and gold cloth" width={1100} height={1084} loading="lazy" className="h-full min-h-[280px] w-full object-cover" />
           <div className="relative p-7 sm:p-10">
             <span lang="zh-Hant" aria-hidden="true" className="zh absolute right-5 top-5 flex h-14 w-14 rotate-[-4deg] items-center justify-center bg-[#c8281f] text-center text-[0.95rem] leading-tight text-cream-50">會員<br />專用</span>
             <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">隱藏菜單</p>

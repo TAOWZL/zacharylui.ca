@@ -730,3 +730,7 @@ body:has(.lane-z) { overflow-x: clip; }
   }
   .lane-z .content-shell.prose > blockquote + p:has(> em:only-child) { text-align: center; margin-top: -1.5rem; }
 }
+
+/* Price lines in the booking card break as a pair, never stranding "tax". Quote text in the room's serif. */
+.lane-z .lz-card .lz-card-price { text-wrap: balance; }
+.lane-z blockquote p { font-family: "Bodoni Moda", "Noto Serif TC", Didot, serif !important; font-weight: 500; }

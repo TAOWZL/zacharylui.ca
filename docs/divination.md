@@ -41,7 +41,7 @@ Both buttons open my booking page on Jane. Terms are below, under Price and book
 
 A mahjong set has 144 tiles. I read what's in front of me first, then the pattern the tiles make, then what you can do about it. You watch me do it, and you can stop me and ask why.
 
-![Zachary Lui at the table, shuffling mahjong tiles](/images/lane-z/teaching.webp)
+![Zachary Lui in a red robe and cap, smiling as he shuffles mahjong tiles](/images/lane-z/teaching.webp)
 
 ## From the table
 

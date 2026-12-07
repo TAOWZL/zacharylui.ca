@@ -74,7 +74,7 @@ Every claim carries its source, edition named.
 
 ## Who teaches it
 
-![Zachary Lui smiling in Daoist robes as he shuffles mahjong tiles at a reading](/images/lane-z/teaching.webp)
+![Zachary Lui in a red robe and cap, smiling as he shuffles mahjong tiles](/images/lane-z/teaching.webp)
 
 Zachary Lui, Wu (巫), a shaman and Daoist folk priest. He carries 茅山上清 (Mao Shan Shangqing) Daoist transmission and Master of Medical Qigong from the late Robert Youngs, and works 唐密 (Tangmi), Chinese Esoteric Buddhism. His master in magick is Andrieh Vitimus.
 

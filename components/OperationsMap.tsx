@@ -41,7 +41,7 @@ export default function OperationsMap() {
               <span className="text-sm tracking-[0.15em] text-gold-400">{op.n}</span>
               </span>
               <span className="block min-w-0">
-                <span className="block font-display text-base font-semibold leading-snug text-cream-100 min-[480px]:text-lg">
+                <span className="block font-display text-base font-semibold leading-snug text-cream-100 [overflow-wrap:normal] [word-break:keep-all] min-[480px]:text-base lg:text-lg">
                   {op.name}
                 </span>
                 {op.gloss ? <span className="block text-sm text-zinc-300 min-[480px]:text-base">{op.gloss}</span> : null}
