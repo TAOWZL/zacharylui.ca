@@ -92,7 +92,7 @@ export default function FreeIndexPage() {
 
       <section className="mt-14 flex flex-col items-start gap-5 rounded-lg border border-charcoal-800 bg-charcoal-950/60 p-5 sm:flex-row sm:items-center">
         <img
-          src="/images/lane-z/zac-portrait.webp"
+          src="/images/lane-z/zac-smile.webp"
           alt="Zachary Lui"
           width={96}
           height={96}

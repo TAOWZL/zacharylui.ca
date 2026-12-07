@@ -178,9 +178,9 @@ export default function HomePage() {
         <figure className="mx-auto m-0 w-[62%] max-w-[300px] border border-[#d4ad5f] p-1.5 md:w-full">
           <img
             src="/images/lane-z/zac-portrait.webp"
-            alt="Zachary Lui in a maroon changshan, smiling"
-            width={800}
-            height={1000}
+            alt="Zachary Lui in a maroon changshan and dark beads"
+            width={1100}
+            height={1324}
             className="block h-auto w-full"
           />
         </figure>
