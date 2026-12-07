@@ -45,7 +45,7 @@ Each class trains a practice. No specific results are promised. Recordings and m
 
 - **Class 1, September 2026: Which Side of the Hill Are You On?** Yin and yang before the textbook. Opens the series **Before the Textbook**.
 - **Class 2, October 2026: Ghost Road 01, The Ghost Under Your Nose, 鬼宮 (Ghost Palace), with the primer.** The context for working the Thirteen Ghost Points from Sun Simiao's formulary. Recording released in November.
-- **December 14, 2026: a meta map of the mudras.** Worked through Kūn (坤), the Earth seal, at a member's request.
+- **December 2026 class, December 14: a meta map of the mudras.** Worked through Kūn (坤), the Earth seal, at a member's request.
 
 October opened the series **Walking the Ghost Road: The 13 Ghost Points of Sun Simiao**, one point per class in his order. Each class gives the etymology of the point's name, maps the state it holds, and works that state for inner transformation.
 

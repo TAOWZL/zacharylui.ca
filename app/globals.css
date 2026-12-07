@@ -661,9 +661,22 @@ body:has(.lane-z) { overflow-x: clip; }
   .lane-z .prose p:has(> a.button-link:only-child) > a.button-link { display: flex; width: 100%; justify-content: center; }
 }
 /* Coaching and the Index page use the same body size as the other inner pages. */
-.lane-z article.mx-auto p:not([class*="text-sm"]):not(.lz-cap):not(.kicker):not(.lz-sub):not(.display):not([class*="heading"]) { font-size: 1.125rem; }
+.lane-z article.mx-auto p:not([class*="text-sm"]):not(.lz-cap):not(.kicker):not(.lz-sub):not(.display):not([class*="heading"]) { font-size: 1.25rem; }
 .lane-z article.mx-auto .kicker { display: none; }
 
 /* Inner pages: a readable text column, rules and photos to match it. */
 .lane-z .content-shell.prose { max-width: 760px !important; }
 .lane-z .content-shell .content-image { width: 100%; max-width: 100%; max-height: 640px; height: auto; object-fit: cover; object-position: center 30%; }
+
+/* Coaching and the Index page sit on the same frame as the markdown inner pages. */
+.lane-z article.mx-auto { max-width: 760px !important; padding-top: 0 !important; }
+.lane-z article.mx-auto h1 { font-size: 2.25rem !important; line-height: 1.1; }
+@media (max-width: 639px) { .lane-z article.mx-auto h1 { font-size: 1.75rem !important; } }
+.lane-z article.mx-auto li[class*="border"] { border: 0 !important; border-bottom: 1px solid rgba(212,173,95,0.35) !important; background: transparent !important; padding-left: 0; padding-right: 0; }
+@media (max-width: 639px) {
+  .lane-z article.mx-auto a.btn-buy-outline, .lane-z article.mx-auto a.btn-buy { display: flex; width: 100%; justify-content: center; }
+  .lane-z .footer-shell ul.grid { grid-template-columns: 1fr; }
+}
+/* Forms in the room: lacquer fields, gold borders, gold radios. */
+.lane-z input[type="text"], .lane-z input[type="email"] { background: #1c0907 !important; border: 1px solid var(--lz-gold2) !important; color: var(--lz-cream) !important; }
+.lane-z input[type="radio"], .lane-z input[type="checkbox"] { accent-color: #d4ad5f; }

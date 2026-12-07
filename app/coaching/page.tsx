@@ -100,7 +100,7 @@ export default function CoachingPage() {
       <StripeRef />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
 
-      <header className="grid grid-cols-1 items-center gap-8 sm:grid-cols-[1.25fr_1fr]">
+      <header className="grid grid-cols-1 gap-8">
         <div>
           <p className="kicker">Private coaching</p>
           <h1 className="display mt-2 text-[1.45rem] leading-tight text-zinc-50 sm:text-[2.6rem]">
@@ -129,7 +129,7 @@ export default function CoachingPage() {
           alt="Zachary Lui's hands held in the Earth seal against a maroon robe"
           width={600}
           height={450}
-          className="w-full border border-[#a8843f] p-1.5 object-cover"
+          className="w-full max-h-[420px] border border-[#a8843f] p-1.5 object-cover"
         />
       </header>
 

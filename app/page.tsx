@@ -42,7 +42,7 @@ const OFFERS: Offer[] = [
   {
     kicker: "Membership",
     name: "The Secret Menu",
-    body: "One recorded class a month, also cut into short chunks, and each one trains a working. December 14 opens a meta map of the mudras, worked through Kūn (坤), the Earth seal. Every Monday a drill on the month's working arrives by email, and I answer what you send by voice memo within seven days, or in one weekly recorded reply above 25 members.",
+    body: "One recorded class a month, also cut into short chunks, and each one trains a working. December's class, on December 14, opens a meta map of the mudras, worked through Kūn (坤), the Earth seal. Every Monday a drill on the month's working arrives by email, and I answer what you send by voice memo within seven days, or in one weekly recorded reply above 25 members.",
     detail: "$75 CAD a month + tax. The first 20 members keep that rate. Cancel any time.",
     cta: "Join The Secret Menu",
     href: "https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu",
@@ -53,7 +53,7 @@ const OFFERS: Offer[] = [
     kicker: "Commissioned",
     name: "Ritual Work",
     body: "Protection and cleansing, ancestor work, deity petition and offering, from the Tangmi, Daoist and Wu lineages. Every commission begins with a divination session, and not every request is taken.",
-    detail: "From $1,500, quoted before anything begins.",
+    detail: "Quotes start at $1,500 CAD + tax. You get the quote before anything begins.",
     cta: "About ritual work",
     href: "/ritual"
   }
@@ -227,7 +227,7 @@ export default function HomePage() {
           <a href="/divination"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">占卜</span><span className="display text-xl">Readings</span><span className="lz-cap text-[#d9bf92]">$175</span></a>
           <a href="/membership"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">隱藏菜單</span><span className="display text-xl">Secret Menu</span><span className="lz-cap text-[#d9bf92]">$75 a month</span></a>
           <a href="/coaching"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">指點</span><span className="display text-xl">Coaching</span><span className="lz-cap text-[#d9bf92]">$175</span></a>
-          <a href="/ritual"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">法事</span><span className="display text-xl">Ritual work</span><span className="lz-cap text-[#d9bf92]">From $1,500</span></a>
+          <a href="/ritual"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">法事</span><span className="display text-xl">Ritual work</span><span className="lz-cap text-[#d9bf92]">Quotes from $1,500</span></a>
           <a href="/free-index"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">免費</span><span className="display text-xl">The Index</span><span className="lz-cap text-[#d4ad5f]">Free</span></a>
         </div>
       </section>

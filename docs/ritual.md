@@ -12,7 +12,7 @@ service:
 ---
 # Ritual Work
 
-Protection, cleansing, ancestor and deity work from the Tangmi, Daoist and Wu lineages. Every commission starts with a reading, \$175 CAD + tax. Ritual is quoted from \$1,500.
+Protection, cleansing, ancestor and deity work from the Tangmi, Daoist and Wu lineages. Every commission starts with a reading, \$175 CAD + tax. Ritual quotes start at \$1,500 CAD + tax.
 
 [Book a reading →](/divination)
 
@@ -44,7 +44,7 @@ For private questions, start with a reading. This is where we look at the situat
 
 ### Commissioned ritual
 
-If the reading shows commissioned work is the right path, we move into ritual. Commissioned ritual begins at **$1,500** and scales from there based on scope, timing, and materials. You will know the fee before anything begins and before any material is purchased on your behalf.
+If the reading shows commissioned work is the right path, we move into ritual. Quotes for commissioned ritual start at **\$1,500 CAD + tax** and go up with scope, timing and materials. The fee is paid in one lump sum, with no payment plans. You will know the fee before anything begins and before any material is purchased on your behalf.
 
 I don't take every request. Some work is yours to do, and some needs a different practitioner. If so, I'll tell you and point you somewhere useful.
 
@@ -74,7 +74,7 @@ Every commission starts with a 60-minute reading, \$175 CAD plus tax, on Zoom or
 
 ### How much does ritual work cost?
 
-Commissioned ritual begins at \$1,500 and scales with scope, timing and materials. You know the fee before anything begins and before any material is bought on your behalf.
+Quotes start at \$1,500 CAD + tax and go up with scope, timing and materials. It is paid in one lump sum, with no payment plans. You know the fee before anything begins and before any material is bought on your behalf.
 
 ### Which lineages does the work come from?
 
