@@ -36,7 +36,7 @@ const OFFERS: Offer[] = [
   {
     kicker: "One to one",
     name: "Readings",
-    body: "I read mahjong tiles on a red cloth. You bring one question: a business call, a move, a decision you keep circling back to. I read what's going on and the paths in front of you, and we work out your best move. Or spend the hour as coaching on your own practice.",
+    body: "I read mahjong tiles on a red cloth. You bring your questions: a business call, a move, the decisions you keep circling back to. I read what's going on and the paths in front of you, and we work out your best moves. Or spend the hour as coaching on your own practice.",
     detail: "$175 CAD + tax, 60 minutes. On Zoom, or in person in Toronto. Eight readings a week, and Secret Menu members get first pick.",
     cta: "Book a reading",
     href: "/divination",
