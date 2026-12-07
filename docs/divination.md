@@ -33,7 +33,7 @@ A mahjong set has 144 tiles. I read them the way I was taught to read any set of
 
 In a reading, I told someone they had a knack for a particular spirit. They'd never have picked it for themselves. They worked it, and that spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.
 
-> "…listening to many of his interviews and lectures before deciding to try him out for myself. His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner…"
+> “…listening to many of his interviews and lectures before deciding to try him out for myself. His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner…”
 
 *Josh N.*
 

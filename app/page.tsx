@@ -127,12 +127,6 @@ const JSON_LD = {
           url: "https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/",
           datePublished: "2026-02-19",
           author: { "@type": "Person", name: "Benebell Wen" }
-        },
-        {
-          "@type": "NewsArticle",
-          url: "https://www.theglobeandmail.com/life/adv/article-best-exercises-to-aid-in-digestion/",
-          publisher: { "@type": "Organization", name: "The Globe and Mail" },
-          about: "Qigong"
         }
       ]
     },
@@ -171,7 +165,7 @@ export default function HomePage() {
         </div>
         <p className="display mx-auto mb-0 mt-7 max-w-xl text-[1.5rem] leading-snug text-[#d4ad5f] sm:text-[1.6rem]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
         <p className="lz-cap mb-0 mt-2 text-[#d9bf92]">What I tell people at the table</p>
-        <p className="mx-auto mb-0 mt-5 max-w-xl text-lg text-[#f1dcb8]">Mahjong divination with Zachary Lui. 60 minutes, $175 + tax, on Zoom or in Toronto.</p>
+        <p className="mx-auto mb-0 mt-5 max-w-xl text-lg text-[#f1dcb8]">Mahjong divination with Zachary Lui. 60 minutes, $175 + tax, on Zoom or in Toronto. You leave with one thing to do: a talisman, a banishing or spirit work, depending on what the tiles show.</p>
         <div className="mt-4 flex flex-wrap justify-center gap-3 [&>a]:min-w-[15rem] [&>a]:justify-center max-sm:[&>a]:w-full">
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>

@@ -642,7 +642,7 @@ body:has(.lane-z) { overflow-x: clip; }
 .lane-z .lz-sub { font-family: "Bodoni Moda", Didot, serif; font-weight: 600; font-size: 1.3rem; color: var(--lz-cream); }
 @media (min-width: 768px) {
   .lane-z nav[aria-label="Main"] { flex-wrap: nowrap; }
-  .lane-z nav[aria-label="Main"] a { letter-spacing: 0.12em; padding-left: 0.55rem !important; padding-right: 0.55rem !important; }
+  .lane-z nav[aria-label="Main"] a { letter-spacing: 0.1em; padding-left: 0.4rem !important; padding-right: 0.4rem !important; }
 }
 
 /* Lazy images never sit as empty frames; inner-page photos align with the text. */
@@ -663,3 +663,7 @@ body:has(.lane-z) { overflow-x: clip; }
 /* Coaching and the Index page use the same body size as the other inner pages. */
 .lane-z article.mx-auto p:not([class*="text-sm"]):not(.lz-cap):not(.kicker):not(.lz-sub):not(.display):not([class*="heading"]) { font-size: 1.125rem; }
 .lane-z article.mx-auto .kicker { display: none; }
+
+/* Inner pages: a readable text column, rules and photos to match it. */
+.lane-z .content-shell.prose { max-width: 46rem !important; }
+.lane-z .content-shell .content-image { width: 100%; max-width: 100%; max-height: none; height: auto; object-fit: cover; }

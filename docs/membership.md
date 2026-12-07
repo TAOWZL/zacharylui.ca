@@ -10,7 +10,7 @@ service:
 ---
 # The Secret Menu
 
-**Work the medicine you already practise.**
+Work the medicine you already practise.
 
 \$75 CAD a month + tax, \$84.75 in total. Cancel any time.
 
@@ -18,7 +18,7 @@ service:
 
 You say qi, shen and the five phases all day. Ask how they work and the explanation hits a floor, somewhere around the year the textbook was written.
 
-In The Secret Menu you work the rest of it, for yourself, in your own life, one operation at a time, with me.
+In The Secret Menu you work the rest of it in your own life, one operation at a time, with me.
 
 ![A red-ink talisman written by Zachary Lui on yellow paper, beside a dark bowl](/images/lane-z/talisman.webp)
 
@@ -49,7 +49,7 @@ Each class trains a practice. No specific results are promised. Recordings and m
 
 October opened the series **Walking the Ghost Road: The 13 Ghost Points of Sun Simiao**, one point per class in his order. Each class gives the etymology of the point's name, maps the state it holds, and works that state for inner transformation.
 
-The library grows by one class every month. Join and every recording in it is yours while you stay subscribed.
+The library grows by one class every month.
 
 ## What the classes work
 
@@ -97,7 +97,7 @@ Practitioners who use qi, shen and the five phases and want to work the rest of 
 
 ### How do I cancel?
 
-Email zac@zacharylui.ca from the address you joined with, and every future charge stops. Recordings stay yours while you're subscribed.
+Email zac@zacharylui.ca from the address you joined with, and every future charge stops.
 
 ### Is this a clinical course?
 

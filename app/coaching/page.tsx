@@ -103,7 +103,7 @@ export default function CoachingPage() {
       <header className="grid grid-cols-1 items-center gap-8 sm:grid-cols-[1.25fr_1fr]">
         <div>
           <p className="kicker">Private coaching</p>
-          <h1 className="display mt-2 text-[1.7rem] leading-tight text-zinc-50 sm:text-[2.6rem]">
+          <h1 className="display mt-2 text-[1.45rem] leading-tight text-zinc-50 sm:text-[2.6rem]">
             An hour on your own practice, and a working you can do at home without me.
           </h1>
           <p className="mt-4 text-base leading-relaxed text-zinc-300 sm:text-lg">
@@ -140,7 +140,7 @@ export default function CoachingPage() {
           {TOPICS.map(([name, detail]) => (
             <li key={name} className="border border-[#a8843f]/50 bg-[#1c0907]/60 px-4 py-3">
               <span className="text-zinc-100">{name}</span>
-              <span className="text-zinc-400">, {detail}</span>
+              <span className="text-zinc-400">. {detail.charAt(0).toUpperCase() + detail.slice(1)}</span>
             </li>
           ))}
         </ul>
