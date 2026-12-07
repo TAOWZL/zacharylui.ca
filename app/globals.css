@@ -665,5 +665,5 @@ body:has(.lane-z) { overflow-x: clip; }
 .lane-z article.mx-auto .kicker { display: none; }
 
 /* Inner pages: a readable text column, rules and photos to match it. */
-.lane-z .content-shell.prose { max-width: 46rem !important; }
-.lane-z .content-shell .content-image { width: 100%; max-width: 100%; max-height: none; height: auto; object-fit: cover; }
+.lane-z .content-shell.prose { max-width: 760px !important; }
+.lane-z .content-shell .content-image { width: 100%; max-width: 100%; max-height: 640px; height: auto; object-fit: cover; object-position: center 30%; }
