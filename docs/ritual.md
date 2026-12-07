@@ -16,7 +16,7 @@ Protection, cleansing, ancestor and deity work from the Tangmi, Daoist and Wu li
 
 [Book a reading →](/divination)
 
-![Zachary Lui's working altar: deity statues on a red cloth, offerings in front](/images/lane-z/altar-deities.webp)
+![Zachary Lui's working altar: a gold Caishen and deity statues on a red cloth, with fruit, spirits and paper offerings in front](/images/lane-z/altar-red.webp)
 
 ---
 
