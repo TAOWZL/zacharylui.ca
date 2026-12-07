@@ -2,6 +2,7 @@
 title: "Mahjong Divination with Zachary Lui"
 description: "Mahjong divination with Zachary Lui, Wu and Daoist folk priest (Mao Shan Shangqing). Online or in person in Toronto, 60 minutes, $175 CAD plus tax, paid when you book."
 permalink: /divination
+zh: 占卜
 draft: false
 ogImage: /images/og-divination.jpg
 service:
@@ -36,7 +37,7 @@ Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune
 2. I sit with your question before we meet.
 3. We meet for 60 minutes, on Zoom or in person in Toronto. For Zoom, I email you the link before the reading. I draw the tiles and read them in front of you, and I tell you why each one says what it says.
 4. You leave with one thing to do, taken from the operations I teach: a talisman, a banishing, or spirit work, depending on what the tiles show.
-5. Bring a notebook. Readings aren't recorded and I don't send notes afterwards.
+5. Bring a notebook.
 
 ## Who reads
 

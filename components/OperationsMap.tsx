@@ -1,5 +1,5 @@
 // The nine operations from the Secret Menu Index, drawn as a 3x3 seal grid.
-// Status follows the Index: six already run in clinic unlabeled, two were cut, one is held back.
+// Status follows the Index: six still run in the standard curriculum under other names, two were cut, one is held back.
 // Tiles with a video on /watch link to that section.
 type Op = { n: string; name: string; glyph: string; gloss: string; status: "clinic" | "cut" | "held"; watch?: string };
 
@@ -11,7 +11,7 @@ const OPS: Op[] = [
   { n: "05", name: "Gnosis", glyph: "存思", gloss: "visualisation", status: "clinic" },
   { n: "06", name: "Illumination", glyph: "養生", gloss: "nourishing life", status: "clinic" },
   { n: "07", name: "Banishing", glyph: "汗吐下", gloss: "the three doors", status: "clinic" },
-  { n: "08", name: "Spirit work", glyph: "祝由", gloss: "ritual healing by charm", status: "cut", watch: "spirit-work" },
+  { n: "08", name: "Spirit work", glyph: "祝由", gloss: "ritual work by incantation", status: "cut", watch: "spirit-work" },
   { n: "09", name: "The ninth", glyph: "", gloss: "", status: "held" }
 ];
 
@@ -71,7 +71,7 @@ export default function OperationsMap() {
         })}
       </ol>
       <figcaption className="mt-3 text-base text-zinc-400">
-        The nine operations of the Secret Menu Index. Six already run in clinic without the name, two were cut, one is held
+        The nine operations of the Secret Menu Index. Six still run in the standard curriculum under other names, two were cut, one is held
         back. Tiles with a lesson link to it. The Secret Menu works one operation per class.
       </figcaption>
     </figure>

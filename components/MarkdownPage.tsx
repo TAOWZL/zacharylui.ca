@@ -101,7 +101,7 @@ export function MarkdownPage({ doc }: Props) {
 
   const renderMarkdown = (content: string) => (
     <ReactMarkdown
-      remarkPlugins={[remarkGfm, remarkMath]}
+      remarkPlugins={[remarkGfm, [remarkMath, { singleDollarTextMath: false }]]}
       rehypePlugins={[
         rehypeSlug,
         rehypeKatex,
@@ -116,7 +116,16 @@ export function MarkdownPage({ doc }: Props) {
               </div>
             ),
             h1: ({ children, id }) =>
-              hasHero ? null : <h1 id={id} className={showTitle ? "heading-1 heading-1-visible" : "heading-1"}>{children}</h1>,
+              hasHero ? null : (
+                <>
+                  {showTitle && doc.data.zh ? (
+                    <span className="lz-plaque not-prose" aria-hidden="true">
+                      <span lang="zh-Hant" className="zh">{String(doc.data.zh)}</span>
+                    </span>
+                  ) : null}
+                  <h1 id={id} className={showTitle ? "heading-1 heading-1-visible" : "heading-1"}>{children}</h1>
+                </>
+              ),
             h2: ({ children, id }) => (
               <h2 id={id} className="heading-2">{children}</h2>
             ),

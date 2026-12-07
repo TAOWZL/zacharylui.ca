@@ -41,7 +41,7 @@ export default function StickyCta() {
         className={`fixed inset-x-0 bottom-0 z-40 border-t border-charcoal-800 bg-charcoal-950/95 px-4 py-3 backdrop-blur transition-transform duration-200 sm:hidden ${hidden ? "translate-y-full" : ""}`}
         aria-hidden={hidden}
       >
-        <a href={action.href} className="btn-buy flex w-full justify-center self-auto" tabIndex={hidden ? -1 : undefined}>
+        <a href={action.href} className={`${pathname === "/membership" ? "btn-buy" : "btn-buy-outline bg-[#560b09]"} flex w-full justify-center self-auto`} tabIndex={hidden ? -1 : undefined}>
           {action.label} →
         </a>
       </div>

@@ -158,9 +158,10 @@ export default function HomePage() {
       <div className="pt-2 sm:pt-6">
         <div className="inline-block border-[6px] border-[#3a1a0e] bg-[#120605] px-8 pb-4 pt-5 shadow-[0_14px_30px_rgba(0,0,0,0.45)] outline outline-2 -outline-offset-[12px] outline-[#a8843f] sm:px-14">
           <p lang="zh-Hant" className="zh m-0 pl-[0.3em] text-[2.6rem] leading-none tracking-[0.3em] text-[#d4ad5f] sm:text-[4.4rem]">巫占卜</p>
-          <p className="lz-cap mb-0 mt-3 text-[#d9bf92]">Readings · Teaching · Ritual</p>
+          <p className="lz-cap mb-0 mt-3 whitespace-nowrap text-[#d9bf92] max-sm:!tracking-[0.12em]">Readings · Teaching · Ritual</p>
         </div>
-        <p className="mx-auto mb-0 mt-6 max-w-xl text-lg text-[#f1dcb8]">Mahjong divination with Zachary Lui. 60 minutes, $175 + tax, on Zoom or in Toronto.</p>
+        <p className="display mx-auto mb-0 mt-7 max-w-xl text-[1.5rem] leading-snug text-[#d4ad5f] sm:text-[1.8rem]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
+        <p className="mx-auto mb-0 mt-4 max-w-xl text-lg text-[#f1dcb8]">Mahjong divination with Zachary Lui. 60 minutes, $175 + tax, on Zoom or in Toronto.</p>
         <div className="mt-4 flex flex-wrap justify-center gap-3">
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
@@ -199,7 +200,6 @@ export default function HomePage() {
         <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[#d4ad5f] md:mx-0">
           Daoist folk priest of the Mao Shan Shangqing (<span lang="zh-Hant">茅山上清</span>) transmission and Master of Medical Qigong, from Robert Youngs. Magick under Andrieh Vitimus.
         </p>
-        <p className="mt-6 text-base md:text-left"><a href="/divination">How a reading runs</a></p>
         </div>
       </section>
 
@@ -245,19 +245,19 @@ export default function HomePage() {
           <img src="/images/lane-z/altar-deities.webp" alt="Zachary Lui's altar: porcelain Fu, Lu, Shou and a gold Caishen with gold cups on red and gold cloth" width={1100} height={1084} loading="lazy" className="aspect-[3/4] w-full object-cover object-[62%_20%]" />
           <img src="/images/lane-z/talisman-water.webp" alt="A bowl of talisman water by a lattice window" width={900} height={506} loading="lazy" className="aspect-[3/4] w-full object-cover" />
           <img src="/images/lane-z/earth-seal.webp" alt="Hands held in the Earth seal over a red robe" width={600} height={450} loading="lazy" className="aspect-[3/4] w-full object-cover" />
-          <img src="/images/lane-z/candle-altar.webp" alt="An altar with candles, cups and a deity statue on red cloth" width={769} height={900} loading="lazy" className="aspect-[3/4] w-full object-cover" />
         </div>
       </section>
 
       <section id="readings" className="grid items-center gap-10 pt-16 text-left sm:pt-24 md:grid-cols-2 md:gap-14">
         <div className="border border-[#a8843f] p-2">
-          <img src="/images/lane-z/back-room.webp" alt="Zachary Lui in a red robe, hand at his chin, reading the tiles spread on the table" width={1000} height={800} loading="lazy" className="block aspect-[5/4] w-full object-cover" />
+          <img src="/images/lane-z/reading-robe.webp" alt="Zachary Lui in a red robe and cap, chin on his fist, reading the tiles spread on the table" width={800} height={1000} loading="lazy" className="block aspect-[4/5] w-full object-cover" />
         </div>
         <div>
           <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">後房占卜</p>
           <h2 className="display mt-3 text-[2.4rem] leading-tight sm:text-[3.2rem]">The back room</h2>
           <p className="mt-5 text-lg leading-relaxed">Bring your questions. I read the tiles on a red cloth, and we work out your best moves.</p>
-          <p className="display mt-4 text-[1.4rem] leading-snug text-[#d4ad5f]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
+          <p className="lz-cap mb-0 mt-6 text-[#d4ad5f]">From the table</p>
+          <p className="mt-2 text-base leading-relaxed text-[#d9bf92]">In a reading, I told someone they had a knack for a particular spirit. They&apos;d never have picked it for themselves. They worked it, and that spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.</p>
           <p className="lz-cap mt-5 text-[#d9bf92]">$175 + tax · 60 minutes · online or Toronto</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>

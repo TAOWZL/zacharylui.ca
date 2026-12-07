@@ -51,8 +51,8 @@ export default function FreeIndexPage() {
         <p className="kicker">Entry 01, from the Index</p>
         <p className="mt-3 text-lg font-semibold text-zinc-50">Divination</p>
         <p className="mt-2 leading-relaxed text-zinc-300">
-          Reading one surface for information it has no business carrying. The receipt: 脈象, pulse image, not pulse
-          rate. 象 is the character the Yijing uses for what a diviner reads out of a hexagram.
+          Reading one surface for information it has no business carrying. Chinese medicine reads the pulse as 脈象,
+          pulse image. 象 is the character the Yijing uses for what a diviner reads out of a hexagram.
         </p>
         <p className="mt-3 text-sm text-zinc-400">
           Sources: Nigel Wiseman and Feng Ye, A Practical Dictionary of Chinese Medicine (Paradigm, 1998); Elisabeth Hsu,

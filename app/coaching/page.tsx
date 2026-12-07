@@ -113,7 +113,7 @@ export default function CoachingPage() {
           <p className="mt-6 text-lg font-semibold text-zinc-50">
             $175 + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
           </p>
-          <BookButton className="mt-4" />
+          <BookButton className="mt-4" outline />
           <p className="mt-5 text-sm text-zinc-400">
             Need a read on a decision instead?{" "}
             <a href="/divination" className="underline decoration-zinc-500 underline-offset-4 hover:text-zinc-50">
@@ -123,10 +123,10 @@ export default function CoachingPage() {
           </p>
         </div>
         <img
-          src="/images/lane-z/coaching.webp"
-          alt="Zachary Lui in a black Chinese jacket, standing with palms open as he explains a qigong form"
-          width={864}
-          height={1080}
+          src="/images/lane-z/coaching-seal.webp"
+          alt="Zachary Lui's hands held in the Earth seal against a maroon robe"
+          width={600}
+          height={450}
           className="w-full border border-[#a8843f] p-1.5 object-cover"
         />
       </header>
@@ -150,7 +150,7 @@ export default function CoachingPage() {
         <ol className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
           {STEPS.map(([title, body], i) => (
             <li key={title} className="border border-[#a8843f]/50 bg-[#1c0907]/60 p-5">
-              <p className="kicker">Step {i + 1}</p>
+              <p lang="zh-Hant" className="zh m-0 text-[1.8rem] text-[#d4ad5f]">{["一", "二", "三"][i]}</p>
               <p className="mt-1 font-semibold text-zinc-100">{title}</p>
               <p className="mt-2 leading-relaxed text-zinc-300">{body}</p>
             </li>
@@ -177,12 +177,11 @@ export default function CoachingPage() {
         <div>
           <p className="font-semibold text-zinc-100">Zachary Lui</p>
           <p className="mt-1 leading-relaxed text-zinc-300">
-            巫 (Wu), a shaman and folk priest, and a chaos magician working inside the Chinese system. He holds a Master
+            巫 (Wu), a shaman and Daoist folk priest, and a chaos magician working inside the Chinese system. He holds a Master
             of Medical Qigong, carries 茅山上清 Mao Shan Shangqing Daoist transmission, and teaches Chinese medicine to
             the people who practise it.
           </p>
-          <p className="mt-2 text-sm text-zinc-400">Every claim carries its source, edition named.</p>
-        </div>
+                  </div>
       </section>
 
       <section className="mt-14">
@@ -190,7 +189,7 @@ export default function CoachingPage() {
         <dl className="mt-5 space-y-5">
           {FAQ.map(([q, a]) => (
             <div key={q}>
-              <dt className="font-semibold text-zinc-100">{q}</dt>
+              <dt className="heading-3 m-0">{q}</dt>
               <dd className="mt-1 leading-relaxed text-zinc-300">{a}</dd>
             </div>
           ))}

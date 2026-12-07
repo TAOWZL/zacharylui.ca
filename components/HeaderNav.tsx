@@ -36,6 +36,7 @@ export default function HeaderNav() {
         <a
           key={item.href}
           href={item.href}
+          aria-current={pathname.replace(/\/$/, "") === item.href ? "page" : undefined}
           className={`${item.sale && pathname.replace(/\/$/, "") !== item.href ? saleClass : linkClass}${item.more ? " max-sm:!hidden" : ""}`}
         >
           {item.short ? (
