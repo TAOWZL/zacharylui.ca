@@ -66,7 +66,7 @@ export default function LineageChart() {
       <div className="rounded-lg border border-cinnabar-600 bg-cinnabar-600/10 p-4 text-center">
         <span className="block font-display text-2xl font-semibold text-cream-50">Zachary Lui</span>
         <span className="mt-1 block text-base text-zinc-200">
-          <span lang="zh-Hant">巫</span> (Wu shaman) and Daoist priest by transmission
+          <span lang="zh-Hant">巫</span> (Wu shaman) and Daoist folk priest by transmission
         </span>
       </div>
       <figcaption className="mt-3 text-base text-zinc-400">Teacher lines. Each arrow is a direct transmission.</figcaption>

@@ -99,7 +99,7 @@ export default function FreeIndexPage() {
         />
         <div>
           <p className="font-semibold text-zinc-100">Zachary Lui</p>
-          <p className="mt-1 text-zinc-300">Wu (巫) and Daoist priest, Mao Shan Shangqing (茅山上清)</p>
+          <p className="mt-1 text-zinc-300">Wu (巫) and Daoist folk priest, Mao Shan Shangqing (茅山上清)</p>
           <p className="text-zinc-300">Tangmi (唐密), Chinese Esoteric Buddhism</p>
         </div>
       </section>

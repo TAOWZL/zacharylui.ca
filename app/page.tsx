@@ -10,7 +10,7 @@ import { getWriting } from "@/lib/content";
 
 const TITLE = "Zachary Lui | Chinese Magick and Divination Online";
 const DESCRIPTION =
-  "Wu shaman and Daoist priest by transmission. The Secret Menu membership, and mahjong readings on Zoom, in Chinese medicine as magick.";
+  "Wu shaman, Daoist folk priest and master of medical qigong. Mahjong readings on Zoom or in Toronto, and The Secret Menu membership, in Chinese medicine as magick.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -46,12 +46,12 @@ const OFFERS: Offer[] = [
   {
     kicker: "One to one",
     name: "Private Sessions",
-    body: "Sixty minutes, spent one of two ways. A mahjong reading on a decision, with mediumship. Or coaching on your own practice: energy work, correspondences, herbal magick. You leave with a practice to work afterward.",
-    detail: "$175 CAD + tax. On Zoom wherever you are. Readings also in person in Toronto.",
-    cta: "Work your practice",
-    href: "/coaching",
+    body: "I read mahjong tiles on a red cloth. You bring one question: a business call, a move, a decision you keep circling back to. I read what's going on and the paths in front of you, and we work out your best move. Or spend the hour as coaching on your own practice.",
+    detail: "$175 CAD + tax, 60 minutes. On Zoom, or in person in Toronto. Eight readings a week, and Secret Menu members get first pick.",
+    cta: "Book a reading",
+    href: "/divination",
     primary: true,
-    more: { label: "Get a reading", href: "/divination" }
+    more: { label: "Coaching on your practice", href: "/coaching" }
   },
   {
     kicker: "Commissioned",
@@ -67,7 +67,6 @@ const OFFERS: Offer[] = [
 const TAUGHT_AT = [
   "Penn State University",
   "World Tai Chi & Qigong Summit",
-  "Saam Diagnostic Conference",
   "ConVocation",
   "Toronto and Hamilton Pagan Pride"
 ];
@@ -115,7 +114,7 @@ const JSON_LD = {
       url: "https://zacharylui.ca/",
       image: "https://zacharylui.ca/images/og-magick.jpg",
       description:
-        "Wu shaman and Daoist priest of the Mao Shan Shangqing transmission, and a Tangmi practitioner. Teaches Chinese medicine as magick.",
+        "Wu shaman and Daoist folk priest of the Mao Shan Shangqing transmission, master of medical qigong, and a Tangmi practitioner. Teaches Chinese medicine as magick.",
       homeLocation: { "@type": "Place", name: "Toronto, Ontario, Canada" },
       knowsAbout: [
         "Chinese medicine as magick",
@@ -168,13 +167,20 @@ export default function HomePage() {
       <section>
         <p className="kicker">Zachary Lui</p>
         <h1 className="display mt-3 text-balance text-[2rem] leading-tight sm:text-5xl">
-          Chinese medicine is magick. Learn to work it.
+          I&apos;m a Wu, a shaman. Daoist folk priest, master of medical qigong. I teach Chinese medicine as magick.
         </h1>
         <p className="mt-4 max-w-2xl text-xl leading-relaxed text-zinc-300">
-          Start with the free Index: the nine operations the tradition ran as standard practice, two named sources
+          I think like a chaos magician, and I work Daoist and Tangmi magic. That&apos;s how I take Chinese medicine apart
+          and make it work.
+        </p>
+        <div className="mt-5">
+          <a href="/divination" className="btn-buy-outline">Book a reading →</a>
+        </div>
+        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-300">
+          Or start with the free Index: the nine operations the tradition ran as standard practice, two named sources
           under every entry, plus a 24-page monograph on garlic.
         </p>
-        <div className="mt-6">
+        <div className="mt-4">
           <IndexSignupForm id="top" />
           <p className="mt-3 text-sm text-zinc-400">
             Your PDFs open the moment you sign up. You also get emails from me, Zachary Lui, on Chinese medicine as magick, and now and then one names something I sell. Unsubscribe any time.
@@ -267,6 +273,26 @@ export default function HomePage() {
       </section>
 
       <section className="mt-16 sm:mt-24">
+        <h2 className="heading-2">How I work</h2>
+        <div className="mt-6 max-w-2xl space-y-4 text-lg leading-relaxed text-zinc-300">
+          <p>
+            You&apos;ve read all the books. Did you actually practise? A mudra is you moving your fingers around until
+            there&apos;s a mapped state behind it. An incantation is the same. The words carry whatever state you project
+            while you say them, and building that state is the work.
+          </p>
+          <p>
+            I work in a lot of systems and I don&apos;t blend them. That&apos;s the difference between chaos magick and bad
+            eclecticism. You don&apos;t add paprika to Chinese food and you don&apos;t add soy sauce to Italian food. It just
+            ruins it.
+          </p>
+          <p className="text-base text-zinc-400">
+            This isn&apos;t for people looking for an escape hatch, fatalists, or anyone who won&apos;t take responsibility
+            for their own practice or read the material. It doesn&apos;t replace a therapist or a doctor either.
+          </p>
+        </div>
+      </section>
+
+      <section className="mt-16 sm:mt-24">
         <h2 className="heading-2">The nine operations</h2>
         <div className="mt-6">
           <OperationsMap />
@@ -299,8 +325,9 @@ export default function HomePage() {
         <div>
           <p className="font-semibold text-zinc-100">Zachary Lui</p>
           <p className="mt-1 max-w-2xl text-zinc-300">
-            Wu (巫) and Daoist priest of the Mao Shan Shangqing (茅山上清) transmission, and a Tangmi (唐密) practitioner
-            of Chinese Esoteric Buddhism. Apprenticed to his teachers since 2008; his spiritual master is Andrieh Vitimus.
+            Wu (巫), a shaman, and a Daoist folk priest. Mao Shan Shangqing (茅山上清) transmission and Master of Medical
+            Qigong from Robert Youngs, and a Tangmi (唐密) practitioner of Chinese Esoteric Buddhism. His master in magick
+            is Andrieh Vitimus.
           </p>
           <p className="mt-2">
             <a href="/about-this-book/">About the author →</a>

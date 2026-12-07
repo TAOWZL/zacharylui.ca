@@ -7,7 +7,7 @@ publish: true
 ---
 # Speaking and Booking
 
-Zachary Lui teaches classical Chinese medicine as the magickal tradition it grew out of. He is a Wu (巫) and Daoist priest of the Mao Shan Shangqing (茅山上清) transmission, and has apprenticed with his teachers since 2008. He has lectured at Penn State University, presented at the Saam Diagnostic Conference and the World Tai Chi & Qigong Summit, and teaches yearly at Toronto or Hamilton Pagan Pride.
+Zachary Lui teaches classical Chinese medicine as the magickal tradition it grew out of. He is a Wu (巫) and Daoist folk priest of the Mao Shan Shangqing (茅山上清) transmission. He has lectured at Penn State University, presented at the Saam Diagnostic Conference and the World Tai Chi & Qigong Summit, and teaches yearly at Toronto or Hamilton Pagan Pride.
 
 Past appearances are on the [Press](/press) page.
 
