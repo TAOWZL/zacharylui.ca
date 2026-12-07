@@ -6,7 +6,7 @@ draft: false
 ---
 # Chinese Wealth Deities
 
-*Spiritual work, not healthcare. Sits outside of Traditional Chinese Medicine. Offered as a Daoist folk priest, Wu, and Tangmi practitioner, separate from my regulated acupuncture practice.*
+*Spiritual work, not healthcare. Sits outside of Traditional Chinese Medicine. Offered as a Daoist folk priest, Wu, and Tangmi practitioner.*
 
 These deities are not interchangeable. Each one has their own mythology, their own personality, their own area of focus.
 
@@ -16,7 +16,7 @@ Think of them like specialists. You wouldn't ask your accountant to install your
 
 Find the type that fits your situation, then find the deity that resonates.
 
-**Effort-wealth.** The kind you earn through action. Bǐ Gàn and Zhào Gōngmíng.
+**Effort-wealth.** The kind you earn through action. Bǐ Gān and Zhào Gōngmíng.
 
 **Fortune-wealth.** The kind that comes to you. Liú Hǎi, Fú Xīng, and Bùdài.
 
@@ -26,7 +26,7 @@ Find the type that fits your situation, then find the deity that resonates.
 
 | Deity | Type | Good for |
 |---|---|---|
-| 比干 Bǐ Gàn | Effort | Honest, earned money |
+| 比干 Bǐ Gān | Effort | Honest, earned money |
 | 趙公明 Zhào Gōngmíng | Effort | Aggressive business, competition |
 | 劉海 Liú Hǎi | Fortune | Luck, windfalls, comebacks |
 | 福星 Fú Xīng | Fortune | Family fortune, broad blessing |
@@ -37,7 +37,7 @@ Find the type that fits your situation, then find the deity that resonates.
 
 ## Who they are
 
-### 比干 Bǐ Gàn: Civil Wealth God
+### 比干 Bǐ Gān: Civil Wealth God
 
 A minister who told a tyrant the truth and was executed for it. He became the god of money earned through integrity, the kind that comes from doing the right thing, not the easy thing.
 
@@ -87,4 +87,4 @@ When you're ready to bring a specific situation, the gate is **Divination Coachi
 
 ---
 
-*Spiritual work, not healthcare. Sits outside of Traditional Chinese Medicine. This is part of my spiritual practice as a Daoist folk priest (Mao Shan Shangqing 茅山上清), Wu 巫, and Tangmi 唐密 practitioner, and is separate from my regulated acupuncture practice. It is not Traditional Chinese Medicine and not a substitute for medical, mental-health, financial, legal, or professional advice of any kind. No specific outcomes are promised.*
+*Spiritual work, not healthcare. Sits outside of Traditional Chinese Medicine. This is part of my spiritual practice as a Daoist folk priest (Mao Shan Shangqing 茅山上清), Wu 巫, and Tangmi 唐密 practitioner. It is not Traditional Chinese Medicine and not a substitute for medical, mental-health, financial, legal, or professional advice of any kind. No specific outcomes are promised.*

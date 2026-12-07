@@ -1,7 +1,6 @@
 ---
 title: Press and Media Kit | Zachary Lui
 description: Press, podcast interviews, and conference presentations featuring Zachary Lui on classical Chinese medicine, qigong, Chinese metaphysics, and ritual work.
-cover: /images/hero-writing.svg
 permalink: press
 ---
 # Press and Media Kit
@@ -12,9 +11,9 @@ Bio, photos, press coverage, podcast interviews and conference presentations. To
 
 ## Bio
 
-**Short.** Zachary Lui teaches classical Chinese medicine as the magickal tradition it grew out of. He is a Wu (巫) and Daoist priest of the Mao Shan Shangqing (茅山上清) transmission, and a Tangmi (唐密) practitioner of Chinese Esoteric Buddhism.
+**Short.** Zachary Lui teaches classical Chinese medicine as the magickal tradition it grew out of. He is a Wu (巫), a shaman, and a Daoist folk priest of the Mao Shan Shangqing (茅山上清) transmission, a master of medical qigong, and a Tangmi (唐密) practitioner of Chinese Esoteric Buddhism.
 
-**Full.** Zachary Lui teaches classical Chinese medicine as the magickal tradition it grew out of. He has apprenticed with his teachers since 2008: three years under a Nanjing-trained qigong teacher, Mao Shan Shangqing transmission and Master of Medical Qigong certification from Daoist priest Robert Youngs, six years of herb study under a pao zhi (炮製) master, and magick under his master, Andrieh Vitimus. He co-hosts the podcast Deeper Down the Rabbit Hole, teaches at Chinese medicine colleges, and teaches yearly at Toronto or Hamilton Pagan Pride. His program, CCM is Magick, teaches the full medicine through myth, character etymology and the art of memory.
+**Full.** Zachary Lui teaches classical Chinese medicine as the magickal tradition it grew out of. His teachers: three years under a Nanjing-trained qigong teacher, Mao Shan Shangqing transmission and Master of Medical Qigong certification from Daoist priest Robert Youngs, six years of herb study under a pao zhi (炮製) master, and magick under his master, Andrieh Vitimus. He co-hosts the podcast Deeper Down the Rabbit Hole and teaches yearly at Toronto or Hamilton Pagan Pride. His program, CCM is Magick, teaches the full medicine through myth, character etymology and the art of memory.
 
 ---
 

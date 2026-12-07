@@ -264,6 +264,47 @@ a:hover {
   border-width: 0;
 }
 
+/* Lane Z pages without a hero show their title. */
+.content-shell > .heading-1.heading-1-visible:first-of-type {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0 0 1.25rem;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+/* Gold download buttons inside page text keep dark ink text, over the prose link colour. */
+.content-shell a.btn-primary,
+.content-shell a.btn-primary:visited,
+.content-shell a.btn-primary:hover {
+  color: #14100c;
+  text-decoration: none;
+}
+
+/* Chinese terms stay whole on narrow screens. */
+.cjk {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* Lane Z only: buttons, labels and footer text at 20px or more, tighter label tracking. */
+.lane-z .btn-primary,
+.lane-z .btn-buy,
+.lane-z .btn-buy-outline,
+.lane-z .btn-secondary,
+.lane-z .button-link,
+.lane-z .kicker,
+.lane-z .footer-shell,
+.lane-z .footer-shell .text-xs {
+  font-size: max(1.1rem, 20px);
+}
+
+.lane-z .kicker {
+  letter-spacing: 0.12em;
+}
+
 .header-shell {
   margin-bottom: 1.25rem;
   border-radius: 1rem !important;

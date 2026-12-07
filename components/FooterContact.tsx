@@ -9,7 +9,6 @@ const SPIRITUAL_PREFIXES = [
   "/divination",
   "/reiki",
   "/qigong",
-  "/money-block",
   "/officiant"
 ];
 

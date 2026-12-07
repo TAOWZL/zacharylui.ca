@@ -174,7 +174,7 @@ export default function HomePage() {
           and make it work.
         </p>
         <div className="mt-5">
-          <a href="/divination" className="btn-buy-outline">Book a reading →</a>
+          <a href="/divination" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book a reading →</a>
         </div>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-300">
           Or start with the free Index: the nine operations the tradition ran as standard practice, two named sources

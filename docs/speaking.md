@@ -1,13 +1,12 @@
 ---
 title: Speaking and Booking | Zachary Lui
 description: Book Zachary Lui for lectures, workshops and conference talks on Chinese medicine as magick, Daoist ritual, memory arts and neigong. Fees, formats and booking terms.
-cover: /images/hero-writing.svg
 permalink: speaking
 publish: true
 ---
 # Speaking and Booking
 
-Zachary Lui teaches classical Chinese medicine as the magickal tradition it grew out of. He is a Wu (巫) and Daoist folk priest of the Mao Shan Shangqing (茅山上清) transmission. He has lectured at Penn State University, presented at the Saam Diagnostic Conference and the World Tai Chi & Qigong Summit, and teaches yearly at Toronto or Hamilton Pagan Pride.
+Zachary Lui teaches classical Chinese medicine as the magickal tradition it grew out of. He is a Wu (巫), a shaman, and a Daoist folk priest of the Mao Shan Shangqing (茅山上清) transmission, and a master of medical qigong. He has lectured at Penn State University, presented at the World Tai Chi & Qigong Summit, and teaches yearly at Toronto or Hamilton Pagan Pride.
 
 Past appearances are on the [Press](/press) page.
 

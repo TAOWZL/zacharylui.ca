@@ -50,6 +50,8 @@ Defined in `tailwind.config.ts` and `app/globals.css`.
 - **Cinnabar** marks anything paid. Only one filled cinnabar button (`.btn-buy`) per page, and on the homepage that is The Secret Menu. Other paid actions use `.btn-buy-outline`. "Book a reading" leads the homepage hero as `.btn-buy-outline` (Dec 7 2026); review Umami checkout clicks after 30 days to decide whether it takes the filled button.
 - **Paper** (`bg-paper-100`) is the single talisman-paper block, The Secret Menu card. Use it nowhere else.
 - The Secret Menu pill in the Lane Z nav is cinnabar.
+- Readings (/divination) leads the Lane Z nav (Dec 7 2026). Repeat paid buttons inside a markdown page render as `.btn-buy-outline` automatically; links starting "Download" render as gold `.btn-primary`.
+- Lane Z-only styles hang off `.lane-z` (set by `components/LaneZRoot.tsx`), so they never reach clinic pages.
 - Exception: "Cut from the curriculum" tiles in the nine operations grid stay cinnabar on purpose.
 
 ## Structured data (AI and search)
