@@ -203,6 +203,19 @@ export default function CoachingPage() {
           $175 + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
         </p>
         <BookButton className="mt-5" outline />
+        <ul className="mt-6 list-disc space-y-1 pl-5 text-left leading-relaxed text-zinc-300">
+          <li>Paid in full when you book. Payment holds your time.</li>
+          <li>Non-refundable.</li>
+          <li>
+            One reschedule, with at least 48 hours&apos; notice, by writing to zac@zacharylui.ca. Less notice, or not
+            joining within 15 minutes of the start, uses the session.
+          </li>
+          <li>If I have to move or cancel, you choose a new date or a full refund.</li>
+          <li>Not recorded.</li>
+        </ul>
+        <p className="mt-4 text-sm text-zinc-400">
+          Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout page and your card statement.
+        </p>
         <p className="mt-6 leading-relaxed text-zinc-300">
           Want to keep working between sessions?{" "}
           <a href="/membership" className="underline decoration-zinc-500 underline-offset-4 hover:text-zinc-50">
