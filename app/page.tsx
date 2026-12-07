@@ -163,7 +163,7 @@ export default function HomePage() {
           height={670}
           className="absolute inset-0 h-full w-full object-cover"
         />
-        <div aria-hidden="true" className="absolute inset-0 bg-[rgba(20,6,4,0.72)] shadow-[inset_0_0_160px_40px_rgba(0,0,0,0.8)]" />
+        <div aria-hidden="true" className="absolute inset-0 bg-[rgba(20,6,4,0.6)] shadow-[inset_0_0_160px_40px_rgba(0,0,0,0.8)]" />
         <div className="relative px-4 pb-12 pt-10 sm:pb-16 sm:pt-14">
         <div className="inline-block border-[6px] border-[#3a1a0e] bg-[#120605] px-8 pb-4 pt-5 shadow-[0_14px_30px_rgba(0,0,0,0.45)] outline outline-2 -outline-offset-[12px] outline-[#a8843f] sm:px-14">
           <p lang="zh-Hant" className="zh m-0 pl-[0.3em] text-[2.6rem] leading-none tracking-[0.3em] text-[#d4ad5f] sm:text-[3.4rem]">巫占卜</p>
@@ -191,7 +191,7 @@ export default function HomePage() {
           />
         </figure>
         <div>
-        <h1 className="display m-0 text-[2.6rem] leading-[1.05] sm:text-[4.6rem]">I&apos;m a Wu, a shaman.</h1>
+        <h1 className="display m-0 text-[2.6rem] leading-[1.05] sm:text-[3.8rem]">I&apos;m a Wu, a shaman.</h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#d9bf92] md:mx-0">
           And a chaos magician. I work Daoist and Tangmi magic, and that&apos;s how I take Chinese medicine apart and make it work.
         </p>
@@ -231,7 +231,7 @@ export default function HomePage() {
         <p className="lz-cap m-0 text-[#d9bf92]">The menu</p>
         <div className="lz-menu mt-5">
           <a href="/divination"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">占卜</span><span className="display text-xl">Readings</span><span className="lz-cap text-[#d9bf92]">$175</span></a>
-          <a href="/membership"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">隱藏菜單</span><span className="display text-xl">The Secret Menu</span><span className="lz-cap text-[#d9bf92]">$75 a month</span></a>
+          <a href="/membership"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">隱藏菜單</span><span className="display text-xl">Secret Menu</span><span className="lz-cap text-[#d9bf92]">$75 a month</span></a>
           <a href="/coaching"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">指點</span><span className="display text-xl">Coaching</span><span className="lz-cap text-[#d9bf92]">$175</span></a>
           <a href="/ritual"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">法事</span><span className="display text-xl">Ritual work</span><span className="lz-cap text-[#d9bf92]">From $1,500</span></a>
           <a href="/free-index"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">免費</span><span className="display text-xl">The Index</span><span className="lz-cap text-[#d4ad5f]">Free</span></a>

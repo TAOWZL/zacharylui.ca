@@ -96,6 +96,7 @@ function BookButton({ className = "", outline = false }: { className?: string; o
 export default function CoachingPage() {
   return (
     <article className="mx-auto max-w-4xl py-2 sm:py-10">
+      <span className="lz-plaque" aria-hidden="true"><span lang="zh-Hant" className="zh">指點</span></span>
       <StripeRef />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
 
@@ -114,6 +115,7 @@ export default function CoachingPage() {
             $175 CAD + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
           </p>
           <BookButton className="mt-4" outline />
+          <p className="mt-3 text-sm text-zinc-400">Pay, then pick your time on the next screen.</p>
           <p className="mt-5 text-sm text-zinc-400">
             Need a read on a decision instead?{" "}
             <a href="/divination" className="underline decoration-zinc-500 underline-offset-4 hover:text-zinc-50">

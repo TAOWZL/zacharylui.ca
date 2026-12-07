@@ -52,15 +52,13 @@ I don't take every request. Some work is yours to do, and some needs a different
 
 ## Lineages and training
 
-The work begins in chaos magic. Andrieh Vitimus is my sifu (師父) in this work, the Chinese word for a teacher of many years. The methodology comes through him and the Results Over Image Institute, where I continue to study and now also teach as a trainer. I have since worked it in Chinese Esoteric Buddhist (唐密), Wu (巫) and Daoist practice.
+The work begins in chaos magic. Andrieh Vitimus is my sifu (師父), my master in this work. The methodology comes through him and the Results Over Image Institute, where I continue to study and now also teach as a trainer. I have since worked it in Chinese Esoteric Buddhist (唐密), Wu (巫) and Daoist practice.
 
 The Daoist transmission came on the basis of that work. **Daoist folk priest**, Mao Shan Shangqing (茅山上清) transmission received in 2020. Mao Shan Shangqing is a Daoist ritual tradition, rooted in the Mao mountains and the Shangqing school, with classical lineage going back to the fourth century. Folk Daoism carries the village and household practices alongside the institutional tradition.
 
 LINEAGE_CHART_DIAGRAM
 
 ![Zachary Lui in Daoist ritual robes, standing in the room where the work is done](/images/lane-z/ritual-robe.webp)
-
-Ongoing work with specific deities and courts across the traditions named above.
 
 Benebell Wen names me in her 2026 essay [Are Asian Folk Traditions "Pagan"?](https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/) as a practitioner of Buddhist ritual magic and shamanism.
 
@@ -100,4 +98,4 @@ Every commission starts with a reading, 60 minutes, on Zoom or in person in Toro
 
 If you have already had a reading and want to talk about commissioned work, email [zac@zacharylui.ca](mailto:zac@zacharylui.ca).
 
-*Ritual is spiritual work, not healthcare, and not a substitute for medical, mental health, legal, or other professional care.*
+*Ritual is spiritual work, not healthcare, and not a substitute for medical, mental health, legal, or other professional care. No particular outcome is promised.*

@@ -33,11 +33,12 @@ const OPERATIONS = [
 
 export default function FreeIndexPage() {
   return (
-    <article className="mx-auto max-w-3xl py-2 sm:py-10">
+    <article className="mx-auto max-w-4xl py-2 sm:py-10">
+      <span className="lz-plaque" aria-hidden="true"><span lang="zh-Hant" className="zh">免費</span></span>
 
       <p className="kicker">The Secret Menu Index</p>
       <h1 className="display mt-2 text-[1.6rem] leading-tight text-zinc-50 sm:text-4xl">The magick Chinese medicine ran as standard practice, in nine entries.</h1>
-      <p className="mt-3 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">Free, one page, two named sources under every entry. Plus a 24-page monograph on garlic.</p>
+      <p className="mt-3 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">Free: one page, two named sources under every entry, and a 24-page monograph on garlic.</p>
 
       <div className="mt-5">
         <IndexSignupForm id="top" />
@@ -58,7 +59,7 @@ export default function FreeIndexPage() {
           Sources: Nigel Wiseman and Feng Ye, A Practical Dictionary of Chinese Medicine (Paradigm, 1998); Elisabeth Hsu,
           Pulse Diagnosis in Early Chinese Medicine (Cambridge University Press, 2010).
         </p>
-        <p className="mt-3 text-zinc-300">Eight more like this, one page.</p>
+        <p className="mt-3 text-zinc-300">The other eight entries follow the same format.</p>
         <p className="mt-3">
           <a href="/watch#divination">Watch the divination lesson →</a>
         </p>

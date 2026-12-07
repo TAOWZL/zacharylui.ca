@@ -12,29 +12,32 @@ service:
 
 **Work the medicine you already practise.**
 
-New to this and not a practitioner? Start with [a reading](/divination).
-
 You say qi, shen and the five phases all day. Ask how they work and the explanation hits a floor, somewhere around the year the textbook was written.
 
 In The Secret Menu you work the rest of it, for yourself, in your own life, one operation at a time, with me.
 
+![A red-ink talisman written by Zachary Lui on yellow paper, beside a dark bowl](/images/lane-z/talisman.webp)
+
 \$75 CAD a month + tax, \$84.75 in total. Cancel any time.
+
+[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
+
+New to this and not a practitioner? Start with [a reading](/divination).
 
 No refunds for change of mind. If a month's class is not released within 30 days after that month ends, that month's charge is refunded. [Full terms](/terms).
 
 Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout page and your card statement.
 
-[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
-
 ## What you get
 
 - One recorded class a month, about an hour, on an operation from the Index, also cut into short chunks so you can go straight to the part you need.
 - The recording of every class, yours while you stay subscribed.
+- First pick of reading slots. I take eight readings a week.
 - Every new monograph after garlic. They go to members only. Garlic is 24 pages on one herb, sources itemised edition by edition, and it's [free with the Index](/free-index) so you can see the format first.
 - A short self-check at the end of each class, against the sources.
-- One drill by email every Monday morning, on the month's working. Practise it, send me what happened, and I send back a voice memo within seven days. Above 25 members, one recorded reply each week answers every message sent that week.
+- One drill by email every Monday morning, on the month's working. Practise it, send me what happened, and I send back a voice memo within seven days. Above 25 members, one weekly recorded reply covers drills and questions.
 
-Send your questions to zac@zacharylui.ca, and I answer them in the next class. You can also send one question a week by Instagram DM to @thezacharylui or by email, and get a voice memo back within seven days (above 25 members, the weekly recorded reply covers these too). Put SM at the start so I know it's yours, and leave out health details.
+Send your questions to zac@zacharylui.ca, and I answer them in the next class. You can also send one question a week by Instagram DM to @thezacharylui or by email, and get a voice memo back within seven days. Put SM at the start so I know it's yours, and leave out health details.
 
 Each class trains a practice. No specific results are promised. Recordings and monographs are in the members' area, and your login is the email you join with.
 
@@ -102,4 +105,3 @@ No. The Secret Menu is spiritual and educational work for your own use, and subs
 
 *This is education and energy practice, for your own use, not medical treatment or diagnosis. Nothing here replaces care from your doctor. No specific results are promised.*
 
-*The Secret Menu is spiritual and educational work. It is not a clinical course, it is not open to anyone in a clinical relationship with me, and subscribing creates no practitioner-patient relationship.*

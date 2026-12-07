@@ -644,3 +644,8 @@ body:has(.lane-z) { overflow-x: clip; }
   .lane-z nav[aria-label="Main"] { flex-wrap: nowrap; }
   .lane-z nav[aria-label="Main"] a { letter-spacing: 0.12em; padding-left: 0.55rem !important; padding-right: 0.55rem !important; }
 }
+
+/* Lazy images never sit as empty frames; inner-page photos align with the text. */
+.lane-z img { background-color: #1c0907; }
+.lane-z .prose img, .lane-z .content-image { margin-left: 0; margin-right: auto; }
+.lane-z article > .lz-plaque { display: inline-block; }

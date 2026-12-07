@@ -17,15 +17,15 @@ service:
 
 People book me for a decision they can't settle, a question of timing, a situation that won't move, or spiritual work they're already in the middle of.
 
-A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
-
 \$175 CAD + tax, 60 minutes. Online, or in person in Toronto.
 
 [Book online →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/65)
 
-[Or book in person in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+[Book in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 Both buttons open my booking page on Jane. Non-refundable, one reschedule with 48 hours' notice.
+
+A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
 
 ![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/lane-z/reading-robe.webp)
 
@@ -79,7 +79,7 @@ Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout 
 
 [Book online](https://wujixuan.janeapp.com/#/staff_member/1/treatment/65)
 
-[Or book in person in Toronto](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
+[Book in Toronto](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
 Want the hour spent on your practice itself: energy work, correspondences, herbal magick? That is [Private Coaching →](/coaching)
 
