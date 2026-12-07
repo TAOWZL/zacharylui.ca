@@ -8,7 +8,7 @@ const ACTIONS: Record<string, { label: string; href: string }> = {
   "": { label: "Book a reading", href: "/divination" },
   "/membership": { label: "Join The Secret Menu", href: "/join" },
   "/divination": { label: "Book a reading", href: "https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" },
-  "/coaching": { label: "Book a session", href: "https://buy.stripe.com/3cI6oGdLggwXcLA2il3Nm0B" }
+  "/coaching": { label: "Book a session", href: "https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" }
 };
 
 // The bar steps aside while a booking or join button on the page itself is on screen,
