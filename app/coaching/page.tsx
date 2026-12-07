@@ -201,7 +201,7 @@ export default function CoachingPage() {
       <section className="offer-card mt-14 text-center sm:text-left">
         <h2 className="heading-2">Book your hour</h2>
         <p className="mt-3 text-lg font-semibold text-zinc-50">
-          $175 + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
+          $175 CAD + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
         </p>
         <BookButton className="mt-5" outline />
         <ul className="mt-6 list-disc space-y-1 pl-5 text-left leading-relaxed text-zinc-300">

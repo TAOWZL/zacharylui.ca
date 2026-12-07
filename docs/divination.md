@@ -39,7 +39,7 @@ In a reading, I told someone they had a knack for a particular spirit. They'd ne
 
 ## What the tiles carry
 
-In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. The correspondences the tiles carry, the phases, directions and seasons, are what I teach inside the [Secret Menu](/membership), so members who book already know the language. I don't teach how I read a spread.
+In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. The correspondences the tiles carry, the phases, directions and seasons, are what I teach inside the [Secret Menu](/membership), so members who book already know the language.
 
 Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune-telling with tiles in China, including a divination manual printed in Canton in 1865. Mahjong, a later tile game, took shape in the second half of the 1800s.
 
