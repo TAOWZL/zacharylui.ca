@@ -35,7 +35,7 @@ Previous versions of this file described an older "three doors" clinic site, wit
 - No em dashes. Use commas, colons or full stops.
 - Chinese characters are traditional only.
 - No concessions or apologies in copy under Zac's name. State a limit as scope, never as a shortfall.
-- On Lane Z, authority comes from lineage, transmission, teachers and named sources: Wu (巫) and Daoist priest by transmission (Mao Shan Shangqing 茅山上清), Andrieh Vitimus, named translators and editions. It never comes from licence, clinic, patients or years in practice.
+- On Lane Z, authority comes from lineage, transmission, teachers and named sources: Wu (巫), a shaman, and Daoist folk priest (Mao Shan Shangqing 茅山上清 transmission from Robert Youngs; "Daoist priest" without "folk" is retired, Dec 7 2026), Andrieh Vitimus, named translators and editions. It never comes from licence, clinic, patients or years in practice.
 - Never describe Zac as an herbalist or imply he prescribes herbs.
 - Lane Z is education and spiritual work. No health claims, no outcome promises, no "cure", "heal" or "treat" for a condition.
 - Clinic pages: R.Ac is the only title. No testimonials of any kind. The CTCMPAO name appears only in the footer disclaimer and on the privacy page. Say "TCM pattern assessment", never "diagnosis".
@@ -47,7 +47,7 @@ Defined in `tailwind.config.ts` and `app/globals.css`.
 
 - Ink background (`charcoal-950` #14100c), cream text.
 - **Gold** marks the free Index. Small labels (`.kicker`) are gold too.
-- **Cinnabar** marks anything paid. Only one filled cinnabar button (`.btn-buy`) per page, and on the homepage that is The Secret Menu. Other paid actions use `.btn-buy-outline`.
+- **Cinnabar** marks anything paid. Only one filled cinnabar button (`.btn-buy`) per page, and on the homepage that is The Secret Menu. Other paid actions use `.btn-buy-outline`. "Book a reading" leads the homepage hero as `.btn-buy-outline` (Dec 7 2026); review Umami checkout clicks after 30 days to decide whether it takes the filled button.
 - **Paper** (`bg-paper-100`) is the single talisman-paper block, The Secret Menu card. Use it nowhere else.
 - The Secret Menu pill in the Lane Z nav is cinnabar.
 - Exception: "Cut from the curriculum" tiles in the nine operations grid stay cinnabar on purpose.

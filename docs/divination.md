@@ -1,6 +1,6 @@
 ---
 title: "Mahjong Divination with Zachary Lui"
-description: "Mahjong divination with Zachary Lui, Wu and Daoist priest by transmission (Mao Shan Shangqing). Online or in person in Toronto, 60 minutes, $175 CAD plus tax, paid when you book."
+description: "Mahjong divination with Zachary Lui, Wu and Daoist folk priest (Mao Shan Shangqing). Online or in person in Toronto, 60 minutes, $175 CAD plus tax, paid when you book."
 permalink: /divination
 draft: false
 ogImage: /images/og-divination.jpg
@@ -24,7 +24,7 @@ A mahjong set has 144 tiles. I read them the way I was taught to read any set of
 
 ## What the tiles carry
 
-In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. How I read the three suits, the dragons and the flowers is the system I teach inside the [Secret Menu](/membership), so members who book already know the language I'm reading in.
+In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. The correspondences the tiles carry, the phases, directions and seasons, are what I teach inside the [Secret Menu](/membership), so members who book already know the language. How I read a spread stays at the table.
 
 Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune-telling with tiles in China, including a divination manual printed in Canton in 1865. Mahjong, a later tile game, took shape in the second half of the 1800s.
 
@@ -38,7 +38,11 @@ Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune
 
 ## Who reads
 
-I'm a Wu 巫 (wū) and a Daoist priest by transmission, Mao Shan Shangqing. I've been apprenticed to my teachers since 2008, and I trained in ritual and magick under my spiritual master, Andrieh Vitimus.
+I'm a Wu 巫 (wū), a shaman, and a Daoist folk priest. My Mao Shan Shangqing transmission and Master of Medical Qigong come from Robert Youngs, and I trained in ritual and magick under my master, Andrieh Vitimus.
+
+## From the table
+
+In a reading, I told someone they had a knack for a particular spirit. They'd never have picked it for themselves. They worked it. That spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.
 
 ## What a reading is for
 
@@ -56,7 +60,7 @@ A reading is spiritual guidance. It is not medical, psychological, legal or fina
 * If I have to move or cancel your reading, or a technical fault on my side stops it, you choose a new date or a full refund.
 * Not recorded.
 
-Readings fit around my teaching and ritual work, so openings vary week to week. If none suit you, check back or write to zac@zacharylui.ca.
+I take eight readings a week, and Secret Menu members get first pick of the slots. If none suit you, check back or write to zac@zacharylui.ca.
 
 Your intake details are used only to prepare your reading and are kept for 12 months. Write to zac@zacharylui.ca to see or delete them.
 

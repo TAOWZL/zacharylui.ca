@@ -19,7 +19,7 @@ const GOATCOUNTER_CODE = "zacharylui";
 
 // Fallback for any page that sets no description of its own.
 const SITE_DESCRIPTION =
-  "Zachary Lui teaches Chinese medicine as magick, with every operation traced to named sources. Wu shaman and Daoist priest by transmission, based in Toronto.";
+  "Zachary Lui teaches Chinese medicine as magick, with every operation traced to named sources. Wu shaman and Daoist folk priest, based in Toronto.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
