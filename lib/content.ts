@@ -6,6 +6,7 @@ const docsRoot = path.join(process.cwd(), "docs");
 
 export type Frontmatter = {
   zh?: string;
+  card?: unknown;
   title?: string;
   description?: string;
   aliases?: string[] | string;

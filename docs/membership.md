@@ -7,6 +7,19 @@ service:
   type: Online membership in Chinese medicine as magick
   price: 75
   billing: month
+card:
+  zh: 隱藏菜單
+  title: The Secret Menu
+  price: "$75 CAD a month + tax"
+  lines:
+    - One recorded class a month
+    - Your question answered in class
+    - Every new monograph
+    - Cancel any time by email
+  buttons:
+    - label: Join The Secret Menu
+      href: https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu
+      style: buy
 ---
 # The Secret Menu
 
@@ -20,7 +33,7 @@ You say qi, shen and the five phases all day. Ask how they work and the explanat
 
 In The Secret Menu you work the rest of it in your own life, one operation at a time, with me.
 
-![A red-ink talisman written by Zachary Lui on yellow paper, beside a dark bowl](/images/lane-z/talisman.webp)
+![Zachary Lui in Daoist robes and cap, reading a mahjong spread](/images/lane-z/reading-robe.webp)
 
 New to this and not a practitioner? Start with [a reading](/divination).
 

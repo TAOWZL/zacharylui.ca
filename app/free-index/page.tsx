@@ -66,10 +66,10 @@ export default function FreeIndexPage() {
       </section>
       <section className="mt-14">
         <img
-        src="/images/lane-z/talisman.webp"
-        alt="A red-ink talisman on yellow paper beside a dark bowl, written by Zachary Lui"
-        width={1200}
-        height={960}
+        src="/images/lane-z/altar-red.webp"
+        alt="Zachary Lui's working altar: Caishen, deity statues, lanterns and offerings on a red cloth"
+        width={1139}
+        height={908}
         className="w-full rounded-lg border border-charcoal-800"
       />
         <h2 className="heading-2 mt-8">What&apos;s in it</h2>

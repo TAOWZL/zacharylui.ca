@@ -236,7 +236,7 @@ export default function HomePage() {
       <section aria-label="The room" className="pt-12 sm:pt-20">
         <div className="lz-gal">
           <img src="/images/lane-z/altar-caishen.webp" alt="Zachary Lui's altar: a gold Caishen between two lit lanterns, a gold ingot and bowls of offerings below" width={1000} height={1575} loading="lazy" className="aspect-[3/4] w-full object-cover object-[50%_35%]" />
-          <img src="/images/lane-z/talisman-water.webp" alt="A bowl of talisman water by a lattice window" width={900} height={506} loading="lazy" className="aspect-[3/4] w-full object-cover" />
+          <img src="/images/lane-z/back-room.webp" alt="Zachary Lui's hand over a mahjong spread on a red cloth" width={1000} height={800} loading="lazy" className="aspect-[3/4] w-full object-cover object-[55%_70%]" />
           <img src="/images/lane-z/earth-seal.webp" alt="Hands held in the Earth seal over a red robe" width={600} height={450} loading="lazy" className="aspect-[3/4] w-full object-cover" />
         </div>
       </section>
@@ -275,7 +275,7 @@ export default function HomePage() {
       <section aria-label="The Secret Menu" className="pt-16 sm:pt-24">
         <div className="lz-rule" aria-hidden="true"><span /></div>
         <div className="mx-auto mt-10 grid max-w-5xl overflow-hidden border border-[#d4ad5f] bg-[#1c0907] text-left md:grid-cols-2">
-          <img src="/images/lane-z/talisman.webp" alt="A red-ink talisman on yellow paper beside a dark bowl" width={1200} height={960} loading="lazy" className="h-full min-h-[280px] w-full object-cover" />
+          <img src="/images/lane-z/altar-red.webp" alt="Zachary Lui's working altar: Caishen, deity statues, lanterns and offerings on a red cloth" width={1139} height={908} loading="lazy" className="h-full min-h-[280px] w-full object-cover" />
           <div className="relative p-7 sm:p-10">
             <span lang="zh-Hant" aria-hidden="true" className="zh absolute right-5 top-5 flex h-14 w-14 rotate-[-4deg] items-center justify-center bg-[#c8281f] text-center text-[0.95rem] leading-tight text-cream-50">會員<br />專用</span>
             <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">隱藏菜單</p>

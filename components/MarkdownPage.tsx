@@ -63,6 +63,9 @@ export function MarkdownPage({ doc }: Props) {
   const heroDescription =
     description && !norm(firstParagraph).startsWith(norm(description).slice(0, 60)) ? description : null;
   const showNewsletter = doc.data.showNewsletter === true;
+  // Offer pages can carry a booking card in frontmatter; on desktop it sits beside the text.
+  type Card = { zh?: string; title: string; price: string; lines?: string[]; buttons?: { label: string; href: string; style?: string }[] };
+  const card = (doc.data.card as Card | undefined) ?? null;
   // Dated pages (the chapters) show their date, so readers and AI engines can tell how current they are.
   const rawDate = doc.data.date as unknown;
   const isoDate =
@@ -215,9 +218,34 @@ export function MarkdownPage({ doc }: Props) {
         </article>
       ) : null}
       {!hasHero && dateLine ? <div>{dateLine}</div> : null}
-      <article className="content-shell prose prose-lg max-w-none">
-        {renderMarkdown(markdown)}
-      </article>
+      {card ? (
+        <div className="lz-split">
+          <article className="content-shell prose prose-lg max-w-none">
+            {renderMarkdown(markdown)}
+          </article>
+          <aside className="lz-card" aria-label="Booking">
+            {card.zh ? <p lang="zh-Hant" className="zh m-0">{card.zh}</p> : null}
+            <p className="lz-card-title">{card.title}</p>
+            <p className="lz-card-price">{card.price}</p>
+            {card.lines?.length ? (
+              <ul>
+                {card.lines.map((l) => (
+                  <li key={l}>{l}</li>
+                ))}
+              </ul>
+            ) : null}
+            {card.buttons?.map((b) => (
+              <a key={b.href} href={b.href} className={b.style === "buy" ? "btn-buy" : "btn-buy-outline"}>
+                {b.label}
+              </a>
+            ))}
+          </aside>
+        </div>
+      ) : (
+        <article className="content-shell prose prose-lg max-w-none">
+          {renderMarkdown(markdown)}
+        </article>
+      )}
       {detailsBody ? (
         <article className="content-shell prose prose-lg max-w-none">
           <details className="reading-list">

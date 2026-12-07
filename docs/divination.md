@@ -11,6 +11,20 @@ service:
   area:
     - Online
     - Toronto, Ontario, Canada
+card:
+  zh: 占卜
+  title: A mahjong reading
+  price: "$175 CAD + tax"
+  lines:
+    - 60 minutes, with Zachary
+    - On Zoom, or in person in Toronto
+    - Paid when you book
+    - One reschedule with 48 hours' notice
+  buttons:
+    - label: Book online
+      href: https://wujixuan.janeapp.com/#/staff_member/1/treatment/65
+    - label: Book in Toronto
+      href: https://wujixuan.janeapp.com/#/staff_member/1/treatment/63
 ---
 
 # Mahjong Divination with Zachary Lui

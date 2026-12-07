@@ -9,6 +9,17 @@ service:
   area:
     - Online
     - Toronto, Ontario, Canada
+card:
+  zh: 法事
+  title: Commissioned ritual
+  price: "Quotes from $1,500 CAD + tax"
+  lines:
+    - Starts with a 60-minute reading
+    - Scope, timing and materials agreed first
+    - Paid in one lump sum
+  buttons:
+    - label: Book a reading
+      href: /divination
 ---
 # Ritual Work
 
