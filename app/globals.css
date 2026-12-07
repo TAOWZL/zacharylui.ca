@@ -691,8 +691,8 @@ body:has(.lane-z) { overflow-x: clip; }
 }
 .lane-z :is(h1, h2, h3, .display, blockquote, .lz-sub, .home-name, .heading-1, .heading-2, .heading-3) span:not(.zh):not([lang="zh-Hant"]) { font-family: "Bodoni Moda", "Noto Serif TC", Didot, serif !important; }
 
-/* Jost draws the macron on ū off-centre (wū, Kūn, Sūn). Borrow ū and Ū from EB Garamond through a face that covers only those two letters and sits first in the stacks. */
-@font-face { font-family: "LZ Macron"; src: url("/fonts/eb-garamond-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+016A-016B; font-display: swap; font-weight: 100 900; }
+/* Jost draws pinyin tone marks off-centre (wū, dōng, zhōng). Borrow the macron and ü-tone vowels from EB Garamond through a face that covers only those letters and sits first in the stacks. */
+@font-face { font-family: "LZ Macron"; src: url("/fonts/eb-garamond-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-0101, U+0112-0113, U+012A-012B, U+014C-014D, U+016A-016B, U+01D5-01DC; font-display: swap; font-weight: 100 900; }
 
 /* Inner pages: the parts a buyer checks (steps, terms, what you get) sit in lacquer panels with a gold frame, so the page stops reading as one long article. */
 .lane-z .content-shell :is(h2#how-a-reading-runs + ol, h2#price-and-booking + p + ul, h2#what-you-get + ul) {
