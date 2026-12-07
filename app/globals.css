@@ -680,3 +680,12 @@ body:has(.lane-z) { overflow-x: clip; }
 /* Forms in the room: lacquer fields, gold borders, gold radios. */
 .lane-z input[type="text"], .lane-z input[type="email"] { background: #1c0907 !important; border: 1px solid var(--lz-gold2) !important; color: var(--lz-cream) !important; }
 .lane-z input[type="radio"], .lane-z input[type="checkbox"] { accent-color: #d4ad5f; }
+
+/* Chinese inside body text uses the room's serif, not a sans fallback. */
+.lane-z, .lane-z p, .lane-z li, .lane-z span { font-family: Jost, "Noto Serif TC", sans-serif; }
+.lane-z h1, .lane-z h2, .lane-z h3, .lane-z .display, .lane-z .font-display, .lane-z blockquote, .lane-z .lz-sub, .lane-z .home-name { font-family: "Bodoni Moda", "Noto Serif TC", Didot, serif !important; }
+.lane-z .zh, .lane-z [lang="zh-Hant"] { font-family: "Noto Serif TC", serif !important; }
+.lane-z article.mx-auto h1 { font-weight: 600; line-height: 1.18; }
+@media (max-width: 639px) {
+  .lane-z .header-shell { padding-top: 0.6rem !important; padding-bottom: 0.6rem !important; }
+}

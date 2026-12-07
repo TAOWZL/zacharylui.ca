@@ -24,7 +24,7 @@ const STATUS = {
 export default function OperationsMap() {
   return (
     <figure className="m-0">
-      <ol className="grid list-none grid-cols-2 gap-2 p-0 min-[480px]:auto-rows-fr min-[480px]:grid-cols-3 min-[480px]:gap-3">
+      <ol className="grid list-none grid-cols-1 gap-2 p-0 min-[480px]:auto-rows-fr min-[480px]:grid-cols-3 min-[480px]:gap-3">
         {OPS.map((op) => {
           const inner = (
             // Stacked seal tiles; two across on phones so the nine stay short.

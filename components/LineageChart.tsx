@@ -40,7 +40,7 @@ export default function LineageChart() {
       <div className="grid grid-cols-2 gap-3 sm:gap-4">
         {LINES.map((line) => (
           <section key={line.title} className="flex min-w-0 flex-col" aria-label={line.title}>
-            <p className="m-0 mb-2 text-sm uppercase tracking-[0.15em] text-gold-400">
+            <p className="m-0 mb-2 text-xs uppercase tracking-[0.08em] text-gold-400 sm:text-sm sm:tracking-[0.15em]">
               <span lang="zh-Hant" className="mr-2 font-display text-lg normal-case tracking-normal text-cream-100">
                 {line.glyph}
               </span>

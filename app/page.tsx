@@ -200,7 +200,7 @@ export default function HomePage() {
         <p lang="zh-Hant" className="zh mt-5 pl-[0.6em] text-[1.9rem] tracking-[0.6em] text-[#d4ad5f]">口碑</p>
         <p className="lz-cap m-0 text-[#d9bf92]">Word of mouth</p>
         <figure className="m-0 mt-8">
-          <blockquote className="m-0 font-display text-[1.45rem] leading-snug text-[#f1dcb8] sm:text-[1.8rem]">
+          <blockquote className="m-0 font-display text-[22px] leading-snug text-[#f1dcb8] sm:text-[28px]">
             &ldquo;His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner&hellip;&rdquo;
           </blockquote>
           <figcaption className="lz-cap mt-5 text-[#d4ad5f]">Josh N.</figcaption>
