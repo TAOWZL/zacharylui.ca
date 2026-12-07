@@ -178,9 +178,9 @@ export default function HomePage() {
         <figure className="mx-auto m-0 w-[62%] max-w-[300px] border border-[#d4ad5f] p-1.5 md:w-full">
           <img
             src="/images/lane-z/zac-portrait.webp"
-            alt="Zachary Lui in a maroon changshan, smiling"
-            width={800}
-            height={1000}
+            alt="Zachary Lui in a maroon changshan and dark beads"
+            width={1100}
+            height={1324}
             className="block h-auto w-full"
           />
         </figure>
@@ -234,7 +234,7 @@ export default function HomePage() {
 
       <section aria-label="The room" className="pt-12 sm:pt-20">
         <div className="lz-gal">
-          <img src="/images/lane-z/altar-deities.webp" alt="Zachary Lui's altar: porcelain Fu, Lu, Shou and a gold Caishen with gold cups on red and gold cloth" width={1100} height={1084} loading="lazy" className="aspect-[3/4] w-full object-cover object-[62%_20%]" />
+          <img src="/images/lane-z/altar-caishen.webp" alt="Zachary Lui's altar: a gold Caishen between two lit lanterns, a gold ingot and bowls of offerings below" width={1000} height={1575} loading="lazy" className="aspect-[3/4] w-full object-cover object-[50%_35%]" />
           <img src="/images/lane-z/talisman-water.webp" alt="A bowl of talisman water by a lattice window" width={900} height={506} loading="lazy" className="aspect-[3/4] w-full object-cover" />
           <img src="/images/lane-z/earth-seal.webp" alt="Hands held in the Earth seal over a red robe" width={600} height={450} loading="lazy" className="aspect-[3/4] w-full object-cover" />
         </div>
@@ -242,7 +242,7 @@ export default function HomePage() {
 
       <section id="readings" className="grid items-center gap-10 pt-16 text-left sm:pt-24 md:grid-cols-2 md:gap-14">
         <div className="border border-[#a8843f] p-2">
-          <img src="/images/lane-z/reading-robe.webp" alt="Zachary Lui in a red robe and cap, chin on his fist, reading the tiles spread on the table" width={800} height={1000} loading="lazy" className="block aspect-[4/5] w-full object-cover" />
+          <img src="/images/lane-z/reading-red.webp" alt="Zachary Lui in a red robe and cap behind a mahjong spread on a red cloth" width={700} height={875} loading="lazy" className="block aspect-[4/5] w-full object-cover" />
         </div>
         <div>
           <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">後房占卜</p>

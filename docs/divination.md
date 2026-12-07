@@ -27,7 +27,7 @@ Both buttons open my booking page on Jane. Terms are below, under Price and book
 
 A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
 
-![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/lane-z/reading-robe.webp)
+![Zachary Lui in Daoist robes and cap behind a mahjong spread on a red cloth](/images/lane-z/reading-red.webp)
 
 ## From the table
 
