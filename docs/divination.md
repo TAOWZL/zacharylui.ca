@@ -34,7 +34,7 @@ Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune
 
 1. Pick your time, then pay. The intake asks for your question, and your birth date, time and place if you have them.
 2. I sit with your question before we meet.
-3. We meet for 60 minutes, by video call or in person in Toronto. I draw the tiles and read them in front of you, and I tell you why each one says what it says.
+3. We meet for 60 minutes, on Zoom or in person in Toronto. For Zoom, I email you the link before the reading. I draw the tiles and read them in front of you, and I tell you why each one says what it says.
 4. You leave with one thing to do, taken from the operations I teach: a talisman, a banishing, or spirit work, depending on what the tiles show.
 5. Bring a notebook. Readings aren't recorded and I don't send notes afterwards.
 
@@ -82,7 +82,7 @@ A reading of the 144 tiles in a mahjong set through the five-phase correspondenc
 
 ### Can I get a reading online?
 
-Yes. Readings run by video call wherever you are, or in person in Toronto. Each one is 60 minutes.
+Yes. Readings run on Zoom wherever you are, or in person in Toronto. Each one is 60 minutes.
 
 ### How much is a reading?
 
