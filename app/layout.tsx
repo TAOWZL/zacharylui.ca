@@ -3,6 +3,11 @@ import "./globals.css";
 import "@fontsource/eb-garamond/500.css";
 import "@fontsource/eb-garamond/600.css";
 import "@fontsource/eb-garamond/700.css";
+import "@fontsource/bodoni-moda/500.css";
+import "@fontsource/bodoni-moda/600.css";
+import "@fontsource/jost/400.css";
+import "@fontsource/jost/500.css";
+import "@fontsource/noto-serif-tc/900.css";
 import { siteConfig } from "@/site.config";
 import FooterContact from "@/components/FooterContact";
 import LaneZRoot from "@/components/LaneZRoot";
@@ -70,8 +75,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <LaneZRoot className="mx-auto flex min-h-screen w-full max-w-6xl flex-col px-4 py-4 sm:px-6 sm:py-8 lg:px-8">
           <header className="header-shell">
             <div className="flex flex-wrap items-center justify-between gap-4">
-              <HeaderHomeLink className="inline-flex min-h-[44px] items-center gap-[0.25em] text-xl font-display font-semibold tracking-wide text-cream-50 visited:text-cream-50 no-underline md:text-2xl">
-                <span className="text-cinnabar-400">Zachary</span> Lui
+              <HeaderHomeLink className="home-name inline-flex min-h-[44px] items-center gap-[0.25em] text-xl font-display font-semibold tracking-wide text-cream-50 visited:text-cream-50 no-underline md:text-2xl">
+                <span aria-hidden="true" lang="zh-Hant" className="chop zh mr-2 h-9 w-9 items-center justify-center bg-[#c8281f] text-[1.3rem] text-cream-50">巫</span><span className="first text-cinnabar-400">Zachary</span> Lui
               </HeaderHomeLink>
               <HeaderNav />
             </div>
