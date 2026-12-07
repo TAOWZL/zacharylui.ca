@@ -190,7 +190,7 @@ export default function HomePage() {
         <div>
         <h1 className="display m-0 text-[2.6rem] leading-[1.05] sm:text-[4.6rem]">I&apos;m a Wu, a shaman.</h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#d9bf92] md:mx-0">
-          I&apos;m a chaos magician, and I work Daoist and Tangmi magic. That&apos;s how I take Chinese medicine apart and make it work.
+          And a chaos magician. I work Daoist and Tangmi magic, and that&apos;s how I take Chinese medicine apart and make it work.
         </p>
         <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[#d4ad5f] md:mx-0">
           Daoist folk priest of the Mao Shan Shangqing (<span lang="zh-Hant">茅山上清</span>) transmission and Master of Medical Qigong, from Robert Youngs. Magick under Andrieh Vitimus.
