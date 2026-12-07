@@ -689,3 +689,4 @@ body:has(.lane-z) { overflow-x: clip; }
 @media (max-width: 639px) {
   .lane-z .header-shell { padding-top: 0.6rem !important; padding-bottom: 0.6rem !important; }
 }
+.lane-z :is(h1, h2, h3, .display, blockquote, .lz-sub, .home-name, .heading-1, .heading-2, .heading-3) span:not(.zh):not([lang="zh-Hant"]) { font-family: "Bodoni Moda", "Noto Serif TC", Didot, serif !important; }
