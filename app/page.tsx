@@ -165,7 +165,7 @@ export default function HomePage() {
         </div>
         <p className="display mx-auto mb-0 mt-7 max-w-xl text-[1.5rem] leading-snug text-[#d4ad5f] sm:text-[1.6rem]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
         <p className="lz-cap mb-0 mt-2 text-[#d9bf92]">What I tell people at the table</p>
-        <p className="mx-auto mb-0 mt-5 max-w-xl text-lg text-[#f1dcb8]">Mahjong divination with Zachary Lui. 60 minutes, $175 + tax, on Zoom or in Toronto. You leave with one thing to do: a talisman, a banishing or spirit work, depending on what the tiles show.</p>
+        <p className="mx-auto mb-0 mt-5 max-w-xl text-lg text-[#f1dcb8]">Bring the decision you can&apos;t settle, the timing question, the situation that won&apos;t move. Mahjong divination with Zachary Lui: 60 minutes, $175 + tax, on Zoom or in Toronto.</p>
         <div className="mt-4 flex flex-wrap justify-center gap-3 [&>a]:min-w-[15rem] [&>a]:justify-center max-sm:[&>a]:w-full">
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
@@ -201,7 +201,7 @@ export default function HomePage() {
         <p className="lz-cap m-0 text-[#d9bf92]">Word of mouth</p>
         <figure className="m-0 mt-8">
           <blockquote className="m-0 font-display text-[1.45rem] leading-snug text-[#f1dcb8] sm:text-[1.8rem]">
-            &ldquo;&hellip;listening to many of his interviews and lectures before deciding to try him out for myself. His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner&hellip;&rdquo;
+            &ldquo;His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner&hellip;&rdquo;
           </blockquote>
           <figcaption className="lz-cap mt-5 text-[#d4ad5f]">Josh N.</figcaption>
         </figure>

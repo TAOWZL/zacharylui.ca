@@ -23,7 +23,7 @@ People book me for a decision they can't settle, a question of timing, a situati
 
 [Book in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
-Both buttons open my booking page on Jane. Non-refundable, one reschedule with 48 hours' notice.
+Both buttons open my booking page on Jane. Terms are below, under Price and booking.
 
 A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
 
@@ -33,7 +33,7 @@ A mahjong set has 144 tiles. I read them the way I was taught to read any set of
 
 In a reading, I told someone they had a knack for a particular spirit. They'd never have picked it for themselves. They worked it, and that spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.
 
-> “…listening to many of his interviews and lectures before deciding to try him out for myself. His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner…”
+> “His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner…”
 
 *Josh N.*
 
