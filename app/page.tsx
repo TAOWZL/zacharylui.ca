@@ -33,12 +33,11 @@ const OFFERS: Offer[] = [
   {
     kicker: "One to one",
     name: "Readings",
-    body: "I read mahjong tiles on a red cloth. You bring your questions: a business call, a move, the decisions you keep circling back to. I read what's going on and the paths in front of you, and we work out your best moves. Or spend the hour as coaching on your own practice.",
+    body: "I read mahjong tiles on a red cloth. You bring your questions: a business call, a move, the decisions you keep circling back to. I read what's going on and the paths in front of you, and you leave with your next moves.",
     detail: "$175 CAD + tax, 60 minutes. On Zoom, or in person in Toronto. Eight readings a week, and Secret Menu members get first pick.",
     cta: "Book a reading",
     href: "/divination",
     primary: true,
-    more: { label: "Coaching on your practice", href: "/coaching" }
   },
   {
     kicker: "Membership",
@@ -195,8 +194,9 @@ export default function HomePage() {
         <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[#d4ad5f] md:mx-0">
           Daoist folk priest of the Mao Shan Shangqing (<span lang="zh-Hant">茅山上清</span>) transmission and Master of Medical Qigong, from Robert Youngs. Magick under Andrieh Vitimus.
         </p>
-        <div className="mt-7">
-          <a href="/divination" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book a reading</a>
+        <div className="mt-7 flex flex-wrap justify-center gap-3 md:justify-start">
+          <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
+          <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
         </div>
         </div>
       </section>
@@ -232,20 +232,22 @@ export default function HomePage() {
           <p className="mt-5 text-lg leading-relaxed">Bring your questions. I read the tiles on a red cloth, and we work out your best moves.</p>
           <p className="display mt-4 text-[1.4rem] leading-snug text-[#d4ad5f]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
           <p className="lz-cap mt-5 text-[#d9bf92]">$175 + tax · 60 minutes · online or Toronto</p>
-          <div className="mt-6">
-            <a href="/divination" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book a reading</a>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
+            <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
           </div>
+          <p className="mt-4 text-base"><a href="/divination">How a reading runs, and the terms</a></p>
         </div>
       </section>
 
       <section aria-label="How a reading works" className="pt-12 sm:pt-16">
         <div className="lz-steps">
           <div><span lang="zh-Hant" aria-hidden="true" className="zh text-[1.8rem] text-[#d4ad5f]">一</span><p className="display mb-0 mt-2 text-xl">Book on Jane</p><p className="mb-0 mt-1 text-base text-[#d9bf92]">Pick a time. Online or in Toronto.</p></div>
-          <div><span lang="zh-Hant" aria-hidden="true" className="zh text-[1.8rem] text-[#d4ad5f]">二</span><p className="display mb-0 mt-2 text-xl">Bring your questions</p><p className="mb-0 mt-1 text-base text-[#d9bf92]">Whatever you&apos;re about to decide. An hour covers plenty.</p></div>
-          <div><span lang="zh-Hant" aria-hidden="true" className="zh text-[1.8rem] text-[#d4ad5f]">三</span><p className="display mb-0 mt-2 text-xl">An hour on the tiles</p><p className="mb-0 mt-1 text-base text-[#d9bf92]">Sixty minutes. We work out your move.</p></div>
+          <div><span lang="zh-Hant" aria-hidden="true" className="zh text-[1.8rem] text-[#d4ad5f]">二</span><p className="display mb-0 mt-2 text-xl">Bring your questions</p><p className="mb-0 mt-1 text-base text-[#d9bf92]">Whatever you&apos;re about to decide. Bring as many as the hour holds.</p></div>
+          <div><span lang="zh-Hant" aria-hidden="true" className="zh text-[1.8rem] text-[#d4ad5f]">三</span><p className="display mb-0 mt-2 text-xl">An hour on the tiles</p><p className="mb-0 mt-1 text-base text-[#d9bf92]">I read them in front of you and tell you why each one says what it says.</p></div>
         </div>
         <p className="mt-6 text-base text-[#d9bf92]">
-          <span lang="zh-Hant" className="zh mr-3 tracking-[0.2em] text-[#d4ad5f]">本店規矩</span>No free readings. The job gets paid. <span className="mx-2 text-[#a8843f]">·</span> Not a substitute for your therapist or your doctor.
+          <span lang="zh-Hant" className="zh mr-3 tracking-[0.2em] text-[#d4ad5f]">本店規矩</span>No free readings. <span className="mx-2 text-[#a8843f]">·</span> Not a substitute for your therapist or your doctor.
         </p>
       </section>
 
