@@ -27,7 +27,7 @@ Previous versions of this file described an older "three doors" clinic site, wit
 - Exceptions already in place, leave them as they are: the "Payments are processed by Wuji Xuan Life Wellness Ltd." line on checkout and offer pages, and the seller name on /terms and /course-terms.
 - Clinic pages: do not shrink, restructure or rework them. They only need to point to JaneApp for acupuncture.
 - Wuji Xuan's own site and assets are off-limits. Never edit, copy or reuse them.
-- Divination bookings go through Jane, not Stripe or cal.com.
+- Divination bookings go through Jane, not Stripe or cal.com (Zac, Dec 7 2026). Online: Jane treatment/3. In person: Jane treatment/63. Every other page links /divination, and the offer is called a "reading" everywhere.
 - llms.txt reads `CLINIC_PREFIXES` and leaves clinic pages out. Keep it that way.
 
 ## Copy rules (everything on the site)

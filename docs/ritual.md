@@ -36,11 +36,11 @@ service:
 
 There are two steps, and the first one often settles the question.
 
-### Divination coaching as a first step
+### A reading as a first step
 
-For private questions, start with a Divination Coaching session. This is where we look at the situation, figure out what the work actually is, and decide together whether commissioned Ritual is the right response or whether something else fits better. Often it is something else. Divination coaching is $175 CAD + tax for a 60-minute session and resolves many questions on its own.
+For private questions, start with a reading. This is where we look at the situation, figure out what the work actually is, and decide together whether commissioned Ritual is the right response or whether something else fits better. Often it is something else. A reading is $175 CAD + tax for a 60-minute session and resolves many questions on its own.
 
-[Divination coaching →](/divination)
+[Book a reading →](/divination)
 
 ### Commissioned Ritual
 
@@ -70,7 +70,7 @@ Spirit work, protection and cleansing, ancestor work, and deity petition and off
 
 ### How do I start?
 
-Every commission starts with a 60-minute Divination Coaching session, \$175 CAD plus tax, on Zoom or in person in Toronto. The reading decides whether ritual is the right response or whether something else fits better.
+Every commission starts with a 60-minute reading, \$175 CAD plus tax, on Zoom or in person in Toronto. The reading decides whether ritual is the right response or whether something else fits better.
 
 ### How much does ritual work cost?
 
@@ -92,8 +92,8 @@ No. Ritual is spiritual work, and it is no substitute for medical, mental health
 
 ## Begin the conversation
 
-Every commission starts with a Divination Coaching session, 60 minutes, on Zoom or in person in Toronto, $175 CAD + tax.
+Every commission starts with a reading, 60 minutes, on Zoom or in person in Toronto, $175 CAD + tax.
 
-[Book a Divination Coaching session →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
+[Book a reading →](/divination)
 
 If you have already had a reading and want to talk about commissioned work, email [zac@zacharylui.ca](mailto:zac@zacharylui.ca).

@@ -117,9 +117,9 @@ export default function CoachingPage() {
           <p className="mt-5 text-sm text-zinc-400">
             Need a read on a decision instead?{" "}
             <a href="/divination" className="underline decoration-zinc-500 underline-offset-4 hover:text-zinc-50">
-              Divination coaching
+              A reading
             </a>{" "}
-            is the same hour, spent on the reading.
+            is the same hour, spent on the tiles.
           </p>
         </div>
         <img

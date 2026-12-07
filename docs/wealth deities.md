@@ -81,7 +81,7 @@ The full cliffnotes PDF gives each deity's traditional offering, feast day, exac
 
 One episode on each of these eight is rolling out on YouTube at [@thezacharylui](https://www.youtube.com/@thezacharylui), then the rest of the pantheon. One per week, with clips on [Instagram](https://www.instagram.com/thezacharylui). Subscribe if you want depth.
 
-When you're ready to bring a specific situation, the gate is **Divination Coaching**. One hour. I read what you bring and what's standing in the way, then give you spiritual suggestions and exercises to move through it. This is coaching, not a passive service: I point the way, you do the work.
+When you're ready to bring a specific situation, the gate is **a reading**. One hour. I read what you bring and what's standing in the way, then give you spiritual suggestions and exercises to move through it. This is coaching, not a passive service: I point the way, you do the work.
 
 [Book at zacharylui.ca/divination](https://zacharylui.ca/divination)
 

@@ -34,6 +34,16 @@ type Offer = {
 
 const OFFERS: Offer[] = [
   {
+    kicker: "One to one",
+    name: "Readings",
+    body: "I read mahjong tiles on a red cloth. You bring one question: a business call, a move, a decision you keep circling back to. I read what's going on and the paths in front of you, and we work out your best move. Or spend the hour as coaching on your own practice.",
+    detail: "$175 CAD + tax, 60 minutes. On Zoom, or in person in Toronto. Eight readings a week, and Secret Menu members get first pick.",
+    cta: "Book a reading",
+    href: "/divination",
+    primary: true,
+    more: { label: "Coaching on your practice", href: "/coaching" }
+  },
+  {
     kicker: "Membership",
     name: "The Secret Menu",
     body: "One recorded class a month, also cut into short chunks, and each one trains a working. December 14 opens a meta map of the mudras, worked through Spleen qi deficiency and Kūn (坤), the Earth seal. Every Monday a drill on the month's working arrives by email, and I answer what you send by voice memo within seven days.",
@@ -42,16 +52,6 @@ const OFFERS: Offer[] = [
     href: "https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu",
     more: { label: "What's inside", href: "/membership" },
     paper: true
-  },
-  {
-    kicker: "One to one",
-    name: "Private Sessions",
-    body: "I read mahjong tiles on a red cloth. You bring one question: a business call, a move, a decision you keep circling back to. I read what's going on and the paths in front of you, and we work out your best move. Or spend the hour as coaching on your own practice.",
-    detail: "$175 CAD + tax, 60 minutes. On Zoom, or in person in Toronto. Eight readings a week, and Secret Menu members get first pick.",
-    cta: "Book a reading",
-    href: "/divination",
-    primary: true,
-    more: { label: "Coaching on your practice", href: "/coaching" }
   },
   {
     kicker: "Commissioned",
@@ -164,7 +164,8 @@ export default function HomePage() {
   return (
     <article className="mx-auto max-w-4xl py-2 sm:py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
-      <section>
+      <section className="grid gap-x-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">
+        <div className="lg:col-start-1 lg:row-start-1">
         <p className="kicker">Zachary Lui</p>
         <h1 className="display mt-3 text-balance text-[2rem] leading-tight sm:text-5xl">
           I&apos;m a Wu, a shaman. Daoist folk priest, master of medical qigong. I teach Chinese medicine as magick.
@@ -176,6 +177,18 @@ export default function HomePage() {
         <div className="mt-5">
           <a href="/divination" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book a reading →</a>
         </div>
+        </div>
+        {/* A real reading: the red robe, a hand over the tiles, the gold cloth. */}
+        <figure className="mt-8 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-2">
+          <img
+            src="/images/zac-reading-tiles.jpg"
+            alt="Zachary Lui in red Daoist robes, his hand over a spread of mahjong tiles on a gold cloth"
+            width={790}
+            height={637}
+            className="w-full rounded-lg border border-charcoal-800 object-cover shadow-2xl lg:aspect-[4/5]"
+          />
+        </figure>
+        <div className="lg:col-start-1 lg:row-start-2">
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-300">
           Or start with the free Index: the nine operations the tradition ran as standard practice, two named sources
           under every entry, plus a 24-page monograph on garlic.
@@ -185,6 +198,7 @@ export default function HomePage() {
           <p className="mt-3 text-sm text-zinc-400">
             Your PDFs open the moment you sign up. You also get emails from me, Zachary Lui, on Chinese medicine as magick, and now and then one names something I sell. Unsubscribe any time.
           </p>
+        </div>
         </div>
       </section>
 
@@ -238,7 +252,7 @@ export default function HomePage() {
 
       <section className="mt-16 sm:mt-24">
         <h2 className="heading-2">Work with me online</h2>
-        <div className="mt-6 grid gap-5 sm:grid-cols-2">
+        <div className="mt-6 grid gap-5">
           {OFFERS.map((offer) => (
             <div key={offer.name} className={offer.paper ? "offer-card-paper" : "offer-card"}>
               <p className={offer.paper ? "text-xs uppercase tracking-[0.2em] text-cinnabar-700" : "kicker"}>{offer.kicker}</p>

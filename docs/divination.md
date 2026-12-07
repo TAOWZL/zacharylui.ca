@@ -18,7 +18,7 @@ A mahjong set has 144 tiles. I read them the way I was taught to read any set of
 
 \$175 CAD + tax, 60 minutes. Online, or in person in Toronto.
 
-[Book online →](https://buy.stripe.com/3cI6oGaz4a8z3b05ux3Nm0H)
+[Book online →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
 
 [Or book in person in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
@@ -32,7 +32,7 @@ Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune
 
 ## How a reading runs
 
-1. You pay, then pick your time. The intake asks for your question, and your birth date, time and place if you have them.
+1. Pick your time, then pay. The intake asks for your question, and your birth date, time and place if you have them.
 2. I sit with your question before we meet.
 3. We meet for 60 minutes, by video call or in person in Toronto. I draw the tiles and read them in front of you, and I tell you why each one says what it says.
 4. You leave with one thing to do, taken from the operations I teach: a talisman, a banishing, or spirit work, depending on what the tiles show.
@@ -68,7 +68,7 @@ Your intake details are used only to prepare your reading and are kept for 12 mo
 
 Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout page and your card statement. Questions: zac@zacharylui.ca.
 
-[Book online](https://buy.stripe.com/3cI6oGaz4a8z3b05ux3Nm0H)
+[Book online](https://wujixuan.janeapp.com/#/staff_member/1/treatment/3)
 
 [Or book in person in Toronto](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
