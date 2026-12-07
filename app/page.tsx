@@ -177,16 +177,27 @@ export default function HomePage() {
         </div>
       </div>
 
-      <section className="mx-auto max-w-4xl pt-10 sm:pt-14">
+      <section className="mx-auto grid max-w-5xl items-center gap-8 pt-10 sm:pt-14 md:grid-cols-[300px_1fr] md:gap-12 md:text-left">
+        <figure className="mx-auto m-0 w-[62%] max-w-[300px] border border-[#d4ad5f] p-1.5 md:w-full">
+          <img
+            src="/images/lane-z/zac-portrait.webp"
+            alt="Zachary Lui in a maroon changshan, smiling"
+            width={800}
+            height={1000}
+            className="block h-auto w-full"
+          />
+        </figure>
+        <div>
         <h1 className="display m-0 text-[2.6rem] leading-[1.05] sm:text-[4.6rem]">I&apos;m a Wu, a shaman.</h1>
-        <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#d9bf92]">
+        <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#d9bf92] md:mx-0">
           I think like a chaos magician, and I work Daoist and Tangmi magic. That&apos;s how I take Chinese medicine apart and make it work.
         </p>
-        <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[#d4ad5f]">
+        <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[#d4ad5f] md:mx-0">
           Daoist folk priest of the Mao Shan Shangqing (<span lang="zh-Hant">茅山上清</span>) transmission and Master of Medical Qigong, from Robert Youngs. Magick under Andrieh Vitimus.
         </p>
         <div className="mt-7">
           <a href="/divination" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book a reading</a>
+        </div>
         </div>
       </section>
 

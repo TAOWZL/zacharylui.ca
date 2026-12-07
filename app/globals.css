@@ -561,3 +561,62 @@ body:has(.lane-z) {
   .lz-steps > div + div { border-left: 0; border-top: 1px solid rgba(212, 173, 95, 0.35); }
   .lz-gal { grid-template-columns: 1fr 1fr; }
 }
+
+/* Lane Z: pages open straight onto the room. No panel around the body,
+   header and footer run edge to edge with a gold hairline. */
+.lane-z .content-shell {
+  border: 0 !important;
+  background-color: transparent !important;
+  padding: 0 !important;
+  backdrop-filter: none;
+}
+.lane-z .header-shell {
+  position: relative;
+  z-index: 10;
+  margin-top: -1rem;
+  border-width: 0 !important;
+  background-color: transparent !important;
+  border-image: linear-gradient(to top, var(--lz-gold2) 1px, var(--lz-red2) 1px) fill 0 / / 0 100vmax !important;
+}
+.lane-z .footer-shell {
+  margin-bottom: -1rem;
+  border-width: 0 !important;
+  background-color: transparent !important;
+  border-image: linear-gradient(to bottom, var(--lz-gold2) 1px, var(--lz-red2) 1px) fill 0 / / 0 100vmax !important;
+}
+body:has(.lane-z) { overflow-x: clip; }
+/* Phone: the four nav items sit on one row. */
+@media (max-width: 639px) {
+  .lane-z nav[aria-label="Main"] { gap: 0; margin-left: -0.4rem; flex-wrap: nowrap; }
+  .lane-z nav[aria-label="Main"] a,
+  .lane-z nav[aria-label="Main"] summary {
+    letter-spacing: 0.08em;
+    padding-left: 0.4rem !important;
+    padding-right: 0.4rem !important;
+    font-size: 12.5px !important;
+  }
+}
+@media (min-width: 640px) {
+  .lane-z .header-shell { margin-top: -2rem; }
+  .lane-z .footer-shell { margin-bottom: -2rem; }
+}
+/* Phone "More" menu. */
+.lane-z .nav-more summary { list-style: none; cursor: pointer; }
+.lane-z .nav-more summary::-webkit-details-marker { display: none; }
+.lane-z .nav-more[open] > div {
+  background: var(--lz-lacquer);
+  border: 1px solid var(--lz-gold2);
+}
+.lane-z nav[aria-label="Main"] summary {
+  border-radius: 0 !important;
+  border-color: transparent !important;
+  background: transparent !important;
+  font-size: max(0.75rem, 14px) !important;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500 !important;
+  color: var(--lz-cream) !important;
+}
+@media (max-width: 639px) {
+  .lane-z nav[aria-label="Main"] details summary { font-size: 12.5px !important; letter-spacing: 0.08em; }
+}

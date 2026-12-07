@@ -11,9 +11,9 @@ const LANE_Z_NAV = [
   { label: "Readings", short: "Readings", href: "/divination" },
   { label: "Free Index", short: "Index", href: "/free-index" },
   { label: "The Secret Menu", short: "Secret Menu", href: "/membership", sale: true },
-  { label: "One to One", short: "1-to-1", href: "/coaching" },
-  { label: "Watch", short: "Watch", href: "/watch" },
-  { label: "Writing", short: "Read", href: "/writing" }
+  { label: "One to One", short: "1-to-1", href: "/coaching", more: true },
+  { label: "Watch", short: "Watch", href: "/watch", more: true },
+  { label: "Writing", short: "Read", href: "/writing", more: true }
 ];
 
 // The Secret Menu is the main sale, so its pill carries the cinnabar of anything paid.
@@ -26,13 +26,18 @@ const linkClass =
 export default function HeaderNav() {
   const pathname = usePathname() ?? "";
   const laneZ = isLaneZPath(pathname);
-  const items: { label: string; short?: string; href: string; sale?: boolean }[] = laneZ
+  const items: { label: string; short?: string; href: string; sale?: boolean; more?: boolean }[] = laneZ
     ? LANE_Z_NAV
     : siteConfig.nav.map((item) => ({ label: item.label, href: item.slug ? `/${item.slug}` : "/" }));
+  const extra = items.filter((item) => item.more);
   return (
-    <nav aria-label="Main" className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+    <nav aria-label="Main" className="relative flex flex-wrap items-center gap-1.5 sm:gap-2">
       {items.map((item) => (
-        <a key={item.href} href={item.href} className={item.sale && pathname.replace(/\/$/, "") !== item.href ? saleClass : linkClass}>
+        <a
+          key={item.href}
+          href={item.href}
+          className={`${item.sale && pathname.replace(/\/$/, "") !== item.href ? saleClass : linkClass}${item.more ? " max-sm:!hidden" : ""}`}
+        >
           {item.short ? (
             <>
               {/* Short labels keep the phone menu compact. */}
@@ -44,6 +49,18 @@ export default function HeaderNav() {
           )}
         </a>
       ))}
+      {extra.length > 0 ? (
+        <details className="nav-more sm:hidden">
+          <summary className={linkClass}>More</summary>
+          <div className="absolute right-0 top-full z-20 mt-1 flex min-w-[10rem] flex-col p-1">
+            {extra.map((item) => (
+              <a key={item.href} href={item.href} className={linkClass}>
+                {item.label}
+              </a>
+            ))}
+          </div>
+        </details>
+      ) : null}
     </nav>
   );
 }
