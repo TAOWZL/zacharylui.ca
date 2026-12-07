@@ -649,3 +649,17 @@ body:has(.lane-z) { overflow-x: clip; }
 .lane-z img { background-color: #1c0907; }
 .lane-z .prose img, .lane-z .content-image { margin-left: 0; margin-right: auto; }
 .lane-z article > .lz-plaque { display: inline-block; }
+
+/* Quotes: one pair of marks (the copy carries its own), gold bar. */
+.lane-z .prose blockquote { border-left-color: var(--lz-gold2); font-style: normal; }
+.lane-z .prose blockquote p::before, .lane-z .prose blockquote p::after { content: none; }
+/* Inner-page photos run the text column. */
+.lane-z .prose img { width: 100%; max-width: 720px; }
+.lane-z .lz-plaque { margin-bottom: 1.25rem; }
+@media (max-width: 639px) {
+  .lane-z .prose p:has(> a.button-link:only-child) { display: block; margin: 0.6rem 0; }
+  .lane-z .prose p:has(> a.button-link:only-child) > a.button-link { display: flex; width: 100%; justify-content: center; }
+}
+/* Coaching and the Index page use the same body size as the other inner pages. */
+.lane-z article.mx-auto p:not([class*="text-sm"]):not(.lz-cap):not(.kicker):not(.lz-sub):not(.display):not([class*="heading"]) { font-size: 1.125rem; }
+.lane-z article.mx-auto .kicker { display: none; }

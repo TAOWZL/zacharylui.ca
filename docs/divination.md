@@ -29,9 +29,17 @@ A mahjong set has 144 tiles. I read them the way I was taught to read any set of
 
 ![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/lane-z/reading-robe.webp)
 
+## From the table
+
+In a reading, I told someone they had a knack for a particular spirit. They'd never have picked it for themselves. They worked it, and that spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.
+
+> "…listening to many of his interviews and lectures before deciding to try him out for myself. His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner…"
+
+*Josh N.*
+
 ## What the tiles carry
 
-In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. The correspondences the tiles carry, the phases, directions and seasons, are what I teach inside the [Secret Menu](/membership), so members who book already know the language. How I read a spread stays at the table.
+In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. The correspondences the tiles carry, the phases, directions and seasons, are what I teach inside the [Secret Menu](/membership), so members who book already know the language. I don't teach how I read a spread.
 
 Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune-telling with tiles in China, including a divination manual printed in Canton in 1865. Mahjong, a later tile game, took shape in the second half of the 1800s.
 
@@ -47,17 +55,10 @@ Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune
 
 I'm a Wu 巫 (wū), a shaman, and a Daoist folk priest. My Mao Shan Shangqing transmission and Master of Medical Qigong come from Robert Youngs, and I trained in ritual and magick under my master, Andrieh Vitimus.
 
-## From the table
-
-In a reading, I told someone they had a knack for a particular spirit. They'd never have picked it for themselves. They worked it, and that spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.
-
 ## What a reading is for
 
 A reading is spiritual guidance. It is not medical, psychological, legal or financial advice. It does not diagnose, assess or treat anything, and health questions are outside its scope. No particular outcome is promised.
 
-> "…listening to many of his interviews and lectures before deciding to try him out for myself. His approach has a tangible authenticity that never strays into a new-age-y confusion. He somehow integrates everything in a clear, direct manner…"
->
-> Josh N.
 
 Heard on Qiological, Black Beryl, Learn Feng Shui and Deeper Down the Rabbit Hole, and named by Benebell Wen in [Are Asian Folk Traditions "Pagan"?](https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/)
 

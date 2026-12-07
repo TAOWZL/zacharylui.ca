@@ -12,15 +12,15 @@ service:
 
 **Work the medicine you already practise.**
 
+\$75 CAD a month + tax, \$84.75 in total. Cancel any time.
+
+[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
+
 You say qi, shen and the five phases all day. Ask how they work and the explanation hits a floor, somewhere around the year the textbook was written.
 
 In The Secret Menu you work the rest of it, for yourself, in your own life, one operation at a time, with me.
 
 ![A red-ink talisman written by Zachary Lui on yellow paper, beside a dark bowl](/images/lane-z/talisman.webp)
-
-\$75 CAD a month + tax, \$84.75 in total. Cancel any time.
-
-[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
 
 New to this and not a practitioner? Start with [a reading](/divination).
 
@@ -33,7 +33,7 @@ Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout 
 - One recorded class a month, about an hour, on an operation from the Index, also cut into short chunks so you can go straight to the part you need.
 - The recording of every class, yours while you stay subscribed.
 - First pick of reading slots. I take eight readings a week.
-- Every new monograph after garlic. They go to members only. Garlic is 24 pages on one herb, sources itemised edition by edition, and it's [free with the Index](/free-index) so you can see the format first.
+- Every new monograph after garlic, for members only. Garlic is 24 pages on one herb, sources itemised edition by edition, and it's [free with the Index](/free-index) so you can see the format first.
 - A short self-check at the end of each class, against the sources.
 - One drill by email every Monday morning, on the month's working. Practise it, send me what happened, and I send back a voice memo within seven days. Above 25 members, one weekly recorded reply covers drills and questions.
 

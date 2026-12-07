@@ -16,7 +16,7 @@ Protection, cleansing, ancestor and deity work from the Tangmi, Daoist and Wu li
 
 [Book a reading →](/divination)
 
-![Zac's working altar: deity statues on a red cloth, offerings in front](/images/lane-z/altar-deities.webp)
+![Zachary Lui's working altar: deity statues on a red cloth, offerings in front](/images/lane-z/altar-deities.webp)
 
 ---
 
@@ -38,7 +38,7 @@ There are two steps, and the first one often settles the question.
 
 ### A reading as a first step
 
-For private questions, start with a reading. This is where we look at the situation, figure out what the work actually is, and decide together whether commissioned ritual is the right response or whether something else fits better. Often it is something else. A reading is $175 CAD + tax for a 60-minute session.
+For private questions, start with a reading. This is where we look at the situation, figure out what the work is, and decide together whether commissioned ritual is the right response or whether something else fits better, which it often does. A reading is $175 CAD + tax for a 60-minute session.
 
 [Book a reading →](/divination)
 

@@ -37,7 +37,7 @@ function Arrow() {
 export default function LineageChart() {
   return (
     <figure className="m-0">
-      <div className="grid grid-cols-1 gap-4 min-[560px]:grid-cols-2">
+      <div className="grid grid-cols-2 gap-3 sm:gap-4">
         {LINES.map((line) => (
           <section key={line.title} className="flex min-w-0 flex-col" aria-label={line.title}>
             <p className="m-0 mb-2 text-sm uppercase tracking-[0.15em] text-gold-400">
@@ -51,8 +51,8 @@ export default function LineageChart() {
                 <li key={node.name} className="min-w-0">
                   {i > 0 ? <Arrow /> : null}
                   <div className="rounded-lg border border-charcoal-800 bg-charcoal-950/60 p-4">
-                    <span className="block font-display text-xl font-semibold text-cream-100">{node.name}</span>
-                    <span className="mt-1 block text-base text-zinc-300">{node.note}</span>
+                    <span className="block font-display text-lg font-semibold text-cream-100 sm:text-xl">{node.name}</span>
+                    <span className="mt-1 block text-sm text-zinc-300 sm:text-base">{node.note}</span>
                   </div>
                 </li>
               ))}
@@ -69,7 +69,7 @@ export default function LineageChart() {
           <span lang="zh-Hant">巫</span> (Wu shaman) and Daoist folk priest by transmission
         </span>
       </div>
-      <figcaption className="mt-3 text-base text-zinc-400">Teacher lines. Each arrow is a direct transmission.</figcaption>
+      <figcaption className="mt-3 text-base text-zinc-400">Two separate teacher lines that meet only at Zachary. Each arrow is a direct transmission.</figcaption>
     </figure>
   );
 }

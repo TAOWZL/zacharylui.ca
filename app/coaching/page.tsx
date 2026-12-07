@@ -180,8 +180,8 @@ export default function CoachingPage() {
           <p className="lz-sub">Zachary Lui</p>
           <p className="mt-1 leading-relaxed text-zinc-300">
             巫 (Wu), a shaman and Daoist folk priest, and a chaos magician working inside the Chinese system. He holds a Master
-            of Medical Qigong from Robert Youngs, carries 茅山上清 Mao Shan Shangqing Daoist transmission, and teaches Chinese medicine to
-            the people who practise it.
+            of Medical Qigong from Robert Youngs, and carries 茅山上清 Mao Shan Shangqing Daoist
+            transmission.
           </p>
                   </div>
       </section>

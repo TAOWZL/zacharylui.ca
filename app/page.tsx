@@ -7,7 +7,7 @@ import IndexSignupForm from "@/components/IndexSignupForm";
 
 const TITLE = "Zachary Lui | Chinese Magick and Divination Online";
 const DESCRIPTION =
-  "Wu shaman, Daoist folk priest and master of medical qigong. Mahjong readings on Zoom or in Toronto, and The Secret Menu membership, in Chinese medicine as magick.";
+  "Wu shaman, Daoist folk priest and Master of Medical Qigong. Mahjong readings on Zoom or in Toronto, and The Secret Menu membership, in Chinese medicine as magick.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -102,7 +102,7 @@ const JSON_LD = {
       url: "https://zacharylui.ca/",
       image: "https://zacharylui.ca/images/og-magick.jpg",
       description:
-        "Wu shaman and Daoist folk priest of the Mao Shan Shangqing transmission, master of medical qigong, and a Tangmi practitioner. Teaches Chinese medicine as magick.",
+        "Wu shaman and Daoist folk priest of the Mao Shan Shangqing transmission, Master of Medical Qigong, and a Tangmi practitioner. Teaches Chinese medicine as magick.",
       homeLocation: { "@type": "Place", name: "Toronto, Ontario, Canada" },
       knowsAbout: [
         "Chinese medicine as magick",
@@ -172,7 +172,7 @@ export default function HomePage() {
         <p className="display mx-auto mb-0 mt-7 max-w-xl text-[1.5rem] leading-snug text-[#d4ad5f] sm:text-[1.6rem]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
         <p className="lz-cap mb-0 mt-2 text-[#d9bf92]">What I tell people at the table</p>
         <p className="mx-auto mb-0 mt-5 max-w-xl text-lg text-[#f1dcb8]">Mahjong divination with Zachary Lui. 60 minutes, $175 + tax, on Zoom or in Toronto.</p>
-        <div className="mt-4 flex flex-wrap justify-center gap-3 [&>a]:min-w-[15rem] [&>a]:justify-center">
+        <div className="mt-4 flex flex-wrap justify-center gap-3 [&>a]:min-w-[15rem] [&>a]:justify-center max-sm:[&>a]:w-full">
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
         </div>
@@ -257,7 +257,7 @@ export default function HomePage() {
           <p className="lz-cap mb-0 mt-6 text-[#d4ad5f]">From the table</p>
           <p className="mt-2 text-base leading-relaxed text-[#d9bf92]">In a reading, I told someone they had a knack for a particular spirit. They&apos;d never have picked it for themselves. They worked it, and that spirit led them into more of their own development, and to other spirits after it. They came back and told me I was right on the money.</p>
           <p className="lz-cap mt-5 text-[#d9bf92]">$175 + tax · 60 minutes · online or Toronto</p>
-          <div className="mt-6 flex flex-wrap gap-3">
+          <div className="mt-6 flex flex-wrap gap-3 [&>a]:min-w-[15rem] [&>a]:justify-center max-sm:[&>a]:w-full">
             <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
             <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
           </div>
