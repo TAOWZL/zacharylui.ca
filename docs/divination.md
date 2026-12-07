@@ -22,7 +22,7 @@ A mahjong set has 144 tiles. I read them the way I was taught to read any set of
 
 [Or book in person in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
-![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/zac-divination-reading.jpg)
+![Zachary Lui in Daoist robes and cap, chin on his fist, reading a mahjong spread](/images/lane-z/reading-robe.webp)
 
 ## What the tiles carry
 

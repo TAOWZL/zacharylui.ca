@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
-import OperationsMap from "@/components/OperationsMap";
 import IndexSignupForm from "@/components/IndexSignupForm";
-import ArticleCard from "@/components/ArticleCard";
-import { getWriting } from "@/lib/content";
 
 // Online front door. Follows the Lane Z rules (see lib/laneZ.ts): no clinic
 // name, address, phone, R.Ac title or acupuncture link on this page. The
@@ -61,14 +58,6 @@ const OFFERS: Offer[] = [
     cta: "About ritual work",
     href: "/ritual"
   }
-];
-
-// Teaching venues on the home page, one dotted line. Lane Z venues only; the colleges are on /education.
-const TAUGHT_AT = [
-  "Penn State University",
-  "World Tai Chi & Qigong Summit",
-  "ConVocation",
-  "Toronto and Hamilton Pagan Pride"
 ];
 
 // Lane Z appearances only, four max so the section stays light. Clinic press stays on /press.
@@ -161,199 +150,139 @@ const JSON_LD = {
 };
 
 export default function HomePage() {
+  const secret = OFFERS[1];
   return (
-    <article className="mx-auto max-w-4xl py-2 sm:py-8">
+    <article className="pb-4 text-center">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
-      <section className="grid gap-x-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">
-        <div className="lg:col-start-1 lg:row-start-1">
-        <p className="kicker">Zachary Lui</p>
-        <h1 className="display mt-3 text-balance text-[2rem] leading-tight sm:text-5xl">
-          I&apos;m a Wu, a shaman. Daoist folk priest, master of medical qigong. I teach Chinese medicine as magick.
-        </h1>
-        <p className="mt-4 max-w-2xl text-xl leading-relaxed text-zinc-300">
-          I think like a chaos magician, and I work Daoist and Tangmi magic. That&apos;s how I take Chinese medicine apart
-          and make it work.
-        </p>
-        <div className="mt-5">
-          <a href="/divination" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book a reading →</a>
+
+      {/* The plaque over the door. */}
+      <div className="pt-2 sm:pt-6">
+        <div className="inline-block border-[6px] border-[#3a1a0e] bg-[#120605] px-8 pb-4 pt-5 shadow-[0_14px_30px_rgba(0,0,0,0.45)] outline outline-2 -outline-offset-[12px] outline-[#a8843f] sm:px-14">
+          <p lang="zh-Hant" className="zh m-0 pl-[0.3em] text-[2.6rem] leading-none tracking-[0.3em] text-[#d4ad5f] sm:text-[4.4rem]">巫占卜</p>
+          <p className="lz-cap mb-0 mt-3 text-[#d9bf92]">Readings · Teaching · Ritual</p>
         </div>
-        </div>
-        {/* A real reading: the red robe, a hand over the tiles, the gold cloth. */}
-        <figure className="mt-8 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-2">
+      </div>
+
+      {/* The film frame: a real reading, hand on the tiles. */}
+      <div className="lz-bleed mt-8 bg-black py-4 sm:mt-12 sm:py-10">
+        <div className="relative mx-auto max-w-[1600px]">
           <img
-            src="/images/zac-reading-tiles.jpg"
-            alt="Zachary Lui in red Daoist robes, his hand over a spread of mahjong tiles on a gold cloth"
-            width={790}
-            height={637}
-            className="w-full rounded-lg border border-charcoal-800 object-cover shadow-2xl lg:aspect-[4/5]"
+            src="/images/lane-z/reading-film.webp"
+            alt="Zachary Lui in a red robe, his hand over mahjong tiles mid-reading"
+            width={1600}
+            height={670}
+            className="block aspect-[4/3] w-full object-cover sm:aspect-[2.39/1]"
+          />
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 shadow-[inset_0_0_140px_30px_rgba(0,0,0,0.7)]" />
+        </div>
+      </div>
+
+      <section className="mx-auto grid max-w-5xl items-center gap-8 pt-10 sm:pt-14 md:grid-cols-[300px_1fr] md:gap-12 md:text-left">
+        <figure className="mx-auto m-0 w-[62%] max-w-[300px] border border-[#d4ad5f] p-1.5 md:w-full">
+          <img
+            src="/images/lane-z/zac-portrait.webp"
+            alt="Zachary Lui in a maroon changshan, smiling"
+            width={800}
+            height={1000}
+            className="block h-auto w-full"
           />
         </figure>
-        <div className="lg:col-start-1 lg:row-start-2">
-        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-300">
-          Or start with the free Index: the nine operations the tradition ran as standard practice, two named sources
-          under every entry, plus a 24-page monograph on garlic.
+        <div>
+        <h1 className="display m-0 text-[2.6rem] leading-[1.05] sm:text-[4.6rem]">I&apos;m a Wu, a shaman.</h1>
+        <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#d9bf92] md:mx-0">
+          I think like a chaos magician, and I work Daoist and Tangmi magic. That&apos;s how I take Chinese medicine apart and make it work.
         </p>
-        <div className="mt-4">
-          <IndexSignupForm id="top" />
-          <p className="mt-3 text-sm text-zinc-400">
+        <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[#d4ad5f] md:mx-0">
+          Daoist folk priest of the Mao Shan Shangqing (<span lang="zh-Hant">茅山上清</span>) transmission and Master of Medical Qigong, from Robert Youngs. Magick under Andrieh Vitimus.
+        </p>
+        <div className="mt-7">
+          <a href="/divination" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book a reading</a>
+        </div>
+        </div>
+      </section>
+
+      <section aria-label="The menu" className="pt-16 sm:pt-24">
+        <div className="lz-rule" aria-hidden="true"><span /></div>
+        <p lang="zh-Hant" className="zh mt-5 pl-[0.6em] text-[1.9rem] tracking-[0.6em] text-[#d4ad5f]">價目</p>
+        <p className="lz-cap m-0 text-[#d9bf92]">The menu</p>
+        <div className="lz-menu mt-5">
+          <a href="/divination"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">占卜</span><span className="display text-xl">Readings</span><span className="lz-cap text-[#d9bf92]">$175</span></a>
+          <a href="/membership"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">隱藏菜單</span><span className="display text-xl">The Secret Menu</span><span className="lz-cap text-[#d9bf92]">$75 a month</span></a>
+          <a href="/ritual"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">法事</span><span className="display text-xl">Ritual work</span><span className="lz-cap text-[#d9bf92]">From $1,500</span></a>
+          <a href="/free-index"><span lang="zh-Hant" className="zh text-[1.8rem] text-[#d4ad5f]">免費</span><span className="display text-xl">The Index</span><span className="lz-cap text-[#d4ad5f]">Free</span></a>
+        </div>
+      </section>
+
+      <section aria-label="The room" className="pt-12 sm:pt-20">
+        <div className="lz-gal">
+          <img src="/images/lane-z/altar-deities.webp" alt="Zachary Lui's altar: porcelain Fu, Lu, Shou and a gold Caishen with gold cups on red and gold cloth" width={1100} height={1084} loading="lazy" className="aspect-[3/4] w-full object-cover object-[62%_20%]" />
+          <img src="/images/lane-z/talisman-water.webp" alt="A bowl of talisman water by a lattice window" width={900} height={506} loading="lazy" className="aspect-[3/4] w-full object-cover" />
+          <img src="/images/lane-z/earth-seal.webp" alt="Hands held in the Earth seal over a red robe" width={600} height={450} loading="lazy" className="aspect-[3/4] w-full object-cover" />
+          <img src="/images/lane-z/candle-altar.webp" alt="An altar with candles, cups and a deity statue on red cloth" width={769} height={900} loading="lazy" className="aspect-[3/4] w-full object-cover" />
+        </div>
+      </section>
+
+      <section id="readings" className="grid items-center gap-10 pt-16 text-left sm:pt-24 md:grid-cols-2 md:gap-14">
+        <div className="border border-[#a8843f] p-2">
+          <img src="/images/lane-z/back-room.webp" alt="Zachary Lui in a red robe, hand at his chin, reading the tiles spread on the table" width={1000} height={800} loading="lazy" className="block aspect-[5/4] w-full object-cover" />
+        </div>
+        <div>
+          <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">後房占卜</p>
+          <h2 className="display mt-3 text-[2.4rem] leading-tight sm:text-[3.2rem]">The back room</h2>
+          <p className="mt-5 text-lg leading-relaxed">Bring your questions. I read the tiles on a red cloth, and we work out your best moves.</p>
+          <p className="display mt-4 text-[1.4rem] leading-snug text-[#d4ad5f]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
+          <p className="lz-cap mt-5 text-[#d9bf92]">$175 + tax · 60 minutes · online or Toronto</p>
+          <div className="mt-6">
+            <a href="/divination" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book a reading</a>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="How a reading works" className="pt-12 sm:pt-16">
+        <div className="lz-steps">
+          <div><span lang="zh-Hant" aria-hidden="true" className="zh text-[1.8rem] text-[#d4ad5f]">一</span><p className="display mb-0 mt-2 text-xl">Book on Jane</p><p className="mb-0 mt-1 text-base text-[#d9bf92]">Pick a time. Online or in Toronto.</p></div>
+          <div><span lang="zh-Hant" aria-hidden="true" className="zh text-[1.8rem] text-[#d4ad5f]">二</span><p className="display mb-0 mt-2 text-xl">Bring your questions</p><p className="mb-0 mt-1 text-base text-[#d9bf92]">Whatever you&apos;re about to decide. An hour covers plenty.</p></div>
+          <div><span lang="zh-Hant" aria-hidden="true" className="zh text-[1.8rem] text-[#d4ad5f]">三</span><p className="display mb-0 mt-2 text-xl">An hour on the tiles</p><p className="mb-0 mt-1 text-base text-[#d9bf92]">Sixty minutes. We work out your move.</p></div>
+        </div>
+        <p className="mt-6 text-base text-[#d9bf92]">
+          <span lang="zh-Hant" className="zh mr-3 tracking-[0.2em] text-[#d4ad5f]">本店規矩</span>No free readings. The job gets paid. <span className="mx-2 text-[#a8843f]">·</span> Not a substitute for your therapist or your doctor.
+        </p>
+      </section>
+
+      <section aria-label="The Secret Menu" className="pt-16 sm:pt-24">
+        <div className="lz-rule" aria-hidden="true"><span /></div>
+        <div className="mx-auto mt-10 grid max-w-5xl overflow-hidden border border-[#d4ad5f] bg-[#1c0907] text-left md:grid-cols-2">
+          <img src="/images/lane-z/talisman.webp" alt="A red-ink talisman on yellow paper beside a dark bowl" width={1200} height={960} loading="lazy" className="h-full min-h-[280px] w-full object-cover" />
+          <div className="relative p-7 sm:p-10">
+            <span lang="zh-Hant" aria-hidden="true" className="zh absolute right-5 top-5 flex h-14 w-14 rotate-[-4deg] items-center justify-center bg-[#c8281f] text-center text-[0.95rem] leading-tight text-cream-50">會員<br />專用</span>
+            <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">隱藏菜單</p>
+            <h2 className="display mt-3 pr-16 text-[2.2rem] leading-tight sm:text-[2.8rem]">The Secret Menu</h2>
+            <p className="display mt-4 text-[1.2rem] leading-snug text-[#d9bf92]">My grandfather gave his recipes to a Chinatown restaurant. I can still order them. They&apos;re not on the menu.</p>
+            <p className="lz-cap mb-0 mt-5 text-[#d4ad5f]">On the menu this month</p>
+            <p className="mt-2 text-base leading-relaxed">{secret.body}</p>
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <a href={secret.href} className="btn-buy">Join</a>
+              <a href="/membership" className="text-base">What&apos;s inside</a>
+            </div>
+            <p className="display mb-0 mt-4 text-[1.3rem]">It&apos;s $75 a month. That&apos;s it.</p>
+            <p className="mb-0 mt-1 text-sm text-[#d9bf92]">{secret.detail}</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="index" className="mx-auto max-w-3xl pt-16 sm:pt-24">
+        <div className="lz-rule" aria-hidden="true"><span /></div>
+        <p lang="zh-Hant" className="zh mt-6 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">免費</p>
+        <h2 className="display mt-2 text-[1.8rem] leading-snug sm:text-[2.2rem]">Want the map? The free Index, two sources under every entry.</h2>
+        <div className="mt-6 text-left">
+          <IndexSignupForm id="bottom" />
+          <p className="mt-3 text-sm text-[#d9bf92]">
             Your PDFs open the moment you sign up. You also get emails from me, Zachary Lui, on Chinese medicine as magick, and now and then one names something I sell. Unsubscribe any time.
           </p>
         </div>
-        </div>
-      </section>
-
-      <section aria-label="Featured on" className="mt-10">
-        <p className="kicker">Featured on</p>
-        <ul className="mt-3 grid list-none grid-cols-1 gap-2 p-0 min-[480px]:grid-cols-2 sm:gap-3">
-          {FEATURED.map((f) => (
-            <li key={f.show} className="min-w-0">
-              <a href={f.href} className="chapter-card group h-full !p-3 sm:!p-5" rel="noopener">
-                <span className="flex items-center gap-3 sm:gap-4">
-                <img
-                  src={f.img}
-                  alt={`${f.show} cover art`}
-                  width={80}
-                  height={80}
-                  loading="lazy"
-                  className="h-10 w-10 shrink-0 rounded-md border border-charcoal-800 object-cover opacity-90 transition group-hover:opacity-100 sm:h-[4.5rem] sm:w-[4.5rem]"
-                />
-                <span className="min-w-0">
-                  <span className="display block text-base leading-snug sm:text-lg">{f.show}</span>
-                  <span className="mt-1 hidden text-zinc-300 sm:block">{f.title}</span>
-                </span>
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
-        <p className="mt-4 text-base text-zinc-300">
-          <span className="kicker mr-3 whitespace-nowrap">Cited in</span>
-          Benebell Wen,{" "}
-          <a href="https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/" rel="noopener">
-            Are Asian Folk Traditions &ldquo;Pagan&rdquo;?
-          </a>{" "}
-          (2026)<span className="mx-2 text-zinc-500">·</span>
-          <a href="https://www.theglobeandmail.com/life/adv/article-best-exercises-to-aid-in-digestion/" rel="noopener">
-            The Globe and Mail
-          </a>
-          , on qigong (2020).
+        <p className="mt-8 text-base text-[#d9bf92]">
+          Guest on Qiological and Learn Feng Shui, co-host of Deeper Down the Rabbit Hole, and named by Benebell Wen. Questions first? DM me MAP on Instagram, <a href="https://www.instagram.com/thezacharylui/">@thezacharylui</a>.
         </p>
-        <p className="mt-2 text-base leading-relaxed text-zinc-300">
-          <span className="kicker mr-3 whitespace-nowrap">Taught at</span>
-          {TAUGHT_AT.map((v, i) => (
-            <span key={v}>
-              <span className="whitespace-nowrap">{v}</span>
-              {i < TAUGHT_AT.length - 1 ? <span className="mx-2 text-zinc-500">·</span> : null}{" "}
-            </span>
-          ))}
-          <a href="/speaking" className="ml-1 whitespace-nowrap">Book a talk →</a>
-        </p>
-      </section>
-
-      <section className="mt-16 sm:mt-24">
-        <h2 className="heading-2">Work with me online</h2>
-        <div className="mt-6 grid gap-5">
-          {OFFERS.map((offer) => (
-            <div key={offer.name} className={offer.paper ? "offer-card-paper" : "offer-card"}>
-              <p className={offer.paper ? "text-xs uppercase tracking-[0.2em] text-cinnabar-700" : "kicker"}>{offer.kicker}</p>
-              <h3 className={offer.paper ? "mt-2 font-display text-3xl font-semibold text-charcoal-950" : "display mt-2 text-2xl"}>
-                {offer.name}
-              </h3>
-              <p className={`mt-3 text-lg leading-relaxed ${offer.paper ? "text-charcoal-950" : "text-zinc-300"}`}>{offer.body}</p>
-              <p className={`mt-auto pt-3 text-base ${offer.paper ? "text-charcoal-800" : "text-zinc-400"}`}>{offer.detail}</p>
-              <div className="mt-5 flex flex-wrap gap-3">
-                <a
-                  href={offer.href}
-                  className={offer.primary ? "btn-buy-outline" : offer.href.startsWith("https://") ? "btn-buy" : "btn-secondary"}
-                >
-                  {offer.cta} →
-                </a>
-                {offer.more ? (
-                  <a href={offer.more.href} className="btn-secondary">
-                    {offer.more.label}
-                  </a>
-                ) : null}
-              </div>
-            </div>
-          ))}
-        </div>
-        <p className="mt-6 text-base text-zinc-400">
-          Questions first? DM me MAP on Instagram,{" "}
-          <a href="https://www.instagram.com/thezacharylui/" className="underline">
-            @thezacharylui
-          </a>
-          , and I&apos;ll send you where to start.
-        </p>
-      </section>
-
-      <section className="mt-16 sm:mt-24">
-        <h2 className="heading-2">How I work</h2>
-        <div className="mt-6 max-w-2xl space-y-4 text-lg leading-relaxed text-zinc-300">
-          <p>
-            You&apos;ve read all the books. Did you actually practise? A mudra is you moving your fingers around until
-            there&apos;s a mapped state behind it. An incantation is the same. The words carry whatever state you project
-            while you say them, and building that state is the work.
-          </p>
-          <p>
-            I work in a lot of systems and I don&apos;t blend them. That&apos;s the difference between chaos magick and bad
-            eclecticism. You don&apos;t add paprika to Chinese food and you don&apos;t add soy sauce to Italian food. It just
-            ruins it.
-          </p>
-          <p className="text-base text-zinc-400">
-            This isn&apos;t for people looking for an escape hatch, fatalists, or anyone who won&apos;t take responsibility
-            for their own practice or read the material. It doesn&apos;t replace a therapist or a doctor either.
-          </p>
-        </div>
-      </section>
-
-      <section className="mt-16 sm:mt-24">
-        <h2 className="heading-2">The nine operations</h2>
-        <div className="mt-6">
-          <OperationsMap />
-        </div>
-      </section>
-
-      <section className="mt-16 sm:mt-24">
-        <h2 className="heading-2">Read the history</h2>
-        <div className="mt-6 grid gap-5 sm:grid-cols-3">
-          {getWriting()
-            .filter((e) => e.series === "The Magick That Never Left")
-            .sort((a, b) => (a.part ?? 0) - (b.part ?? 0))
-            .map((entry) => (
-              <ArticleCard key={entry.slug} entry={entry} kicker={`Chapter ${entry.part}`} />
-            ))}
-        </div>
-        <p className="mt-4">
-          <a href="/writing">All writing →</a> <span className="mx-2 text-zinc-400">·</span> <a href="/watch">Watch the operations →</a>
-        </p>
-      </section>
-
-      <section className="mt-16 sm:mt-24 flow-root rounded-lg border border-charcoal-800 bg-charcoal-950/60 p-5 sm:flex sm:flex-row sm:items-center sm:gap-5">
-        <img
-          src="/images/zachary-headshot-2.jpg"
-          alt="Zachary Lui"
-          width={96}
-          height={96}
-          className="float-left mb-1 mr-4 h-16 w-16 shrink-0 rounded-full object-cover sm:float-none sm:m-0 sm:h-24 sm:w-24"
-        />
-        <div>
-          <p className="font-semibold text-zinc-100">Zachary Lui</p>
-          <p className="mt-1 max-w-2xl text-zinc-300">
-            Wu (巫), a shaman, and a Daoist folk priest. Mao Shan Shangqing (茅山上清) transmission and Master of Medical
-            Qigong from Robert Youngs, and a Tangmi (唐密) practitioner of Chinese Esoteric Buddhism. His master in magick
-            is Andrieh Vitimus.
-          </p>
-          <p className="mt-2">
-            <a href="/about-this-book/">About the author →</a>
-          </p>
-        </div>
-      </section>
-
-      <section className="mt-16 sm:mt-24">
-        <h2 className="heading-2">Start with the Index</h2>
-        <div className="mt-6">
-          <IndexSignupForm id="bottom" />
-        </div>
       </section>
     </article>
   );

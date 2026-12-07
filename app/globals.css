@@ -386,3 +386,237 @@ a:hover {
 .prose > blockquote {
   max-width: 38em;
 }
+
+/* ══ Lane Z: the banquet hall (Dec 7 2026) ═════════════════════════════
+   A 1930s Cantonese back room: oxblood room, gold lines, black lacquer, film grain.
+   Everything here hangs off .lane-z (or body:has(.lane-z)), so clinic pages never see it.
+   On the red room: gold outline = book / paid outline, cinnabar fill = the one Join,
+   gold fill = the free Index. */
+
+body:has(.lane-z) {
+  background: #6b0f0c;
+}
+
+.lane-z {
+  --lz-red: #6b0f0c;
+  --lz-red2: #560b09;
+  --lz-lacquer: #1c0907;
+  --lz-gold: #d4ad5f;
+  --lz-gold2: #a8843f;
+  --lz-cream: #f1dcb8;
+  --lz-dim: #d9bf92;
+  --lz-cin: #c8281f;
+  color: var(--lz-cream);
+  font-family: "Jost", ui-sans-serif, system-ui, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+}
+
+/* Film grain over the whole room, desktop only (phones skip it for speed). */
+@media (min-width: 768px) {
+  .lane-z::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 40;
+    opacity: 0.14;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+.lane-z .zh,
+.lane-z [lang="zh-Hant"] {
+  font-family: "Noto Serif TC", "Noto Serif CJK TC", "PMingLiU", serif;
+  word-break: keep-all;
+}
+.lane-z .zh { font-weight: 900; }
+
+.lane-z .display,
+.lane-z .heading-1,
+.lane-z .heading-2,
+.lane-z .heading-3,
+.lane-z .prose h1,
+.lane-z .prose h2,
+.lane-z .prose h3 {
+  font-family: "Bodoni Moda", Didot, "Noto Serif TC", serif;
+  font-weight: 600;
+  color: var(--lz-cream);
+  letter-spacing: -0.005em;
+}
+
+.lane-z a { color: var(--lz-cream); text-decoration-color: rgba(212, 173, 95, 0.6); }
+.lane-z a:hover { color: #fff; text-decoration-color: var(--lz-gold); }
+.lane-z .prose a { text-decoration-color: rgba(212, 173, 95, 0.6); }
+.lane-z .prose { --tw-prose-invert-body: #f1dcb8; --tw-prose-invert-bullets: #d4ad5f; --tw-prose-invert-headings: #f1dcb8; --tw-prose-invert-bold: #fff; }
+.lane-z [class~="text-zinc-300"], .lane-z [class~="text-zinc-400"] { color: var(--lz-dim); }
+
+.lane-z .kicker { color: var(--lz-gold); }
+
+/* Buttons: square-cut, spaced capitals. */
+.lane-z .btn-buy,
+.lane-z .btn-buy-outline,
+.lane-z .btn-secondary,
+.lane-z .btn-primary,
+.lane-z .button-link {
+  border-radius: 0;
+  font-weight: 500;
+  font-size: max(0.8rem, 15px);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.6rem;
+}
+.lane-z .btn-buy-outline,
+.lane-z .button-link,
+.lane-z .btn-secondary {
+  border: 1px solid var(--lz-gold);
+  background: rgba(0, 0, 0, 0.14);
+  color: var(--lz-cream);
+}
+.lane-z .btn-buy-outline:hover,
+.lane-z .button-link:hover,
+.lane-z .btn-secondary:hover {
+  background: var(--lz-gold);
+  color: var(--lz-red2);
+}
+.lane-z .btn-buy { background: var(--lz-cin); color: var(--lz-cream); }
+.lane-z .btn-buy:hover { background: #a91f18; color: #fff; }
+.lane-z .btn-primary { background: var(--lz-gold); color: var(--lz-red2); }
+.lane-z .content-shell a.btn-primary,
+.lane-z .content-shell a.btn-primary:visited { color: var(--lz-red2); }
+
+/* Header and footer: one dark lacquer band, gold hairline. */
+.lane-z .header-shell,
+.lane-z .footer-shell {
+  border-radius: 0 !important;
+  border: 0 !important;
+  background-color: var(--lz-red2) !important;
+  box-shadow: none !important;
+  backdrop-filter: none;
+}
+.lane-z .header-shell { border-bottom: 1px solid var(--lz-gold2) !important; }
+.lane-z .footer-shell { border-top: 1px solid var(--lz-gold2) !important; color: var(--lz-dim); }
+.lane-z .header-shell .home-name { font-family: "Bodoni Moda", Didot, serif; color: var(--lz-cream); }
+.lane-z .header-shell .home-name .first { color: var(--lz-cream); }
+.lane-z .chop { display: inline-flex; }
+.chop { display: none; }
+.lane-z nav[aria-label="Main"] a {
+  border-radius: 0 !important;
+  border-color: transparent !important;
+  background: transparent !important;
+  font-size: max(0.75rem, 14px) !important;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500 !important;
+  color: var(--lz-cream) !important;
+}
+.lane-z nav[aria-label="Main"] a[href="/free-index"] { color: var(--lz-gold) !important; }
+.lane-z nav[aria-label="Main"] a[href="/membership"] { border-bottom: 1px solid var(--lz-gold) !important; }
+.lane-z nav[aria-label="Main"] a:hover { color: #fff !important; }
+
+/* Page body panels: lacquer instead of grey cards. */
+.lane-z .content-shell {
+  border-radius: 0 !important;
+  border: 1px solid rgba(212, 173, 95, 0.35) !important;
+  background-color: rgba(28, 9, 7, 0.55) !important;
+  box-shadow: none !important;
+}
+.lane-z .offer-card,
+.lane-z .chapter-card {
+  border-radius: 0;
+  border: 1px solid rgba(212, 173, 95, 0.35);
+  border-top: 2px solid var(--lz-gold);
+  background: rgba(28, 9, 7, 0.55);
+}
+.lane-z .chapter-card:hover { border-color: var(--lz-gold); }
+/* The Secret Menu block: black lacquer in a gold frame (replaces the cream paper on Lane Z). */
+.lane-z .offer-card-paper {
+  border-radius: 0;
+  background: var(--lz-lacquer);
+  border: 1px solid var(--lz-gold);
+  color: var(--lz-cream);
+}
+.lane-z .offer-card-paper [class~="text-charcoal-950"],
+.lane-z .offer-card-paper [class~="text-charcoal-800"] { color: var(--lz-cream); }
+.lane-z .offer-card-paper [class~="text-cinnabar-700"] { color: var(--lz-gold); }
+.lane-z .content-image { border-radius: 0; border-color: var(--lz-gold2); }
+
+/* Homepage pieces. */
+.lz-bleed { width: 100vw; position: relative; left: 50%; margin-left: -50vw; }
+.lz-rule { display: flex; align-items: center; justify-content: center; gap: 14px; }
+.lz-rule::before, .lz-rule::after { content: ""; flex: 1 1 auto; max-width: 420px; border-top: 1px solid var(--lz-gold2); }
+.lz-rule span { width: 8px; height: 8px; background: var(--lz-gold); transform: rotate(45deg); }
+.lz-cap { font-size: max(0.7rem, 13px); letter-spacing: 0.24em; text-transform: uppercase; }
+.lz-menu { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid rgba(212, 173, 95, 0.35); border-bottom: 1px solid rgba(212, 173, 95, 0.35); }
+.lz-menu a { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 1.2rem 0.5rem; text-decoration: none; border-left: 1px solid rgba(212, 173, 95, 0.35); }
+.lz-menu a:first-child { border-left: 0; }
+.lz-steps { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(212, 173, 95, 0.35); border-bottom: 1px solid rgba(212, 173, 95, 0.35); }
+.lz-steps > div { padding: 1.2rem 1rem; }
+.lz-steps > div + div { border-left: 1px solid rgba(212, 173, 95, 0.35); }
+.lz-gal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; background: #000; padding: 12px; }
+@media (max-width: 767px) {
+  .lz-menu { grid-template-columns: 1fr 1fr; }
+  .lz-menu a:nth-child(3) { border-left: 0; }
+  .lz-menu a:nth-child(n+3) { border-top: 1px solid rgba(212, 173, 95, 0.35); }
+  .lz-steps { grid-template-columns: 1fr; }
+  .lz-steps > div + div { border-left: 0; border-top: 1px solid rgba(212, 173, 95, 0.35); }
+  .lz-gal { grid-template-columns: 1fr 1fr; }
+}
+
+/* Lane Z: pages open straight onto the room. No panel around the body,
+   header and footer run edge to edge with a gold hairline. */
+.lane-z .content-shell {
+  border: 0 !important;
+  background-color: transparent !important;
+  padding: 0 !important;
+  backdrop-filter: none;
+}
+.lane-z .header-shell {
+  position: relative;
+  z-index: 10;
+  margin-top: -1rem;
+  border-width: 0 !important;
+  background-color: transparent !important;
+  border-image: linear-gradient(to top, var(--lz-gold2) 1px, var(--lz-red2) 1px) fill 0 / / 0 100vmax !important;
+}
+.lane-z .footer-shell {
+  margin-bottom: -1rem;
+  border-width: 0 !important;
+  background-color: transparent !important;
+  border-image: linear-gradient(to bottom, var(--lz-gold2) 1px, var(--lz-red2) 1px) fill 0 / / 0 100vmax !important;
+}
+body:has(.lane-z) { overflow-x: clip; }
+/* Phone: the four nav items sit on one row. */
+@media (max-width: 639px) {
+  .lane-z nav[aria-label="Main"] { gap: 0; margin-left: -0.4rem; flex-wrap: nowrap; }
+  .lane-z nav[aria-label="Main"] a,
+  .lane-z nav[aria-label="Main"] summary {
+    letter-spacing: 0.08em;
+    padding-left: 0.4rem !important;
+    padding-right: 0.4rem !important;
+    font-size: 12.5px !important;
+  }
+}
+@media (min-width: 640px) {
+  .lane-z .header-shell { margin-top: -2rem; }
+  .lane-z .footer-shell { margin-bottom: -2rem; }
+}
+/* Phone "More" menu. */
+.lane-z .nav-more summary { list-style: none; cursor: pointer; }
+.lane-z .nav-more summary::-webkit-details-marker { display: none; }
+.lane-z .nav-more[open] > div {
+  background: var(--lz-lacquer);
+  border: 1px solid var(--lz-gold2);
+}
+.lane-z nav[aria-label="Main"] summary {
+  border-radius: 0 !important;
+  border-color: transparent !important;
+  background: transparent !important;
+  font-size: max(0.75rem, 14px) !important;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500 !important;
+  color: var(--lz-cream) !important;
+}
+@media (max-width: 639px) {
+  .lane-z nav[aria-label="Main"] details summary { font-size: 12.5px !important; letter-spacing: 0.08em; }
+}

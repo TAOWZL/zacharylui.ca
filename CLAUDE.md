@@ -45,13 +45,16 @@ Previous versions of this file described an older "three doors" clinic site, wit
 
 Defined in `tailwind.config.ts` and `app/globals.css`.
 
-- Ink background (`charcoal-950` #14100c), cream text.
-- **Gold** marks the free Index. Small labels (`.kicker`) are gold too.
-- **Cinnabar** marks anything paid. Only one filled cinnabar button (`.btn-buy`) per page, and on the homepage that is The Secret Menu. Other paid actions use `.btn-buy-outline`. "Book a reading" leads the homepage hero as `.btn-buy-outline` (Dec 7 2026); review Umami checkout clicks after 30 days to decide whether it takes the filled button.
-- **Paper** (`bg-paper-100`) is the single talisman-paper block, The Secret Menu card. Use it nowhere else.
-- The Secret Menu pill in the Lane Z nav is cinnabar.
-- Readings (/divination) leads the Lane Z nav (Dec 7 2026). Repeat paid buttons inside a markdown page render as `.btn-buy-outline` automatically; links starting "Download" render as gold `.btn-primary`.
-- Lane Z-only styles hang off `.lane-z` (set by `components/LaneZRoot.tsx`), so they never reach clinic pages.
+**Lane Z: the banquet hall (Zac, Dec 7 2026).** A 1930s Cantonese back room: oxblood red room (#6b0f0c), gold hairlines (#d4ad5f), black lacquer panels, light film grain on desktop. Headings in Bodoni Moda, body in Jost, Chinese in Noto Serif TC 900. All of it hangs off `.lane-z` and `body:has(.lane-z)` in the "Lane Z: the banquet hall" block of `app/globals.css`, so clinic pages never see it.
+
+- On Lane Z, paid actions use the gold outline (`.btn-buy-outline`, "Book a reading"). The one filled cinnabar button is the Secret Menu Join (`.btn-buy`). Gold fill (`.btn-primary`) marks the free Index and downloads.
+- The Secret Menu block is black lacquer in a gold frame on Lane Z (the cream paper card is retired there). `.offer-card-paper` renders that way automatically on Lane Z.
+- Homepage: plaque 巫占卜, the film frame (real reading photo), lineage line, 價目 menu, photo row, back room, 一二三 steps, Secret Menu, Index. Photos live in `public/images/lane-z/`, graded to the room. Never use the same photo twice on a page, and no crystals, tarot or Western ceremonial gear in Lane Z photos.
+- No diamonds as list separators; plain dots or nothing.
+
+**Clinic pages** keep the ink ground (`charcoal-950` #14100c) and cream text. Gold marks the free Index, cinnabar marks paid, paper (`bg-paper-100`) is the one talisman-paper block.
+
+- Review Umami "Reading click" against "Checkout click" after 30 days to decide whether a reading takes the filled button.
 - Exception: "Cut from the curriculum" tiles in the nine operations grid stay cinnabar on purpose.
 
 ## Structured data (AI and search)
