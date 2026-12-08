@@ -66,10 +66,10 @@ export default function FreeIndexPage() {
       </section>
       <section className="mt-14">
         <img
-        src="/images/lane-z/talisman.webp"
-        alt="A red-ink talisman on yellow paper beside a dark bowl, written by Zachary Lui"
-        width={1200}
-        height={960}
+        src="/images/lane-z/altar-red.webp"
+        alt="Zachary Lui's working altar: Caishen, deity statues, lanterns and offerings on a red cloth"
+        width={1139}
+        height={908}
         className="w-full rounded-lg border border-charcoal-800"
       />
         <h2 className="heading-2 mt-8">What&apos;s in it</h2>
@@ -92,8 +92,8 @@ export default function FreeIndexPage() {
 
       <section className="mt-14 flex flex-col items-start gap-5 rounded-lg border border-charcoal-800 bg-charcoal-950/60 p-5 sm:flex-row sm:items-center">
         <img
-          src="/images/lane-z/zac-portrait.webp"
-          alt="Zachary Lui"
+          src="/images/lane-z/zac-smile.webp"
+          alt="Zachary Lui smiling, in a maroon changshan"
           width={96}
           height={96}
           className="h-28 w-24 border border-[#a8843f] object-cover object-top"
@@ -122,8 +122,8 @@ export default function FreeIndexPage() {
           <li>
             <a href="/divination" className="chapter-card h-full">
               <span className="kicker block">Readings</span>
-              <span className="display mt-2 block text-xl">Mahjong divination</span>
-              <span className="mt-2 block text-zinc-300">Mahjong tiles on a red cloth, 60 minutes, online or in Toronto.</span>
+              <span className="display mt-2 block text-xl">A mahjong reading</span>
+              <span className="mt-2 block text-zinc-300">Tiles on a red cloth, 60 minutes, $175 CAD + tax, online or in Toronto.</span>
             </a>
           </li>
           <li>

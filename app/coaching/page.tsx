@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import StripeRef from "@/components/StripeRef";
 
 // Lane Z coaching page: the YouTube descriptions ("apply" link) point here.
 // Scope: magick and personal practice coaching, never health care.
@@ -7,9 +6,9 @@ import StripeRef from "@/components/StripeRef";
 const DESCRIPTION =
   "Private coaching in Chinese magick with Zachary Lui. Sixty minutes online, one on one. You leave with a practice built for your own life. $175 CAD + tax.";
 
-// Stripe payment link (Wuji Xuan Life Wellness Ltd account). Charges tax at checkout.
-// Private sessions: pay first by Stripe; Stripe then redirects to cal.com/zacharylui/coaching to book.
-const SESSION_URL = "https://buy.stripe.com/3cI6oGdLggwXcLA2il3Nm0B";
+// Coaching books the same way as a reading: the online Mahjong Divination hour on Jane (Zac, Dec 7 2026).
+// Jane takes payment and tax; Zac emails the Zoom link.
+const SESSION_URL = "https://wujixuan.janeapp.com/#/staff_member/1/treatment/65";
 
 export const metadata: Metadata = {
   title: "Private Coaching",
@@ -31,8 +30,8 @@ const TOPICS: [string, string][] = [
 ];
 
 const STEPS: [string, string][] = [
-  ["Pay", "$175 CAD + tax by card. Stripe adds the tax at checkout."],
-  ["Pick your time", "The next screen opens my calendar. Sessions are scheduled in Eastern time."],
+  ["Book on Jane", "Pick your time on my booking page and pay there. $175 CAD, with tax shown before you pay. In the intake, say it's for coaching."],
+  ["Get the link", "I email you the Zoom link before the session. Times are Eastern."],
   ["Meet on Zoom", "Sixty minutes. You tell me what you want to change. We end by going back over the exercises, so you know what to do next."]
 ];
 
@@ -97,7 +96,6 @@ export default function CoachingPage() {
   return (
     <article className="mx-auto max-w-4xl py-2 sm:py-10">
       <span className="lz-plaque" aria-hidden="true"><span lang="zh-Hant" className="zh">指點</span></span>
-      <StripeRef />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
 
       <header className="grid grid-cols-1 gap-8">
@@ -115,7 +113,7 @@ export default function CoachingPage() {
             $175 CAD + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
           </p>
           <BookButton className="mt-4" outline />
-          <p className="mt-3 text-sm text-zinc-400">Pay, then pick your time on the next screen.</p>
+          <p className="mt-3 text-sm text-zinc-400">Opens my booking page on Jane, the same hour as an online reading. Say in the intake that it&apos;s for coaching.</p>
           <p className="mt-5 text-sm text-zinc-400">
             Need a read on a decision instead?{" "}
             <a href="/divination" className="underline decoration-zinc-500 underline-offset-4 hover:text-zinc-50">
@@ -125,11 +123,11 @@ export default function CoachingPage() {
           </p>
         </div>
         <img
-          src="/images/lane-z/coaching-seal.webp"
-          alt="Zachary Lui's hands held in the Earth seal against a maroon robe"
-          width={600}
-          height={450}
-          className="w-full max-h-[420px] border border-[#a8843f] p-1.5 object-cover"
+          src="/images/lane-z/coaching-tile.webp"
+          alt="Zachary Lui in a red robe and cap, picking a tile from the spread"
+          width={1100}
+          height={1021}
+          className="w-full max-h-[520px] object-top border border-[#a8843f] p-1.5 object-cover"
         />
       </header>
 
@@ -170,8 +168,8 @@ export default function CoachingPage() {
 
       <section className="mt-14 flex flex-col items-start gap-5 border border-[#a8843f]/50 bg-[#1c0907]/60 p-5 sm:flex-row sm:items-center">
         <img
-          src="/images/lane-z/zac-portrait.webp"
-          alt="Zachary Lui"
+          src="/images/lane-z/zac-smile.webp"
+          alt="Zachary Lui smiling, in a maroon changshan"
           width={96}
           height={96}
           className="h-28 w-24 border border-[#a8843f] object-cover object-top"
@@ -179,9 +177,9 @@ export default function CoachingPage() {
         <div>
           <p className="lz-sub">Zachary Lui</p>
           <p className="mt-1 leading-relaxed text-zinc-300">
-            巫 (Wu), a shaman and Daoist folk priest, and a chaos magician working inside the Chinese system. He holds a Master
-            of Medical Qigong from Robert Youngs, and carries 茅山上清 Mao Shan Shangqing Daoist
-            transmission.
+            巫 (Wu), a shaman and Daoist folk priest, and a chaos magician working inside the Chinese system. His Master of Medical Qigong
+            and his 茅山上清 Mao Shan Shangqing Daoist
+            transmission come from Robert Youngs.
           </p>
                   </div>
       </section>
@@ -201,14 +199,14 @@ export default function CoachingPage() {
       <section className="offer-card mt-14 text-center sm:text-left">
         <h2 className="heading-2">Book your hour</h2>
         <p className="mt-3 text-lg font-semibold text-zinc-50">
-          $175 + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
+          $175 CAD + tax <span className="text-base font-normal text-zinc-400">· 60 minutes · online</span>
         </p>
         <BookButton className="mt-5" outline />
         <ul className="mt-6 list-disc space-y-1 pl-5 text-left leading-relaxed text-zinc-300">
           <li>Paid in full when you book. Payment holds your time.</li>
           <li>Non-refundable.</li>
           <li>
-            One reschedule, with at least 48 hours&apos; notice, by writing to zac@zacharylui.ca. Less notice, or not
+            One reschedule, with at least 48 hours&apos; notice. Less notice, or not
             joining within 15 minutes of the start, uses the session.
           </li>
           <li>If I have to move or cancel, you choose a new date or a full refund.</li>

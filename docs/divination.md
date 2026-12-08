@@ -11,6 +11,20 @@ service:
   area:
     - Online
     - Toronto, Ontario, Canada
+card:
+  zh: 占卜
+  title: A mahjong reading
+  price: "$175 CAD + tax"
+  lines:
+    - 60 minutes, with Zachary
+    - On Zoom, or in person in Toronto
+    - Paid when you book
+    - One reschedule with 48 hours' notice
+  buttons:
+    - label: Book online
+      href: https://wujixuan.janeapp.com/#/staff_member/1/treatment/65
+    - label: Book in Toronto
+      href: https://wujixuan.janeapp.com/#/staff_member/1/treatment/63
 ---
 
 # Mahjong Divination with Zachary Lui
@@ -25,9 +39,9 @@ People book me for a decision they can't settle, a question of timing, a situati
 
 Both buttons open my booking page on Jane. Terms are below, under Price and booking.
 
-A mahjong set has 144 tiles. I read them the way I was taught to read any set of signs: what's in front of me first, then the pattern they make, and then what you can do about it. You watch me do it, and you can stop me and ask why.
+A mahjong set has 144 tiles. I read what's in front of me first, then the pattern the tiles make, then what you can do about it. You watch me do it, and you can stop me and ask why.
 
-![Zachary Lui in Daoist robes and cap behind a mahjong spread on a red cloth](/images/lane-z/reading-red.webp)
+![Zachary Lui in a red robe and cap, reading a mahjong spread on a red cloth](/images/lane-z/reading-spread.webp)
 
 ## From the table
 
@@ -39,7 +53,7 @@ In a reading, I told someone they had a knack for a particular spirit. They'd ne
 
 ## What the tiles carry
 
-In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. The correspondences the tiles carry, the phases, directions and seasons, are what I teach inside the [Secret Menu](/membership), so members who book already know the language. I don't teach how I read a spread.
+In the five-phase system, east is wood and spring. On my table the East wind tile, 東 (dōng), carries that. The red dragon is written 紅中 (hóng zhōng), red centre. The correspondences the tiles carry, the phases, directions and seasons, are what I teach inside the [Secret Menu](/membership), so members who book already know the language.
 
 Stewart Culin, in *Chinese Games with Dice and Dominoes* (1893), records fortune-telling with tiles in China, including a divination manual printed in Canton in 1865. Mahjong, a later tile game, took shape in the second half of the 1800s.
 

@@ -9,6 +9,17 @@ service:
   area:
     - Online
     - Toronto, Ontario, Canada
+card:
+  zh: 法事
+  title: Commissioned ritual
+  price: "Quotes from $1,500 CAD + tax"
+  lines:
+    - Starts with a 60-minute reading
+    - Scope, timing and materials agreed first
+    - Paid in one lump sum
+  buttons:
+    - label: Book a reading
+      href: /divination
 ---
 # Ritual Work
 
@@ -34,8 +45,6 @@ Protection, cleansing, ancestor and deity work from the Tangmi, Daoist and Wu li
 
 ## How to engage the work
 
-There are two steps.
-
 ### A reading as a first step
 
 For private questions, start with a reading. This is where we look at the situation, figure out what the work is, and decide together whether commissioned ritual is the right response or whether something else fits better. A reading is $175 CAD + tax for a 60-minute session.
@@ -52,13 +61,14 @@ I don't take every request. Some work is yours to do, and some needs a different
 
 ## Lineages and training
 
+![Zachary Lui at the altar, seen from behind, the pagoda and dragons embroidered on the back of his red robe](/images/lane-z/ritual-back.webp)
+
 The work begins in chaos magic. Andrieh Vitimus is my sifu (師父), my master in this work. The methodology comes through him and the Results Over Image Institute, where I continue to study and now also teach as a trainer. I have since worked it in Chinese Esoteric Buddhist (唐密), Wu (巫) and Daoist practice.
 
 The Daoist transmission came on the basis of that work. **Daoist folk priest**, Mao Shan Shangqing (茅山上清) transmission received in 2020. Mao Shan Shangqing is a Daoist ritual tradition, rooted in the Mao mountains and the Shangqing school, with classical lineage going back to the fourth century. Folk Daoism carries the village and household practices alongside the institutional tradition.
 
 LINEAGE_CHART_DIAGRAM
 
-![Zachary Lui in Daoist ritual robes, standing in the room where the work is done](/images/lane-z/ritual-robe.webp)
 
 Benebell Wen names me in her 2026 essay [Are Asian Folk Traditions "Pagan"?](https://benebellwen.com/2026/02/19/are-asian-folk-traditions-pagan/) as a practitioner of Buddhist ritual magic and shamanism.
 
