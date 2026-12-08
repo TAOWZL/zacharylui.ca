@@ -737,3 +737,7 @@ body:has(.lane-z) { overflow-x: clip; }
 /* Tall reading photos: anchor the crop at the hat so the head is never clipped. */
 .lane-z .content-shell .content-image[src*="reading-spread"], .lane-z .content-shell .content-image[src*="reading-talk"] { object-position: center 8%; max-height: 760px; }
 .lane-z .content-shell .content-image[src*="ritual-back"] { object-position: center 15%; max-height: 760px; }
+/* Nav labels never wrap ("Secret Menu" broke onto two lines on phones when it was the current page). */
+.lane-z nav[aria-label="Main"] a, .lane-z nav[aria-label="Main"] summary { white-space: nowrap; }
+@media (max-width: 639px) { .lane-z nav[aria-label="Main"] a[aria-current="page"] { padding-left: 0.4rem !important; padding-right: 0.4rem !important; } }
+@media (max-width: 350px) { .lane-z nav[aria-label="Main"] a, .lane-z nav[aria-label="Main"] details summary { font-size: 11px !important; letter-spacing: 0.04em !important; } }
