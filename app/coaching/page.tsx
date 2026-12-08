@@ -168,8 +168,8 @@ export default function CoachingPage() {
 
       <section className="mt-14 flex flex-col items-start gap-5 border border-[#a8843f]/50 bg-[#1c0907]/60 p-5 sm:flex-row sm:items-center">
         <img
-          src="/images/lane-z/zac-smile.webp"
-          alt="Zachary Lui smiling, in a maroon changshan"
+          src="/images/lane-z/zac-table.webp"
+          alt="Zachary Lui in a red robe and cap at the reading table"
           width={96}
           height={96}
           className="h-28 w-24 border border-[#a8843f] object-cover object-top"
