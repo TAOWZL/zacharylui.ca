@@ -734,3 +734,5 @@ body:has(.lane-z) { overflow-x: clip; }
 /* Price lines in the booking card break as a pair, never stranding "tax". Quote text in the room's serif. */
 .lane-z .lz-card .lz-card-price { text-wrap: balance; }
 .lane-z blockquote p { font-family: "Bodoni Moda", "Noto Serif TC", Didot, serif !important; font-weight: 500; }
+/* Tall reading photos: anchor the crop at the hat so the head is never clipped. */
+.lane-z .content-shell .content-image[src*="reading-spread"], .lane-z .content-shell .content-image[src*="reading-talk"] { object-position: center 8%; max-height: 760px; }

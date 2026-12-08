@@ -33,7 +33,7 @@ You say qi, shen and the five phases all day. Ask how they work and the explanat
 
 In The Secret Menu you work the rest of it in your own life, one operation at a time, with me.
 
-![Zachary Lui in Daoist robes and cap, reading a mahjong spread](/images/lane-z/reading-robe.webp)
+![Zachary Lui in a red robe and cap, explaining a mahjong spread](/images/lane-z/reading-talk.webp)
 
 New to this and not a practitioner? Start with [a reading](/divination).
 

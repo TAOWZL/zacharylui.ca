@@ -148,13 +148,13 @@ export default function HomePage() {
     <article className="pb-4 text-center">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
 
-      {/* Title card: the plaque and the offer over a real reading, hand on the tiles. */}
+      {/* Title card: the plaque and the offer over a real spread of tiles on the red cloth. */}
       <div className="lz-bleed relative -mt-4 overflow-hidden sm:-mt-8">
         <img
-          src="/images/lane-z/reading-film.webp"
-          alt="Zachary Lui in a red robe, his hand over mahjong tiles mid-reading"
-          width={1600}
-          height={670}
+          src="/images/lane-z/tiles-hero.webp"
+          alt="Mahjong tiles spread on a red cloth for a reading"
+          width={1536}
+          height={940}
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div aria-hidden="true" className="absolute inset-0 bg-[rgba(20,6,4,0.6)] shadow-[inset_0_0_160px_40px_rgba(0,0,0,0.8)]" />
@@ -236,14 +236,14 @@ export default function HomePage() {
       <section aria-label="The room" className="pt-12 sm:pt-20">
         <div className="lz-gal">
           <img src="/images/lane-z/altar-caishen.webp" alt="Zachary Lui's altar: a gold Caishen between two lit lanterns, a gold ingot and bowls of offerings below" width={1000} height={1575} loading="lazy" className="aspect-[3/4] w-full object-cover object-[50%_35%]" />
-          <img src="/images/lane-z/back-room.webp" alt="Zachary Lui's hand over a mahjong spread on a red cloth" width={1000} height={800} loading="lazy" className="aspect-[3/4] w-full object-cover object-[55%_70%]" />
+          <img src="/images/lane-z/hands-tiles.webp" alt="Zachary Lui's hands working a mahjong spread, an embroidered blue cuff at the wrist" width={1100} height={1467} loading="lazy" className="aspect-[3/4] w-full object-cover" />
           <img src="/images/lane-z/earth-seal.webp" alt="Hands held in the Earth seal over a red robe" width={600} height={450} loading="lazy" className="aspect-[3/4] w-full object-cover" />
         </div>
       </section>
 
       <section id="readings" className="grid items-center gap-10 pt-16 text-left sm:pt-24 md:grid-cols-2 md:gap-14">
         <div className="border border-[#a8843f] p-2">
-          <img src="/images/lane-z/teaching.webp" alt="Zachary Lui in a red robe and cap, smiling as he shuffles mahjong tiles" width={1040} height={780} loading="lazy" className="block aspect-[4/3] w-full object-cover" />
+          <img src="/images/lane-z/reading-tile.webp" alt="Zachary Lui in a red robe and cap, smiling with a tile in hand at a reading" width={1028} height={1356} loading="lazy" className="block aspect-[4/5] w-full object-cover object-top" />
         </div>
         <div>
           <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">後房占卜</p>
