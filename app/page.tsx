@@ -155,17 +155,17 @@ export default function HomePage() {
           alt="Mahjong tiles spread on a red cloth for a reading"
           width={1536}
           height={940}
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full scale-105 object-cover blur-[3px] brightness-[0.55] saturate-[0.8]"
         />
-        <div aria-hidden="true" className="absolute inset-0 bg-[rgba(20,6,4,0.6)] shadow-[inset_0_0_160px_40px_rgba(0,0,0,0.8)]" />
-        <div className="relative px-4 pb-12 pt-10 sm:pb-16 sm:pt-14">
+        <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(20,6,4,0.82)_0%,rgba(20,6,4,0.7)_45%,rgba(20,6,4,0.45)_100%)] shadow-[inset_0_0_160px_40px_rgba(0,0,0,0.8)]" />
+        <div className="relative px-4 pb-12 pt-10 [text-shadow:0_1px_10px_rgba(0,0,0,0.9)] sm:pb-16 sm:pt-14">
         <div className="inline-block border-[6px] border-[#3a1a0e] bg-[#120605] px-8 pb-4 pt-5 shadow-[0_14px_30px_rgba(0,0,0,0.45)] outline outline-2 -outline-offset-[12px] outline-[#a8843f] sm:px-14">
           <p lang="zh-Hant" className="zh m-0 pl-[0.3em] text-[2.6rem] leading-none tracking-[0.3em] text-[#d4ad5f] sm:text-[3.4rem]">巫占卜</p>
           <p className="lz-cap mb-0 mt-3 whitespace-nowrap text-[#d9bf92] max-sm:!tracking-[0.12em]">Readings · Teaching · Ritual</p>
         </div>
         <p className="display mx-auto mb-0 mt-7 max-w-xl text-[1.5rem] leading-snug text-[#d4ad5f] sm:text-[1.6rem]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
         <p className="lz-cap mb-0 mt-2 text-[#d9bf92]">What I tell people at the table</p>
-        <p className="mx-auto mb-0 mt-5 max-w-xl text-lg text-[#f1dcb8]">Bring the decision you can&apos;t settle, the timing question, the situation that won&apos;t move. Mahjong divination with Zachary Lui: 60 minutes, $175 + tax, on Zoom or in Toronto.</p>
+        <p className="mx-auto mb-0 mt-5 max-w-xl text-lg text-[#f1dcb8]">Bring the decision you can&apos;t settle, the timing question, the situation that won&apos;t move. Mahjong divination with Zachary Lui: 60 minutes, $175 CAD + tax, on Zoom or in Toronto.</p>
         <div className="mt-4 flex flex-wrap justify-center gap-3 [&>a]:min-w-[15rem] [&>a]:justify-center max-sm:[&>a]:w-full">
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
