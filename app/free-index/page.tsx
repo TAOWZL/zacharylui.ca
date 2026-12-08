@@ -66,11 +66,11 @@ export default function FreeIndexPage() {
       </section>
       <section className="mt-14">
         <img
-        src="/images/lane-z/altar-red.webp"
-        alt="Zachary Lui's working altar: Caishen, deity statues, lanterns and offerings on a red cloth"
-        width={1139}
-        height={908}
-        className="w-full rounded-lg border border-charcoal-800"
+        src="/images/lane-z/reading-smile.webp"
+        alt="Zachary Lui in a red robe and cap, smiling down at a spread of mahjong tiles"
+        width={1100}
+        height={1259}
+        className="w-full max-h-[560px] rounded-lg border border-charcoal-800 object-cover object-top"
       />
         <h2 className="heading-2 mt-8">What&apos;s in it</h2>
         <ol className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-3">

@@ -149,17 +149,16 @@ export default function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
 
       {/* Title card: the plaque and the offer over a real spread of tiles on the red cloth. */}
-      <div className="lz-bleed relative -mt-4 overflow-hidden sm:-mt-8 lg:bg-[#150605]">
+      <div className="lz-bleed relative -mt-4 overflow-hidden bg-[#150605] sm:-mt-8">
         <img
           src="/images/lane-z/tiles-hero.webp"
-          alt=""
+          alt="Mahjong tiles spread on a cloth for a reading"
           width={1536}
-          height={940}
-          className="absolute inset-0 h-full w-full scale-105 object-cover blur-[3px] brightness-[0.55] lg:hidden"
+          height={740}
+          className="block h-44 w-full object-cover sm:h-56 lg:hidden"
         />
-        <div aria-hidden="true" className="absolute inset-0 bg-[rgba(20,6,4,0.7)] lg:hidden" />
-        <div className="relative mx-auto max-w-[1180px] px-4 pb-12 pt-10 sm:pb-16 sm:pt-14 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] lg:items-center lg:gap-14 lg:px-8 lg:py-14">
-          <div className="max-lg:[text-shadow:0_1px_10px_rgba(0,0,0,0.9)]">
+        <div className="relative mx-auto -mt-12 max-w-[1180px] px-4 pb-12 sm:pb-16 lg:mt-0 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] lg:items-center lg:gap-14 lg:px-8 lg:py-14">
+          <div>
 
         <div className="inline-block border-[6px] border-[#3a1a0e] bg-[#120605] px-8 pb-4 pt-5 shadow-[0_14px_30px_rgba(0,0,0,0.45)] outline outline-2 -outline-offset-[12px] outline-[#a8843f] sm:px-14">
           <p lang="zh-Hant" className="zh m-0 pl-[0.3em] text-[2.6rem] leading-none tracking-[0.3em] text-[#d4ad5f] sm:text-[3.4rem]">巫占卜</p>
