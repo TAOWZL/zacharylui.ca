@@ -123,11 +123,11 @@ export default function CoachingPage() {
           </p>
         </div>
         <img
-          src="/images/lane-z/coaching-seal.webp"
-          alt="Zachary Lui's hands held in the Earth seal against a maroon robe"
-          width={600}
-          height={450}
-          className="mx-auto w-full max-w-[600px] max-h-[420px] border border-[#a8843f] p-1.5 object-cover"
+          src="/images/lane-z/coaching-tile.webp"
+          alt="Zachary Lui in a red robe and cap, picking a tile from the spread"
+          width={1100}
+          height={1021}
+          className="w-full max-h-[520px] object-top border border-[#a8843f] p-1.5 object-cover"
         />
       </header>
 

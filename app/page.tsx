@@ -149,16 +149,18 @@ export default function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
 
       {/* Title card: the plaque and the offer over a real spread of tiles on the red cloth. */}
-      <div className="lz-bleed relative -mt-4 overflow-hidden sm:-mt-8">
+      <div className="lz-bleed relative -mt-4 overflow-hidden sm:-mt-8 lg:bg-[#150605]">
         <img
           src="/images/lane-z/tiles-hero.webp"
-          alt="Mahjong tiles spread on a red cloth for a reading"
+          alt=""
           width={1536}
           height={940}
-          className="absolute inset-0 h-full w-full scale-105 object-cover blur-[3px] brightness-[0.55] saturate-[0.8]"
+          className="absolute inset-0 h-full w-full scale-105 object-cover blur-[3px] brightness-[0.55] lg:hidden"
         />
-        <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(20,6,4,0.82)_0%,rgba(20,6,4,0.7)_45%,rgba(20,6,4,0.45)_100%)] shadow-[inset_0_0_160px_40px_rgba(0,0,0,0.8)]" />
-        <div className="relative px-4 pb-12 pt-10 [text-shadow:0_1px_10px_rgba(0,0,0,0.9)] sm:pb-16 sm:pt-14">
+        <div aria-hidden="true" className="absolute inset-0 bg-[rgba(20,6,4,0.7)] lg:hidden" />
+        <div className="relative mx-auto max-w-[1180px] px-4 pb-12 pt-10 sm:pb-16 sm:pt-14 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] lg:items-center lg:gap-14 lg:px-8 lg:py-14">
+          <div className="max-lg:[text-shadow:0_1px_10px_rgba(0,0,0,0.9)]">
+
         <div className="inline-block border-[6px] border-[#3a1a0e] bg-[#120605] px-8 pb-4 pt-5 shadow-[0_14px_30px_rgba(0,0,0,0.45)] outline outline-2 -outline-offset-[12px] outline-[#a8843f] sm:px-14">
           <p lang="zh-Hant" className="zh m-0 pl-[0.3em] text-[2.6rem] leading-none tracking-[0.3em] text-[#d4ad5f] sm:text-[3.4rem]">巫占卜</p>
           <p className="lz-cap mb-0 mt-3 whitespace-nowrap text-[#d9bf92] max-sm:!tracking-[0.12em]">Readings · Teaching · Ritual</p>
@@ -166,12 +168,22 @@ export default function HomePage() {
         <p className="display mx-auto mb-0 mt-7 max-w-xl text-[1.5rem] leading-snug text-[#d4ad5f] sm:text-[1.6rem]">&ldquo;Before you make any rash decisions, let&apos;s pop you on for a reading.&rdquo;</p>
         <p className="lz-cap mb-0 mt-2 text-[#d9bf92]">What I tell people at the table</p>
         <p className="mx-auto mb-0 mt-5 max-w-xl text-lg text-[#f1dcb8]">Bring the decision you can&apos;t settle, the timing question, the situation that won&apos;t move. Mahjong divination with Zachary Lui: 60 minutes, $175 CAD + tax, on Zoom or in Toronto.</p>
-        <div className="mt-4 flex flex-wrap justify-center gap-3 [&>a]:min-w-[15rem] [&>a]:justify-center max-sm:[&>a]:w-full">
+        <div className="mt-4 flex flex-wrap justify-center gap-3 [&>a]:min-w-[13rem] [&>a]:justify-center max-sm:[&>a]:w-full">
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
         </div>
         <p className="mb-0 mt-3 text-sm text-[#d9bf92]">Opens my booking page on Jane. One reschedule with 48 hours&apos; notice.</p>
-              </div>
+          </div>
+          <figure className="m-0 hidden border border-[#d4ad5f] p-1.5 lg:block">
+            <img
+              src="/images/lane-z/reading-tile.webp"
+              alt="Zachary Lui in a red robe and cap, smiling with a mahjong tile in his hand at a reading"
+              width={1028}
+              height={1356}
+              className="block aspect-[4/5] w-full object-cover object-top"
+            />
+          </figure>
+        </div>
       </div>
 
       <section className="mx-auto grid max-w-5xl items-center gap-8 pt-10 sm:pt-14 md:grid-cols-[300px_1fr] md:gap-12 md:text-left">
@@ -187,7 +199,7 @@ export default function HomePage() {
         <div>
         <h1 className="display m-0 text-[2.6rem] leading-[1.05] sm:text-[3.8rem]">I&apos;m a Wu, a shaman.</h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#d9bf92] md:mx-0">
-          And a chaos magician. I work Daoist and Tangmi magic, and that&apos;s how I take Chinese medicine apart and make it work.
+          And a chaos magician. I work Daoist and Tangmi magick, and that&apos;s how I take Chinese medicine apart and make it work.
         </p>
         <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[#d4ad5f] md:mx-0">
           Daoist folk priest of the Mao Shan Shangqing (<span lang="zh-Hant">茅山上清</span>) transmission and Master of Medical Qigong, from Robert Youngs. Magick under Andrieh Vitimus.
@@ -237,13 +249,13 @@ export default function HomePage() {
         <div className="lz-gal">
           <img src="/images/lane-z/altar-caishen.webp" alt="Zachary Lui's altar: a gold Caishen between two lit lanterns, a gold ingot and bowls of offerings below" width={1000} height={1575} loading="lazy" className="aspect-[3/4] w-full object-cover object-[50%_35%]" />
           <img src="/images/lane-z/hands-tiles.webp" alt="Zachary Lui's hands working a mahjong spread, an embroidered blue cuff at the wrist" width={1100} height={1467} loading="lazy" className="aspect-[3/4] w-full object-cover" />
-          <img src="/images/lane-z/earth-seal.webp" alt="Hands held in the Earth seal over a red robe" width={600} height={450} loading="lazy" className="aspect-[3/4] w-full object-cover" />
+          <img src="/images/lane-z/robe-profile.webp" alt="Zachary Lui in profile at the table, the embroidered back of his red robe toward the camera" width={1000} height={1297} loading="lazy" className="aspect-[3/4] w-full object-cover object-top" />
         </div>
       </section>
 
       <section id="readings" className="grid items-center gap-10 pt-16 text-left sm:pt-24 md:grid-cols-2 md:gap-14">
         <div className="border border-[#a8843f] p-2">
-          <img src="/images/lane-z/reading-tile.webp" alt="Zachary Lui in a red robe and cap, smiling with a tile in hand at a reading" width={1028} height={1356} loading="lazy" className="block aspect-[4/5] w-full object-cover object-top" />
+          <img src="/images/lane-z/reading-laugh.webp" alt="Zachary Lui in a red robe and cap, laughing as he lays out mahjong tiles" width={1040} height={932} loading="lazy" className="block aspect-[10/9] w-full object-cover" />
         </div>
         <div>
           <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">後房占卜</p>

@@ -736,3 +736,4 @@ body:has(.lane-z) { overflow-x: clip; }
 .lane-z blockquote p { font-family: "Bodoni Moda", "Noto Serif TC", Didot, serif !important; font-weight: 500; }
 /* Tall reading photos: anchor the crop at the hat so the head is never clipped. */
 .lane-z .content-shell .content-image[src*="reading-spread"], .lane-z .content-shell .content-image[src*="reading-talk"] { object-position: center 8%; max-height: 760px; }
+.lane-z .content-shell .content-image[src*="ritual-back"] { object-position: center 15%; max-height: 760px; }
