@@ -115,7 +115,7 @@ export default function WritingPage() {
           month plus tax, locked for the first 20 members for as long as they stay. After that, the price goes up.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
-          <a href={JOIN} className="btn-buy">Join The Secret Menu →</a>
+          <a href={JOIN} className="btn-buy">Join The Secret Menu →</a>
           <a href="/free-index/" className="btn-secondary">Get the Index by email</a>
         </div>
       </section>

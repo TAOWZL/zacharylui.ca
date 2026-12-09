@@ -287,15 +287,15 @@ export default function HomePage() {
         <div className="lz-rule" aria-hidden="true"><span /></div>
         <div className="mx-auto mt-10 max-w-5xl overflow-hidden border border-[#d4ad5f] bg-[#1c0907] text-left">
           <img src="/images/lane-z/altar-deities-top.webp" alt="Zachary Lui's altar: porcelain Fu, Lu and Shou and a gold Caishen in a row" width={1100} height={482} loading="lazy" className="block aspect-[1100/482] w-full object-cover" />
-          <div className="relative grid gap-x-12 p-7 sm:p-10 md:grid-cols-2">
+          <div className="relative grid grid-cols-[minmax(0,1fr)] gap-x-12 p-7 sm:p-10 lg:grid-cols-2">
             <span lang="zh-Hant" aria-hidden="true" className="zh absolute right-5 top-5 flex h-14 w-14 rotate-[-4deg] items-center justify-center bg-[#c8281f] text-center text-[0.95rem] leading-tight text-cream-50">會員<br />專用</span>
             <div>
             <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">隱藏菜單</p>
-            <h2 className="display mt-3 pr-16 text-[2.2rem] leading-tight sm:text-[2.8rem]">The Secret Menu</h2>
+            <h2 className="display mt-3 pr-12 text-[1.7rem] leading-tight min-[360px]:text-[1.9rem] min-[400px]:text-[2.2rem] sm:pr-16 sm:text-[2.8rem]">The Secret Menu</h2>
             <p className="display mt-4 text-[1.2rem] leading-snug text-[#d9bf92]">My grandfather gave his recipes to a Chinatown restaurant, and I can still order the dishes that never made the menu.</p>
             </div>
-            <div className="md:pt-16">
-            <p className="lz-cap mb-0 mt-5 text-[#d4ad5f] md:mt-0">On the menu this month</p>
+            <div className="lg:pt-16">
+            <p className="lz-cap mb-0 mt-5 text-[#d4ad5f] lg:mt-0">On the menu this month</p>
             <p className="mt-2 text-base leading-relaxed">{secret.body}</p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <a href={secret.href} className="btn-buy">Join</a>

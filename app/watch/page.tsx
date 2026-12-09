@@ -87,7 +87,7 @@ export default function WatchPage() {
         one recorded class a month.
       </p>
       <div className="mt-6 flex flex-wrap gap-3">
-        <a href={JOIN} className="btn-buy">Join The Secret Menu →</a>
+        <a href={JOIN} className="btn-buy">Join The Secret Menu →</a>
         <a href="/free-index" className="btn-secondary">Get the free Index</a>
       </div>
 
@@ -109,7 +109,7 @@ export default function WatchPage() {
           Cancel any time.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
-          <a href={JOIN} className="btn-buy">Join The Secret Menu →</a>
+          <a href={JOIN} className="btn-buy">Join The Secret Menu →</a>
           <a href="https://www.youtube.com/@thezacharylui" className="btn-secondary">
             All videos on YouTube
           </a>

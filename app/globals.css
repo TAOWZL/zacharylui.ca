@@ -478,7 +478,7 @@ body:has(.lane-z) {
   background: var(--lz-gold);
   color: var(--lz-red2);
 }
-.lane-z .btn-buy { background: var(--lz-cin); color: var(--lz-cream); }
+.lane-z .btn-buy { background: #b2231b; color: var(--lz-cream); } /* a shade under --lz-cin so cream text clears 4.5:1 */
 .lane-z .btn-buy:hover { background: #a91f18; color: #fff; }
 .lane-z .btn-primary { background: var(--lz-gold); color: var(--lz-red2); }
 .lane-z .content-shell a.btn-primary,
@@ -740,3 +740,14 @@ body:has(.lane-z) { overflow-x: clip; }
 
 /* /writing cards: a smaller summary than the body copy, so three lines say something. */
 .lane-z article.mx-auto p.card-summary { font-size: 1.05rem !important; }
+@media (max-width: 639px) { .lane-z article.mx-auto p.card-summary { font-size: 0.95rem !important; } }
+
+/* Outline buttons inside the Secret Menu card: the paper-card rule painted them cinnabar on lacquer (2.6:1). */
+.lane-z .offer-card-paper a.btn-secondary,
+.lane-z .offer-card-paper a.btn-secondary:visited { color: var(--lz-cream); border-color: var(--lz-gold); }
+.lane-z .offer-card-paper a.btn-secondary:hover { color: var(--lz-red2); }
+/* The More menu marks the current page when it lives inside it. */
+.lane-z .nav-more a[aria-current="page"], .lane-z .nav-more summary[data-current] { border-bottom: 1px solid var(--lz-gold) !important; }
+/* Radios: a bigger dot and a taller label to tap. */
+.lane-z input[type="radio"] { width: 1.25rem; height: 1.25rem; }
+.lane-z label:has(> input[type="radio"]) { min-height: 44px; display: inline-flex; align-items: center; gap: 0.5rem; }

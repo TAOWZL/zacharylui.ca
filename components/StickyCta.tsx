@@ -24,6 +24,9 @@ export default function StickyCta() {
     if (!action || typeof IntersectionObserver === "undefined") return;
     const targets = Array.from(document.querySelectorAll(PAGE_CTA));
     if (!targets.length) return;
+    // The footer counts as a target too: once it is on screen the bar steps aside, so it never
+    // sits over the footer links (it covered Privacy at the end of the page).
+    const footer = document.querySelector("footer.footer-shell");
     const visible = new Set<Element>();
     // The bar waits until the first booking button has scrolled off the top, then steps aside
     // whenever another booking button on the page is on screen.
@@ -36,6 +39,7 @@ export default function StickyCta() {
       update();
     });
     targets.forEach((t) => io.observe(t));
+    if (footer) io.observe(footer);
     window.addEventListener("scroll", update, { passive: true });
     update();
     return () => {
@@ -47,8 +51,6 @@ export default function StickyCta() {
   if (!action) return null;
   return (
     <>
-      {/* Spacer the height of the bar, so it never covers the end of the page. */}
-      <div aria-hidden="true" className="h-24 sm:hidden" />
       <div
         className={`fixed inset-x-0 bottom-0 z-40 border-t border-charcoal-800 bg-charcoal-950/95 px-4 py-3 backdrop-blur transition-transform duration-200 sm:hidden ${hidden ? "translate-y-full" : ""}`}
         aria-hidden={hidden}
