@@ -737,3 +737,6 @@ body:has(.lane-z) { overflow-x: clip; }
 /* Tall reading photos: anchor the crop at the hat so the head is never clipped. */
 .lane-z .content-shell .content-image[src*="reading-spread"], .lane-z .content-shell .content-image[src*="reading-talk"] { object-position: center 8%; max-height: 760px; }
 .lane-z .content-shell .content-image[src*="ritual-back"] { object-position: center 15%; max-height: 760px; }
+
+/* /writing cards: a smaller summary than the body copy, so three lines say something. */
+.lane-z article.mx-auto p.card-summary { font-size: 1.05rem !important; }

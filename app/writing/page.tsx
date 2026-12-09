@@ -69,7 +69,7 @@ export default function WritingPage() {
                 contested. <a href="/about-this-book/">About this book →</a>
               </p>
             ) : null}
-            <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-6 grid gap-5">
               {parts.map((entry) => (
                 <ArticleCard
                   key={entry.slug}
@@ -85,7 +85,7 @@ export default function WritingPage() {
       {essays.length > 0 ? (
         <section id="essays" className="mt-14 scroll-mt-6">
           <h2 className="heading-2">Essays</h2>
-          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid gap-5">
             {essays.map((entry) => (
               <ArticleCard key={entry.slug} entry={entry} kicker="Essay" />
             ))}
@@ -108,7 +108,7 @@ export default function WritingPage() {
         <h2 className="font-display text-3xl font-semibold text-charcoal-950">The Secret Menu</h2>
         <p className="mt-3 text-lg leading-relaxed text-charcoal-950">
           <strong>Free.</strong> The Secret Menu Index maps the nine operations in your training: which still
-          run under other names, which were cut, and which is held back. Index sign-ups also get the sample monograph, garlic (大蒜).
+          run under other names, which were cut, and which is held back. Index sign-ups also get the sample monograph, garlic <span lang="zh-Hant" className="whitespace-nowrap">(大蒜)</span>.
         </p>
         <p className="mt-3 text-lg leading-relaxed text-charcoal-950">
           <strong>Paid.</strong> One recorded class a month from the Index, plus every monograph after garlic. $75 CAD a

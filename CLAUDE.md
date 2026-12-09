@@ -77,4 +77,4 @@ Defined in `tailwind.config.ts` and `app/globals.css`.
 
 Umami Cloud (free Hobby plan, cookie-free), switched by `UMAMI_WEBSITE_ID` in `app/layout.tsx`. Empty means off. When on, it counts page views plus three events, each tagged with the page: "Checkout click" (Stripe or systeme.io), "Jane click" and "Index signup".
 
-GoatCounter (`GOATCOUNTER_CODE`, site code `zacharylui`) also counts page views, and was switched on before Umami. Pick one and empty the other when Zac decides.
+GoatCounter (`GOATCOUNTER_CODE`, site code `zacharylui`) is off. Zac chose Umami as the only analytics tool (Dec 6 2026); leave `GOATCOUNTER_CODE` empty.
