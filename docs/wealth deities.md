@@ -83,7 +83,7 @@ One episode on each of these eight is rolling out on YouTube at [@thezacharylui]
 
 When you're ready to bring a specific situation, the gate is **a reading**. One hour. I read what you bring and what's standing in the way, then give you spiritual suggestions and exercises to move through it. This is coaching, not a passive service: I point the way, you do the work.
 
-[Book at zacharylui.ca/divination](https://zacharylui.ca/divination)
+[Book a reading](https://zacharylui.ca/divination)
 
 ---
 

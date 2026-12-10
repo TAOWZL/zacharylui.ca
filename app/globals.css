@@ -478,7 +478,7 @@ body:has(.lane-z) {
   background: var(--lz-gold);
   color: var(--lz-red2);
 }
-.lane-z .btn-buy { background: var(--lz-cin); color: var(--lz-cream); }
+.lane-z .btn-buy { background: #b2231b; color: var(--lz-cream); } /* a shade under --lz-cin so cream text clears 4.5:1 */
 .lane-z .btn-buy:hover { background: #a91f18; color: #fff; }
 .lane-z .btn-primary { background: var(--lz-gold); color: var(--lz-red2); }
 .lane-z .content-shell a.btn-primary,
@@ -737,3 +737,36 @@ body:has(.lane-z) { overflow-x: clip; }
 /* Tall reading photos: anchor the crop at the hat so the head is never clipped. */
 .lane-z .content-shell .content-image[src*="reading-spread"], .lane-z .content-shell .content-image[src*="reading-talk"] { object-position: center 8%; max-height: 760px; }
 .lane-z .content-shell .content-image[src*="ritual-back"] { object-position: center 15%; max-height: 760px; }
+
+/* /writing cards: a smaller summary than the body copy, so three lines say something. */
+.lane-z article.mx-auto p.card-summary { font-size: 1.05rem !important; }
+@media (max-width: 639px) { .lane-z article.mx-auto p.card-summary { font-size: 0.95rem !important; } }
+
+/* Outline buttons inside the Secret Menu card: the paper-card rule painted them cinnabar on lacquer (2.6:1). */
+.lane-z .offer-card-paper a.btn-secondary,
+.lane-z .offer-card-paper a.btn-secondary:visited { color: var(--lz-cream); border-color: var(--lz-gold); }
+.lane-z .offer-card-paper a.btn-secondary:hover { color: var(--lz-red2); }
+/* The More menu marks the current page when it lives inside it. */
+.lane-z .nav-more a[aria-current="page"], .lane-z .nav-more summary[data-current] { border-bottom: 1px solid var(--lz-gold) !important; }
+/* Radios: a bigger dot and a taller label to tap. */
+.lane-z input[type="radio"] { width: 1.25rem; height: 1.25rem; }
+.lane-z label:has(> input[type="radio"]) { min-height: 44px; display: inline-flex; align-items: center; gap: 0.5rem; }
+/* Phones: tables fit the column instead of scrolling out of sight (the wealth deities table cut off at 320). */
+@media (max-width: 479px) {
+  .table-scroll table { width: 100%; font-size: 0.85rem; }
+  .table-scroll th, .table-scroll td { padding: 0.4rem 0.45rem; white-space: normal; overflow-wrap: normal; word-break: normal; }
+}
+
+/* Standalone text links (not inside a sentence) get a 44px tap height. */
+.lane-z a.cta-link { display: inline-flex; align-items: center; min-height: 44px; }
+.lane-z .content-shell p > strong:only-child > a:only-child { display: inline-flex; align-items: center; min-height: 44px; }
+/* Chapter-page "dig into the record" toggles: a 44px tap height. */
+.lane-z .content-shell details > summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; }
+/* Lane Z buttons break between words, never inside one ("DIVI/NATION"). */
+.lane-z .button-link, .lane-z .btn-buy, .lane-z .btn-buy-outline, .lane-z .btn-primary, .lane-z .btn-secondary { overflow-wrap: normal; word-break: normal; }
+/* Narrow phones: tighter caps tracking and side padding so button labels hold one line. */
+@media (max-width: 419px) {
+  .lane-z .btn-buy, .lane-z .btn-buy-outline, .lane-z .btn-primary, .lane-z .btn-secondary, .lane-z .button-link {
+    letter-spacing: 0.1em; padding-left: 1rem; padding-right: 1rem;
+  }
+}

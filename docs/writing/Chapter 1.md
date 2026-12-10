@@ -30,8 +30,6 @@ From The Magick That Never Left: Classical Chinese Medicine and the Tradition St
 
 *~17 minute read, plus a reading list*
 
-![Mahjong tiles on a wooden table](https://zacharylui.ca/images/01_mahjong.jpg)
-
 *Every patient or client in this book is a composite. Personal essay on history and philosophy, not medical advice. [Full note and credentials.](https://zacharylui.ca/about-this-book/)*
 
 So she comes in for a reading and I tell her, pick the tile closest to you. Whatever tile. Don't move it, leave it where it was, just flip. Mahjong tiles. Same game your grandma plays, or somebody's grandma, and you've walked past a table of them going at it in a park somewhere. Also a divinatory tool, depending who's sitting at the table with you.

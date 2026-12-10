@@ -37,9 +37,9 @@ function Arrow() {
 export default function LineageChart() {
   return (
     <figure className="m-0">
-      <div className="grid grid-cols-2 gap-3 sm:gap-4">
-        {LINES.map((line) => (
-          <section key={line.title} className="flex min-w-0 flex-col" aria-label={line.title}>
+      <div className="grid grid-cols-1 gap-3 min-[420px]:grid-cols-2 sm:gap-4">
+        {LINES.map((line, li) => (
+          <section key={line.title} className={`flex min-w-0 flex-col${li > 0 ? " max-[419px]:mt-6 max-[419px]:border-t max-[419px]:border-[#d4ad5f]/40 max-[419px]:pt-5" : ""}`} aria-label={line.title}>
             <p className="m-0 mb-2 text-xs uppercase tracking-[0.08em] text-gold-400 sm:text-sm sm:tracking-[0.15em]">
               <span lang="zh-Hant" className="mr-2 font-display text-lg normal-case tracking-normal text-cream-100">
                 {line.glyph}
@@ -57,7 +57,9 @@ export default function LineageChart() {
                 </li>
               ))}
             </ol>
-            <span className="mt-auto">
+            {/* Stacked on narrow phones, the first line's arrow would point into the second
+                line as if one passed to the other. It only shows when the lines sit side by side. */}
+            <span className={`mt-auto${li < LINES.length - 1 ? " max-[419px]:hidden" : ""}`}>
               <Arrow />
             </span>
           </section>

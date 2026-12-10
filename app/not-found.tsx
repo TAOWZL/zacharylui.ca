@@ -9,7 +9,7 @@ export default function NotFound() {
         Get the free Index
       </a>
       <p className="mt-4 text-sm">
-        <a href="/">Home</a>
+        <a href="/" className="cta-link">Home</a>
       </p>
     </section>
   );
