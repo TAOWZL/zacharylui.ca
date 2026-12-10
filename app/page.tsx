@@ -267,7 +267,7 @@ export default function HomePage() {
             <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
             <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
           </div>
-          <p className="mt-4 text-base"><a href="/divination">How a reading runs, and the terms</a></p>
+          <p className="mt-4 text-base"><a href="/divination" className="cta-link">How a reading runs, and the terms</a></p>
         </div>
       </section>
 
@@ -299,7 +299,7 @@ export default function HomePage() {
             <p className="mt-2 text-base leading-relaxed">{secret.body}</p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <a href={secret.href} className="btn-buy">Join</a>
-              <a href="/membership" className="text-base">What&apos;s inside</a>
+              <a href="/membership" className="cta-link text-base">What&apos;s inside</a>
             </div>
             <p className="mb-0 mt-4 text-base text-[#d9bf92]">{secret.detail}</p>
             </div>

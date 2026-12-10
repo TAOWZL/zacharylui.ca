@@ -756,3 +756,17 @@ body:has(.lane-z) { overflow-x: clip; }
   .table-scroll table { width: 100%; font-size: 0.85rem; }
   .table-scroll th, .table-scroll td { padding: 0.4rem 0.45rem; white-space: normal; overflow-wrap: normal; word-break: normal; }
 }
+
+/* Standalone text links (not inside a sentence) get a 44px tap height. */
+.lane-z a.cta-link { display: inline-flex; align-items: center; min-height: 44px; }
+.lane-z .content-shell p > strong:only-child > a:only-child { display: inline-flex; align-items: center; min-height: 44px; }
+/* Chapter-page "dig into the record" toggles: a 44px tap height. */
+.lane-z .content-shell details > summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; }
+/* Lane Z buttons break between words, never inside one ("DIVI/NATION"). */
+.lane-z .button-link, .lane-z .btn-buy, .lane-z .btn-buy-outline, .lane-z .btn-primary, .lane-z .btn-secondary { overflow-wrap: normal; word-break: normal; }
+/* Narrow phones: tighter caps tracking and side padding so button labels hold one line. */
+@media (max-width: 419px) {
+  .lane-z .btn-buy, .lane-z .btn-buy-outline, .lane-z .btn-primary, .lane-z .btn-secondary, .lane-z .button-link {
+    letter-spacing: 0.1em; padding-left: 1rem; padding-right: 1rem;
+  }
+}
