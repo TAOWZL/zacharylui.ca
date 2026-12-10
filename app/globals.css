@@ -751,3 +751,8 @@ body:has(.lane-z) { overflow-x: clip; }
 /* Radios: a bigger dot and a taller label to tap. */
 .lane-z input[type="radio"] { width: 1.25rem; height: 1.25rem; }
 .lane-z label:has(> input[type="radio"]) { min-height: 44px; display: inline-flex; align-items: center; gap: 0.5rem; }
+/* Phones: tables fit the column instead of scrolling out of sight (the wealth deities table cut off at 320). */
+@media (max-width: 479px) {
+  .table-scroll table { width: 100%; font-size: 0.85rem; }
+  .table-scroll th, .table-scroll td { padding: 0.4rem 0.45rem; white-space: normal; overflow-wrap: normal; word-break: normal; }
+}
