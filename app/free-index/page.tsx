@@ -61,7 +61,7 @@ export default function FreeIndexPage() {
         </p>
         <p className="mt-3 text-zinc-300">The other eight entries follow the same format.</p>
         <p className="mt-3">
-          <a href="/watch#divination">Watch the divination lesson →</a>
+          <a href="/watch#divination" className="cta-link">Watch the divination lesson →</a>
         </p>
       </section>
       <section className="mt-14">

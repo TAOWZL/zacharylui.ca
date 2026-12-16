@@ -27,7 +27,7 @@ Work the medicine you already practise.
 
 \$75 CAD a month + tax, shown at checkout. Cancel any time.
 
-[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
+[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
 
 You say qi, shen and the five phases all day. Ask how they work and the explanation hits a floor, somewhere around the year the textbook was written.
 
@@ -90,7 +90,7 @@ To cancel, email zac@zacharylui.ca from the address you joined with, and every f
 
 Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout page and your card statement.
 
-[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
+[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
 
 Want to read before you join? [The Index is free](/free-index).
 

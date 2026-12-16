@@ -267,7 +267,7 @@ export default function HomePage() {
             <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
             <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
           </div>
-          <p className="mt-4 text-base"><a href="/divination">How a reading runs, and the terms</a></p>
+          <p className="mt-4 text-base"><a href="/divination" className="cta-link">How a reading runs, and the terms</a></p>
         </div>
       </section>
 
@@ -285,20 +285,24 @@ export default function HomePage() {
 
       <section aria-label="The Secret Menu" className="pt-16 sm:pt-24">
         <div className="lz-rule" aria-hidden="true"><span /></div>
-        <div className="mx-auto mt-10 grid max-w-5xl overflow-hidden border border-[#d4ad5f] bg-[#1c0907] text-left md:grid-cols-2">
-          <img src="/images/lane-z/altar-deities.webp" alt="Zachary Lui's altar: porcelain Fu, Lu, Shou and a gold Caishen with gold cups on red and gold cloth" width={1100} height={1084} loading="lazy" className="h-full min-h-[280px] w-full object-cover" />
-          <div className="relative p-7 sm:p-10">
+        <div className="mx-auto mt-10 max-w-5xl overflow-hidden border border-[#d4ad5f] bg-[#1c0907] text-left">
+          <img src="/images/lane-z/altar-deities-top.webp" alt="Zachary Lui's altar: porcelain Fu, Lu and Shou and a gold Caishen in a row" width={1100} height={482} loading="lazy" className="block aspect-[1100/482] w-full object-cover" />
+          <div className="relative grid grid-cols-[minmax(0,1fr)] gap-x-12 p-7 sm:p-10 lg:grid-cols-2">
             <span lang="zh-Hant" aria-hidden="true" className="zh absolute right-5 top-5 flex h-14 w-14 rotate-[-4deg] items-center justify-center bg-[#c8281f] text-center text-[0.95rem] leading-tight text-cream-50">會員<br />專用</span>
+            <div>
             <p lang="zh-Hant" className="zh m-0 text-[1.3rem] tracking-[0.5em] text-[#d4ad5f]">隱藏菜單</p>
-            <h2 className="display mt-3 pr-16 text-[2.2rem] leading-tight sm:text-[2.8rem]">The Secret Menu</h2>
+            <h2 className="display mt-3 pr-12 text-[1.7rem] leading-tight min-[360px]:text-[1.9rem] min-[400px]:text-[2.2rem] sm:pr-16 sm:text-[2.8rem]">The Secret Menu</h2>
             <p className="display mt-4 text-[1.2rem] leading-snug text-[#d9bf92]">My grandfather gave his recipes to a Chinatown restaurant, and I can still order the dishes that never made the menu.</p>
-            <p className="lz-cap mb-0 mt-5 text-[#d4ad5f]">On the menu this month</p>
+            </div>
+            <div className="lg:pt-16">
+            <p className="lz-cap mb-0 mt-5 text-[#d4ad5f] lg:mt-0">On the menu this month</p>
             <p className="mt-2 text-base leading-relaxed">{secret.body}</p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <a href={secret.href} className="btn-buy">Join</a>
-              <a href="/membership" className="text-base">What&apos;s inside</a>
+              <a href="/membership" className="cta-link text-base">What&apos;s inside</a>
             </div>
             <p className="mb-0 mt-4 text-base text-[#d9bf92]">{secret.detail}</p>
+            </div>
           </div>
         </div>
       </section>

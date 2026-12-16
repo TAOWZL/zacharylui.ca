@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import { siteConfig } from "@/site.config";
 import { isLaneZPath } from "@/lib/laneZ";
@@ -30,6 +31,30 @@ export default function HeaderNav() {
     ? LANE_Z_NAV
     : siteConfig.nav.map((item) => ({ label: item.label, href: item.slug ? `/${item.slug}` : "/" }));
   const extra = items.filter((item) => item.more);
+  const here = pathname.replace(/\/$/, "");
+  const moreRef = useRef<HTMLDetailsElement>(null);
+  // The phone More menu closes on a tap outside it, on Escape and on scroll.
+  useEffect(() => {
+    const close = () => moreRef.current?.removeAttribute("open");
+    const onDown = (e: Event) => {
+      if (moreRef.current?.open && !moreRef.current.contains(e.target as Node)) close();
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && moreRef.current?.open) {
+        close();
+        moreRef.current.querySelector("summary")?.focus();
+      }
+    };
+    const onScroll = () => moreRef.current?.open && close();
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, []);
   return (
     <nav aria-label="Main" className="relative flex flex-wrap items-center gap-1.5 sm:gap-2">
       {items.map((item) => (
@@ -51,11 +76,11 @@ export default function HeaderNav() {
         </a>
       ))}
       {extra.length > 0 ? (
-        <details className="nav-more sm:hidden">
-          <summary className={linkClass}>More</summary>
+        <details ref={moreRef} className="nav-more sm:hidden">
+          <summary className={linkClass} data-current={extra.some((item) => item.href === here) ? "" : undefined}>More</summary>
           <div className="absolute right-0 top-full z-20 mt-1 flex min-w-[10rem] flex-col p-1">
             {extra.map((item) => (
-              <a key={item.href} href={item.href} className={linkClass}>
+              <a key={item.href} href={item.href} aria-current={item.href === here ? "page" : undefined} className={linkClass}>
                 {item.label}
               </a>
             ))}

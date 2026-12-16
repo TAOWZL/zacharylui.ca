@@ -51,7 +51,7 @@ export default function YinYangClipPage() {
           $75 a month + tax. Cancel anytime and you keep access to the end of your month.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
-          <a href={STRIPE} className="btn-buy">Join the Secret Menu →</a>
+          <a href={STRIPE} className="btn-buy">Join the Secret Menu →</a>
         </div>
       </section>
 

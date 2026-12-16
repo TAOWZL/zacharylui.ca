@@ -23,6 +23,8 @@ function readSource(): string {
 export default function IndexSignupForm({ id }: { id: string }) {
   const [source, setSource] = useState("site");
   const [referrer, setReferrer] = useState("");
+  // Shown when the browser blocks a submit with an empty or malformed field.
+  const [missing, setMissing] = useState(false);
 
   useEffect(() => {
     setSource(readSource());
@@ -37,6 +39,8 @@ export default function IndexSignupForm({ id }: { id: string }) {
     <form
       action={KIT_FORM_ACTION}
       method="post"
+      onInvalidCapture={() => setMissing(true)}
+      onInput={() => missing && setMissing(false)}
       className="flex flex-wrap gap-3 rounded-lg border border-charcoal-800 bg-charcoal-950/80 p-4 sm:p-5"
     >
       <input type="hidden" name="fields[index_source]" value={source} />
@@ -65,7 +69,7 @@ export default function IndexSignupForm({ id }: { id: string }) {
           so it never blocks a signup; the welcome email still asks anyone who skips it. */}
       <fieldset className="w-full text-sm text-zinc-300">
         <legend className="mb-2">I'm a (optional):</legend>
-        <div className="flex flex-wrap gap-x-5 gap-y-2">
+        <div className="flex flex-wrap gap-x-6 gap-y-3">
           {[
             ["student", "Student"],
             ["practitioner", "Practitioner"],
@@ -86,6 +90,9 @@ export default function IndexSignupForm({ id }: { id: string }) {
       <button type="submit" className="btn-primary max-w-full flex-[1_1_auto]">
         Send me the free Index
       </button>
+      <p role="status" aria-live="polite" className={missing ? "m-0 w-full text-sm text-cream-200" : "sr-only"}>
+        {missing ? "Add your first name and a working email, then send." : ""}
+      </p>
     </form>
   );
 }
