@@ -707,11 +707,12 @@ body:has(.lane-z) { overflow-x: clip; }
 }
 
 /* Inner pages on desktop: the text keeps a reading measure and a sticky lacquer card
-   (plaque, price, terms, buttons) holds the right side of the room. Quotes become a lacquer band. */
+   (plaque, price, terms, buttons) holds the right side of the room. The card is sized in rem because the
+   root font grows with the window: a fixed px card let the button label spill out on wide screens. Quotes become a lacquer band. */
 .lane-z .lz-split { display: block; }
 .lane-z .lz-card { display: none; }
 @media (min-width: 1024px) {
-  .lane-z .lz-split { display: grid; grid-template-columns: minmax(0, 700px) 320px; gap: 3.5rem; justify-content: center; align-items: start; }
+  .lane-z .lz-split { display: grid; grid-template-columns: minmax(0, 700px) max(320px, 15rem); gap: 3.5rem; justify-content: center; align-items: start; }
   .lane-z .lz-split > .content-shell.prose { max-width: 720px !important; margin: 0; }
   .lane-z .lz-card {
     display: block; position: sticky; top: 2rem; margin-top: 2.5rem; padding: 1.75rem 1.5rem; text-align: center;
@@ -723,7 +724,7 @@ body:has(.lane-z) { overflow-x: clip; }
   .lane-z .lz-card .lz-card-price { font-family: "Bodoni Moda", serif; font-size: 1.15rem; color: var(--lz-cream); margin: 1rem 0 0.2rem; }
   .lane-z .lz-card ul { list-style: none; padding: 0; margin: 0.8rem 0 1.2rem; font-size: 0.8rem; color: #d9bf92; }
   .lane-z .lz-card li { padding: 0.35rem 0; border-top: 1px solid rgba(168, 132, 63, 0.35); }
-  .lane-z .lz-card a { display: flex; justify-content: center; width: 100%; margin-top: 0.6rem; font-size: 0.72rem; letter-spacing: 0.16em; padding: 0.75rem 0.5rem; white-space: nowrap; }
+  .lane-z .lz-card a { display: flex; justify-content: center; width: 100%; margin-top: 0.6rem; font-size: 0.72rem; letter-spacing: 0.16em; padding: 0.75rem 0.5rem; text-align: center; }
   .lane-z .content-shell.prose > blockquote {
     margin: 2.5rem 0; padding: 2rem 2.5rem; border: 1px solid var(--lz-gold2);
     background: var(--lz-lacquer); text-align: center; font-size: 1.5rem; line-height: 1.45;
