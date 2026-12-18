@@ -22,9 +22,9 @@ December 14 opens a meta map of the mudras. A member asked for Spleen qi deficie
 
 Each class closes with a short self-check against the sources, so you can see where you are.
 
-Every Monday morning one drill on the month's working arrives by email. Practise it through the week, then send me what happened, by Instagram DM to @thezacharylui or by email. Put SM at the start so I know it's yours. Leave out health details. I send back a voice memo within seven days.
+Every Monday morning one drill on the month's working arrives by email. Practise it through the week, then email me what happened at zac@zacharylui.ca. Put SM at the start so I know it's yours. Leave out health details.
 
-Questions work the same way. One a week, by DM or email, and you get a voice memo within seven days. Questions sent by email still get answered in the next class too.
+Questions work the same way, and I answer them in the next class.
 
 Each class trains a practice. No specific results are promised.
 

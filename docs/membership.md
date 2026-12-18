@@ -48,9 +48,9 @@ Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout 
 - First pick of reading slots. I take eight readings a week.
 - Every new monograph after garlic, for members only. Garlic is 24 pages on one herb, sources itemised edition by edition, and it's [free with the Index](/free-index) so you can see the format first.
 - A short self-check at the end of each class, against the sources.
-- One drill by email every Monday morning, on the month's working. Practise it, send me what happened, and I send back a voice memo within seven days. Above 25 members, one weekly recorded reply covers drills and questions.
+- One drill by email every Monday morning, on the month's working. Practise it and send me what happened.
 
-Send your questions to zac@zacharylui.ca, and I answer them in the next class. You can also send one question a week by Instagram DM to @thezacharylui or by email, and get a voice memo back within seven days. Put SM at the start so I know it's yours, and leave out health details.
+Send your drill notes and questions to zac@zacharylui.ca, and I answer them in the next class. Put SM at the start so I know it's yours, and leave out health details.
 
 Each class trains a practice. No specific results are promised. Recordings and monographs are in the members' area, and your login is the email you join with.
 
@@ -98,7 +98,7 @@ Want to read before you join? [The Index is free](/free-index).
 
 ### What is The Secret Menu?
 
-A monthly membership in Chinese medicine as magick. You get one recorded class a month on one operation from the Index, a drill by email every Monday, and voice-memo answers within seven days, or one weekly recorded reply above 25 members. Every new monograph after garlic goes to members only.
+A monthly membership in Chinese medicine as magick. You get one recorded class a month on one operation from the Index, a drill by email every Monday, and your questions answered in the next class. Every new monograph after garlic goes to members only.
 
 ### Who is it for?
 
