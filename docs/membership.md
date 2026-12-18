@@ -12,7 +12,7 @@ card:
   title: The Secret Menu
   price: "$75 CAD a month + tax"
   lines:
-    - Yin and yang, then Ghost Palace, when you join
+    - Yin and yang, Ghost Palace and hand seals when you join
     - One new recorded class a month
     - Your question answered in class
     - Every new monograph
@@ -26,7 +26,7 @@ card:
 
 Sun Simiao's formulary lists thirteen ghost points. The first is right under your nose. Learn to work it on yourself, no needles.
 
-Two recorded classes when you join, then a new one every month. \$75 CAD a month + tax, shown at checkout. Cancel any time.
+Three recorded classes when you join, then a new one every month. \$75 CAD a month + tax, shown at checkout. Cancel any time.
 
 [Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
 
@@ -36,10 +36,11 @@ In The Secret Menu you work the rest of it in your own life, one operation at a 
 
 ## Where you start
 
-Two recorded classes are waiting when you join. Take them in this order.
+Three recorded classes are waiting when you join. Take them in this order.
 
 1. **Which Side of the Hill Are You On?** Yin and yang, before the textbook. Every point after this is built on it.
 2. **The Ghost Under Your Nose.** Ghost Palace (鬼宮), the first ghost point. You meditate on the point and map the state it holds, then you practise calling that state up.
+3. **Hand seals.** A map of the mudras, cut into five short lessons, with the Earth seal, Kūn (坤), worked through.
 
 The points come from Sun Simiao's formulary. The method of entering a state and mapping it comes from my master in magick, Andrieh Vitimus.
 
@@ -68,7 +69,7 @@ Each class trains a practice. No specific results are promised. Recordings and m
 
 - **Class 1, September 2026: Which Side of the Hill Are You On?** Yin and yang before the textbook. Opens the series **Before the Textbook**.
 - **Class 2, October 2026: Ghost Road 01, The Ghost Under Your Nose, 鬼宮 (Ghost Palace), with the primer.** The context for working the Thirteen Ghost Points from Sun Simiao's formulary.
-- **December 2026 class, December 14: a meta map of the mudras.** Worked through Kūn (坤), the Earth seal, at a member's request.
+- **December 2026 class: a meta map of the mudras.** Five short lessons, worked through Kūn (坤), the Earth seal, at a member's request.
 
 October opened the series **Walking the Ghost Road: The 13 Ghost Points of Sun Simiao**, one point at a time in Sun Simiao's order, between the classes members ask for, like December's. Each class gives the etymology of the point's name, maps the state it holds, and works that state for inner transformation.
 
