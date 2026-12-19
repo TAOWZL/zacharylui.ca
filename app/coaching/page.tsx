@@ -18,7 +18,13 @@ export const metadata: Metadata = {
     title: "Private Coaching | Zachary Lui",
     description: DESCRIPTION,
     url: "/coaching",
-    images: ["/images/zac-coaching.jpg"]
+    images: [{ url: "/images/og-coaching.jpg", width: 1200, height: 630 }]
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Private Coaching | Zachary Lui",
+    description: DESCRIPTION,
+    images: ["/images/og-coaching.jpg"]
   }
 };
 
