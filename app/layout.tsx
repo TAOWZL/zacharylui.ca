@@ -19,9 +19,8 @@ import { FooterNav, FooterDisclaimer } from "@/components/FooterBody";
 // cloud.umami.is to switch it on; empty means off. Events are sent to Umami.
 const UMAMI_WEBSITE_ID = "352369a4-0fbc-4fa1-b35c-1378ebc411bb";
 
-// Cookie-free page counts (GoatCounter), switched on Dec 6 2026. Runs alongside Umami;
-// empty means off.
-const GOATCOUNTER_CODE = "zacharylui";
+// GoatCounter is off: Zac chose Umami as the only analytics tool (Dec 6 2026). Empty means off.
+const GOATCOUNTER_CODE = "";
 
 // Fallback for any page that sets no description of its own.
 const SITE_DESCRIPTION =

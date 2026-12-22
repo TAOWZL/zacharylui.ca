@@ -33,7 +33,7 @@ export default function OperationsMap() {
               <span
                 aria-hidden="true"
                 className={`block min-h-[1.2em] whitespace-nowrap font-display text-2xl leading-tight min-[480px]:text-3xl ${
-                  op.status === "cut" ? "text-cinnabar-400" : op.status === "held" ? "text-zinc-500" : "text-cream-100"
+                  op.status === "cut" ? "text-[#f58c70]" : op.status === "held" ? "text-zinc-500" : "text-cream-100"
                 }`}
               >
                 {op.glyph || "?"}
@@ -47,7 +47,7 @@ export default function OperationsMap() {
                 {op.gloss ? <span className="block text-sm text-zinc-300 min-[480px]:text-base">{op.gloss}</span> : null}
                 {/* The six clinic tiles share one status, said once in the caption; only cut and held tiles carry a line. */}
                 {op.status !== "clinic" ? (
-                  <span className={`mt-1 block text-sm ${op.status === "cut" ? "text-cinnabar-400" : "text-zinc-400"}`}>
+                  <span className={`mt-1 block text-sm ${op.status === "cut" ? "text-[#f58c70]" : "text-zinc-400"}`}>
                     {STATUS[op.status]}
                   </span>
                 ) : null}
