@@ -37,7 +37,7 @@ People book me for a decision they can't settle, a question of timing, a situati
 
 [Book in Toronto →](https://wujixuan.janeapp.com/#/staff_member/1/treatment/63)
 
-Both buttons open my booking page on Jane. Terms are below, under Price and booking.
+Both buttons open my booking page on Jane with your reading already selected. Pick a time. Terms are below, under Price and booking.
 
 A mahjong set has 144 tiles. I read what's in front of me first, then the pattern the tiles make, then what you can do about it. You watch me do it, and you can stop me and ask why.
 

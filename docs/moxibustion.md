@@ -1,4 +1,5 @@
 ---
+redirect: /membership/
 title: Moxibustion
 description: Chinese Herbal Magick, moxibustion. Enrolment is closed.
 permalink: courses/moxibustion
