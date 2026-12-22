@@ -23,11 +23,11 @@ const STATUS = {
 
 export default function OperationsMap() {
   return (
-    <figure className="m-0">
-      <ol className="grid list-none grid-cols-1 gap-2 p-0 min-[480px]:auto-rows-fr min-[480px]:grid-cols-3 min-[480px]:gap-3">
+    <figure className="ops-map m-0">
+      <ol className="ops-grid grid list-none grid-cols-1 gap-2 p-0">
         {OPS.map((op) => {
           const inner = (
-            // Seal tiles: one per row on phones, three across from 480px.
+            // Seal tiles: one per row in a narrow column, three across once the column (not the window) has room. Sizes: .ops-grid in globals.css.
             <span className="block">
               <span className="flex items-baseline justify-between gap-2">
               <span
@@ -41,7 +41,7 @@ export default function OperationsMap() {
               <span className="text-sm tracking-[0.15em] text-gold-400">{op.n}</span>
               </span>
               <span className="block min-w-0">
-                <span className="block font-display text-base font-semibold leading-snug text-cream-100 [overflow-wrap:normal] [word-break:keep-all] min-[480px]:text-base lg:text-lg">
+                <span className="ops-name block font-display text-base font-semibold leading-snug text-cream-100 [overflow-wrap:normal] [word-break:keep-all] min-[480px]:text-base lg:text-lg">
                   {op.name}
                 </span>
                 {op.gloss ? <span className="block text-sm text-zinc-300 min-[480px]:text-base">{op.gloss}</span> : null}

@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import { isLaneZPath } from "@/lib/laneZ";
 
-const linkClass = "inline-flex min-h-[44px] max-w-full items-center [overflow-wrap:anywhere] text-zinc-300 visited:text-zinc-300 no-underline hover:text-cream-50";
+const linkClass = "inline-flex min-h-[44px] max-w-full items-center text-zinc-300 visited:text-zinc-300 no-underline hover:text-cream-50";
 
 const DEFAULT_LINKS: [string, string][] = [
   ["/acupuncture", "Acupuncture"],
@@ -35,7 +35,7 @@ export function FooterNav() {
   return (
     <nav aria-label="Footer" className="space-y-2">
       <p className="font-semibold text-zinc-100">{laneZ ? "Magick" : "Practice"}</p>
-      <ul className="grid grid-cols-2 gap-x-4 gap-y-1">
+      <ul className="grid grid-cols-2 gap-x-4 gap-y-1 max-[359px]:grid-cols-[auto_auto]">
         {links.map(([href, label]) => (
           <li key={href}>
             <a href={href} className={linkClass}>{label}</a>
