@@ -171,7 +171,7 @@ export default function HomePage() {
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/65" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book online</a>
           <a href="https://wujixuan.janeapp.com/#/staff_member/1/treatment/63" className="btn-buy-outline" data-umami-event="Reading click" data-umami-event-page="/">Book in Toronto</a>
         </div>
-        <p className="mb-0 mt-3 text-sm text-[#d9bf92]">Opens my booking page on Jane. One reschedule with 48 hours&apos; notice.</p>
+        <p className="mb-0 mt-3 text-sm text-[#d9bf92]">Opens my booking page on Jane with your reading already selected. Pick a time. One reschedule with 48 hours&apos; notice.</p>
           </div>
           <figure className="m-0 hidden border border-[#d4ad5f] p-1.5 lg:block">
             <img

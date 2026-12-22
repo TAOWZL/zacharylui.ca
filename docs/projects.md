@@ -1,4 +1,5 @@
 ---
+redirect: /about-this-book/
 noindex: true
 title: Projects
 description: Current and upcoming projects.

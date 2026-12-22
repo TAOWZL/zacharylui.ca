@@ -5,8 +5,10 @@ import { getAllDocs, getDocBySlug, inferDescription } from "@/lib/content";
 import { isLaneZPath } from "@/lib/laneZ";
 import RedirectTo from "@/components/RedirectTo";
 
-// Name of the site a clinic page forwards to.
+// Name of the page or site an old page forwards to.
 function redirectName(url: string): string {
+  if (url.startsWith("/membership")) return "The Secret Menu";
+  if (url.startsWith("/about-this-book")) return "the book";
   return url.includes("torontoqigong.ca") ? "Toronto Qigong" : "Wuji Xuan Life Wellness";
 }
 
