@@ -706,12 +706,45 @@ body:has(.lane-z) { overflow-x: clip; }
   .lane-z .content-shell :is(h2#how-a-reading-runs + ol, h2#price-and-booking + p + ul, h2#what-you-get + ul) { padding: 1.1rem 1rem 1.1rem 2.1rem; }
 }
 
+/* The operations grid sizes itself from its own column. The root font grows with the window while the
+   column stays near 700px, so rem type ran "Correspondence" into the next tile. */
+.ops-map { container-type: inline-size; }
+@container (min-width: 520px) {
+  .ops-map .ops-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 1.5cqi; }
+  .ops-map .ops-grid > li > * { padding: 2cqi; }
+  .ops-map .ops-grid [aria-hidden="true"] { font-size: 5.4cqi; }
+  .ops-map .ops-grid [aria-hidden="true"] + span { font-size: 2.8cqi; }
+  .ops-map .ops-grid .ops-name { font-size: 3.5cqi; }
+  .ops-map .ops-grid .ops-name ~ span { font-size: 3.1cqi; line-height: 1.4; }
+}
+/* /free-index list: same cause, same column, only past 1920px. */
+@media (min-width: 1921px) {
+  .index-ops { gap: 12px; }
+  .index-ops > li { gap: 10px; padding: 14px; }
+  .index-ops > li > span { font-size: 22px; }
+}
+
+/* /writing cards: a smaller summary than the body copy, so three lines say something. */
+.lane-z article.mx-auto p.card-summary { font-size: 1.05rem !important; }
+@media (max-width: 639px) { .lane-z article.mx-auto p.card-summary { font-size: 0.95rem !important; } }
+/* The thumbnail is sized in rem, so cap it or it takes half the card on wide screens. */
+.lane-z article.mx-auto a.group > .shrink-0 { max-width: 32%; }
+/* Lane Z buttons break between words, never inside one ("DIVI/NATION"). */
+.lane-z .button-link, .lane-z .btn-buy, .lane-z .btn-buy-outline, .lane-z .btn-primary, .lane-z .btn-secondary { overflow-wrap: normal; word-break: normal; }
+/* Narrow phones: tighter caps tracking and side padding so button labels hold one line. */
+@media (max-width: 419px) {
+  .lane-z .btn-buy, .lane-z .btn-buy-outline, .lane-z .btn-primary, .lane-z .btn-secondary, .lane-z .button-link {
+    letter-spacing: 0.1em; padding-left: 1rem; padding-right: 1rem;
+  }
+}
+
 /* Inner pages on desktop: the text keeps a reading measure and a sticky lacquer card
-   (plaque, price, terms, buttons) holds the right side of the room. Quotes become a lacquer band. */
+   (plaque, price, terms, buttons) holds the right side of the room. The card is sized in rem because the
+   root font grows with the window: a fixed px card let the button label spill out on wide screens. Quotes become a lacquer band. */
 .lane-z .lz-split { display: block; }
 .lane-z .lz-card { display: none; }
 @media (min-width: 1024px) {
-  .lane-z .lz-split { display: grid; grid-template-columns: minmax(0, 700px) 320px; gap: 3.5rem; justify-content: center; align-items: start; }
+  .lane-z .lz-split { display: grid; grid-template-columns: minmax(0, 700px) max(320px, 15rem); gap: 3.5rem; justify-content: center; align-items: start; }
   .lane-z .lz-split > .content-shell.prose { max-width: 720px !important; margin: 0; }
   .lane-z .lz-card {
     display: block; position: sticky; top: 2rem; margin-top: 2.5rem; padding: 1.75rem 1.5rem; text-align: center;
@@ -723,7 +756,7 @@ body:has(.lane-z) { overflow-x: clip; }
   .lane-z .lz-card .lz-card-price { font-family: "Bodoni Moda", serif; font-size: 1.15rem; color: var(--lz-cream); margin: 1rem 0 0.2rem; }
   .lane-z .lz-card ul { list-style: none; padding: 0; margin: 0.8rem 0 1.2rem; font-size: 0.8rem; color: #d9bf92; }
   .lane-z .lz-card li { padding: 0.35rem 0; border-top: 1px solid rgba(168, 132, 63, 0.35); }
-  .lane-z .lz-card a { display: flex; justify-content: center; width: 100%; margin-top: 0.6rem; font-size: 0.72rem; letter-spacing: 0.16em; padding: 0.75rem 0.5rem; white-space: nowrap; }
+  .lane-z .lz-card a { display: flex; justify-content: center; width: 100%; margin-top: 0.6rem; font-size: 0.72rem; letter-spacing: 0.16em; padding: 0.75rem 0.5rem; text-align: center; }
   .lane-z .content-shell.prose > blockquote {
     margin: 2.5rem 0; padding: 2rem 2.5rem; border: 1px solid var(--lz-gold2);
     background: var(--lz-lacquer); text-align: center; font-size: 1.5rem; line-height: 1.45;
@@ -737,6 +770,10 @@ body:has(.lane-z) { overflow-x: clip; }
 /* Tall reading photos: anchor the crop at the hat so the head is never clipped. */
 .lane-z .content-shell .content-image[src*="reading-spread"], .lane-z .content-shell .content-image[src*="reading-talk"] { object-position: center 8%; max-height: 760px; }
 .lane-z .content-shell .content-image[src*="ritual-back"] { object-position: center 15%; max-height: 760px; }
+/* Nav labels never wrap ("Secret Menu" broke onto two lines on phones when it was the current page). */
+.lane-z nav[aria-label="Main"] a, .lane-z nav[aria-label="Main"] summary { white-space: nowrap; }
+@media (max-width: 639px) { .lane-z nav[aria-label="Main"] a[aria-current="page"] { padding-left: 0.4rem !important; padding-right: 0.4rem !important; } }
+@media (max-width: 350px) { .lane-z nav[aria-label="Main"] a, .lane-z nav[aria-label="Main"] details summary { font-size: 11px !important; letter-spacing: 0.04em !important; } }
 
 /* /writing cards: a smaller summary than the body copy, so three lines say something. */
 .lane-z article.mx-auto p.card-summary { font-size: 1.05rem !important; }

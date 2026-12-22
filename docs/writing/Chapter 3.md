@@ -60,7 +60,7 @@ And the last five never needed a department at all. Three are in the canon from 
 
 ---
 
-**The Secret Menu Index.** One page. Everything the standardized curriculum dropped, renamed, or de-framed, and where each piece went. Free, by email. [Get it here.](https://zacharylui.ca/free-index?utm_source=book&utm_medium=ch3&utm_campaign=early)
+**The Secret Menu Index.** Four pages. Everything the standardized curriculum dropped, renamed, or de-framed, and where each piece went. Free, by email. [Get it here.](https://zacharylui.ca/free-index?utm_source=book&utm_medium=ch3&utm_campaign=early)
 
 ---
 
@@ -150,7 +150,7 @@ What I can put in front of you is the other thing, and it doesn't need my say-so
 
 ---
 
-**The Secret Menu Index.** One page. Everything the standardized curriculum dropped, renamed, or de-framed, and where each piece went. Free, by email. [Get it here.](https://zacharylui.ca/free-index?utm_source=book&utm_medium=ch3&utm_campaign=end)
+**The Secret Menu Index.** Four pages. Everything the standardized curriculum dropped, renamed, or de-framed, and where each piece went. Free, by email. [Get it here.](https://zacharylui.ca/free-index?utm_source=book&utm_medium=ch3&utm_campaign=end)
 
 **The Secret Menu.** The paid tier of this book. The free side argues that this medicine is magick. The paid side is where I stop arguing about it and start teaching the spiritual practice on its own terms. Ritual, cultivation and correspondence work. Michel Strickmann, in *Chinese Magical Medicine*, reconstructed what the operators did from the texts. This goes the other direction, from somebody doing it. The first class ran on September 28, on yin and yang, and every member gets it. [It's open, $75 CAD a month + tax.](https://zacharylui.ca/join) That rate is for the first 20 members, and it never goes up for you while you stay in. After 20, it goes up for people who come after that. Cancel and it's gone, and you'd come back at whatever the price is then. So the rate is for members, not for names on a list.
 
