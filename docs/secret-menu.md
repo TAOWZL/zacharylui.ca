@@ -48,7 +48,7 @@ Bring a decision to a reading: Mahjong tiles or tarot, read with mediumship, 60 
 
 ## The Secret Menu Index
 
-One page. Nine entries. Each one is something the tradition ran as standard practice, the year it was cut from the curriculum, and where it is restored, with two named sources under every entry. Read it once now. It reads differently after each lesson.
+Four pages. Nine entries. Each one is something the tradition ran as standard practice, the year it was cut from the curriculum, and where it is restored, with two named sources under every entry. Read it once now. It reads differently after each lesson.
 
 ## The sample monograph: garlic
 

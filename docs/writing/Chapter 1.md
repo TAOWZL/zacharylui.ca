@@ -76,7 +76,7 @@ So that's TCM, right? Is it enough to build a practice on? It is. It's what the 
 
 ---
 
-**The Secret Menu Index.** One page. Everything the standardized curriculum dropped, renamed, or de-framed, and where each piece went. Free, by email. [Get it here.](https://zacharylui.ca/free-index?utm_source=book&utm_medium=ch1&utm_campaign=early)
+**The Secret Menu Index.** Four pages. Everything the standardized curriculum dropped, renamed, or de-framed, and where each piece went. Free, by email. [Get it here.](https://zacharylui.ca/free-index?utm_source=book&utm_medium=ch1&utm_campaign=early)
 
 ---
 

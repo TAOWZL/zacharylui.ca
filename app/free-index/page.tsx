@@ -5,7 +5,7 @@ import IndexSignupForm from "@/components/IndexSignupForm";
 // Lane Z signup page: the Instagram bio, DM replies and group posts point here.
 
 const DESCRIPTION =
-  "The magick Chinese medicine ran as standard practice, in nine entries. Free, one page, two named sources under every entry.";
+  "The magick Chinese medicine ran as standard practice, in nine entries. Free, four pages, two named sources under every entry.";
 
 export const metadata: Metadata = {
   title: "The Secret Menu Index",
@@ -38,7 +38,7 @@ export default function FreeIndexPage() {
 
       <p className="kicker">The Secret Menu Index</p>
       <h1 className="display mt-2 text-[1.6rem] leading-tight text-zinc-50 sm:text-4xl">The magick Chinese medicine ran as standard practice, in nine entries.</h1>
-      <p className="mt-3 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">Free: one page, two named sources under every entry, and a 24-page monograph on garlic.</p>
+      <p className="mt-3 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">Free: four pages, two named sources under every entry, the thirteen ghost points in Sun Simiao’s own order, and a 24-page monograph on garlic.</p>
 
       <div className="mt-5">
         <IndexSignupForm id="top" />
@@ -85,7 +85,7 @@ export default function FreeIndexPage() {
           ))}
         </ol>
         <p className="mt-5 text-zinc-300">
-          One page. Each entry names where the operation sits in the classical record, with two named sources under it.
+          Four pages. Each entry names where the operation sits in the classical record, with two named sources under it.
           The garlic monograph comes with it: 24 pages on one herb, built on Chinese primary sources.
         </p>
       </section>
