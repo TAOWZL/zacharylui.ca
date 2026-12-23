@@ -64,7 +64,7 @@ I respond within one business day. For under-48-hour requests, write **URGENT** 
 
 Payment is required in advance to confirm the appointment. Once we agree on date, time, and tier, I send payment details for an e-transfer; payment in full secures your booking. Appointments are not held until payment is received.
 
-Cancellations more than seven days before the appointment receive a full refund. Cancellations within seven days are non-refundable but can be rescheduled once within ninety days, subject to availability.
+Payment is non-refundable once your appointment is confirmed. You can reschedule once within ninety days, subject to availability. If I have to cancel, you choose a new date or a full refund.
 
 ## What I bring to this work
 
