@@ -17,15 +17,17 @@ If you want a ceremony beyond the signing, scroll down. Most couples don't.
 
 ## The signing
 
-**$297 + HST. Twenty minutes. At the studio.**
+**$297. Twenty minutes. At the studio.**
 
 You bring: your valid Ontario marriage licence, government photo ID for both partners, and two witnesses. The licence has to be issued before we meet, valid within ninety days of issue, from any municipality in Ontario.
 
 I read the legally required statements, you sign, your witnesses sign, I sign, the licence goes in the mail to the Office of the Registrar General the same day. You're married.
 
-If you don't have witnesses, I can provide two for an additional $50 + HST. Tell me when you book.
+If you don't have witnesses, I can provide two for an additional $50. Tell me when you book.
 
-**Same-day or next-day signing: $497 + HST.** Subject to availability around my clinical and teaching schedule. The surcharge applies to ceremonies booked for under forty-eight hours from inquiry.
+**Weekend appointments: add $100.** This applies to signings on Saturdays and Sundays.
+
+**Same-day or next-day signing: $497.** Subject to availability around my clinical and teaching schedule. The surcharge applies to ceremonies booked for under forty-eight hours from inquiry.
 
 ## Why couples come for the signing
 
@@ -40,11 +42,11 @@ I don't ask why. The licence is the only document that matters for the signing.
 
 ## If you want more than the signing
 
-**Brief ceremony: $497 + HST. Forty-five minutes.** The legal signing plus vows you write or I write, ring exchange if you want one, and a small amount of personalization. Still at the studio. Up to six guests including the two witnesses.
+**Brief ceremony: $497. Forty-five minutes.** The legal signing plus vows you write or I write, ring exchange if you want one, and a small amount of personalization. Still at the studio. Up to six guests including the two witnesses.
 
-**Custom ceremony: $997 + HST and up.** Full consultation, ceremony writing, rehearsal optional. My specialty is Chinese ceremony (tea ceremony, ancestor acknowledgment, and traditional ritual elements) with Cantonese cultural literacy. I also officiate Pagan, interfaith, and other spiritual ceremonies depending on what the couple needs, drawing on my training as a magician. Ceremonies are conducted in English; I can incorporate Chinese cultural and ritual elements where the family asks for them. The studio holds approximately twenty guests comfortably; the ceremony fee scales with scope rather than headcount.
+**Custom ceremony: $997 and up.** Full consultation, ceremony writing, rehearsal optional. My specialty is Chinese ceremony (tea ceremony, ancestor acknowledgment, and traditional ritual elements) with Cantonese cultural literacy. I also officiate Pagan, interfaith, and other spiritual ceremonies depending on what the couple needs, drawing on my training as a magician. Ceremonies are conducted in English; I can incorporate Chinese cultural and ritual elements where the family asks for them. The studio holds approximately twenty guests comfortably; the ceremony fee scales with scope rather than headcount.
 
-A $200 + HST urgency surcharge applies to brief or custom ceremonies booked for under forty-eight hours from inquiry, subject to availability.
+A $200 urgency surcharge applies to brief or custom ceremonies booked for under forty-eight hours from inquiry, subject to availability.
 
 ## Booking
 
@@ -60,7 +62,7 @@ I respond within one business day. For under-48-hour requests, write **URGENT** 
 
 ## Payment
 
-Payment is required in advance to confirm the appointment. Once we agree on date, time, and tier, I send a Stripe invoice from Wuji Xuan Life Wellness, my practice; payment in full secures your booking. Appointments are not held until payment is received.
+Payment is required in advance to confirm the appointment. Once we agree on date, time, and tier, I send payment details for an e-transfer; payment in full secures your booking. Appointments are not held until payment is received.
 
 Cancellations more than seven days before the appointment receive a full refund. Cancellations within seven days are non-refundable but can be rescheduled once within ninety days, subject to availability.
 
