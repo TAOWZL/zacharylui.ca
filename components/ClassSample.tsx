@@ -28,7 +28,7 @@ export default function ClassSample() {
         <track kind="captions" src="/videos/kun-class-sample.vtt" srcLang="en" label="English" />
       </video>
       <figcaption className="mt-3 text-base leading-relaxed text-[#d9bf92]">
-        From the Hand Seals class, uncut. 2 min 24 s. The narration is an AI version of my voice.
+        From the Hand Seals class, uncut. 2 min 24 s.
       </figcaption>
     </figure>
   );
