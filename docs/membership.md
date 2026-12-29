@@ -28,29 +28,35 @@ Sun Simiao's formulary lists thirteen ghost points. The first is right under you
 
 Three recorded classes when you join, then a new one every month. \$75 CAD a month + tax, shown at checkout. Cancel any time.
 
-[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
+[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
+
+## Watch part of a class
+
+This is the Earth seal, Kūn (坤). First the map, then the five senses. The rest of the class puts that state on your hand and trains you to call it up.
+
+CLASS_SAMPLE_VIDEO
+
+[Join The Secret Menu →](https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu)
+
+## Why it exists
 
 You say qi, shen and the five phases all day. Ask how they work and the explanation hits a floor, somewhere around the year the textbook was written.
 
 In The Secret Menu you work the rest of it in your own life, one operation at a time, with me.
 
-## Where you start
-
-Three recorded classes are waiting when you join. Take them in this order.
-
-1. **Which Side of the Hill Are You On?** Yin and yang, before the textbook. Every point after this is built on it.
-2. **The Ghost Under Your Nose.** Ghost Palace (鬼宮), the first ghost point. You meditate on the point and map the state it holds, then you practise calling that state up.
-3. **Hand seals.** A map of the mudras, cut into five short lessons, with the Earth seal, Kūn (坤), worked through.
-
-The points come from Sun Simiao's formulary. The method of entering a state and mapping it comes from my master in magick, Andrieh Vitimus.
-
 ![Zachary Lui in a red robe and cap, explaining a mahjong spread](/images/lane-z/reading-talk.webp)
 
+## Three classes when you join
+
+Take them in this order.
+
+1. **Which Side of the Hill Are You On?** (September 2026) Yin and yang, before the textbook. Every point after this is built on it.
+2. **Ghost Road 01, The Ghost Under Your Nose.** (October 2026) Ghost Palace (鬼宮), the first ghost point, with the primer. You meditate on the point and map the state it holds, then you practise calling that state up.
+3. **Hand seals.** (December 2026) A map of the mudras, cut into five short lessons, with the Earth seal, Kūn (坤), worked through at a member's request.
+
+Ghost Road takes the thirteen points one at a time, in Sun Simiao's order, between the classes members ask for. The points come from his formulary. The method of entering a state and mapping it comes from my master in magick, Andrieh Vitimus.
+
 New to this and not a practitioner? Start with [a reading](/divination).
-
-No refunds for change of mind. If a month's class is not released within 30 days after that month ends, that month's charge is refunded. [Full terms](/terms).
-
-Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout page and your card statement.
 
 ## What you get
 
@@ -63,16 +69,6 @@ Payments are processed by Wuji Xuan Life Wellness Ltd. It shows on the checkout 
 The classes are recorded, so you take them on your own time. Send your questions to zac@zacharylui.ca, and I answer them. Put SM at the start so I know it's yours, and leave out health details.
 
 Each class trains a practice. No specific results are promised. Recordings and monographs are in the members' area, and your login is the email you join with.
-
-## In the library
-
-- **Class 1, September 2026: Which Side of the Hill Are You On?** Yin and yang before the textbook. Opens the series **Before the Textbook**.
-- **Class 2, October 2026: Ghost Road 01, The Ghost Under Your Nose, 鬼宮 (Ghost Palace), with the primer.** The context for working the Thirteen Ghost Points from Sun Simiao's formulary.
-- **December 2026 class: a meta map of the mudras.** Five short lessons, worked through Kūn (坤), the Earth seal, at a member's request.
-
-October opened the series **Walking the Ghost Road: The 13 Ghost Points of Sun Simiao**, one point at a time in Sun Simiao's order, between the classes members ask for, like December's. Each class gives the etymology of the point's name, maps the state it holds, and works that state for inner transformation.
-
-The library grows by one class every month.
 
 ## What the classes work
 
@@ -95,6 +91,8 @@ LINEAGE_CHART_DIAGRAM
 ## The rate
 
 The first 20 members at \$75 keep that rate for as long as they stay subscribed. After 20, the price goes up for new members, and checkout shows it before you pay.
+
+No refunds for change of mind. If a month's class is not released within 30 days after that month ends, that month's charge is refunded.
 
 To cancel, email zac@zacharylui.ca from the address you joined with, and every future charge stops. [Full terms](/terms).
 
@@ -127,4 +125,3 @@ Email zac@zacharylui.ca from the address you joined with, and every future charg
 No. The Secret Menu is spiritual and educational work for your own use, and subscribing creates no practitioner-patient relationship.
 
 *This is education and energy practice, for your own use, not medical treatment or diagnosis. Nothing here replaces care from your doctor. No specific results are promised.*
-

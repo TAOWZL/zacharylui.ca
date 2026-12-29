@@ -42,7 +42,7 @@ const OFFERS: Offer[] = [
   {
     kicker: "Membership",
     name: "The Secret Menu",
-    body: "One recorded class a month, also cut into short chunks, and each one trains a working. December's class, on December 14, opens a meta map of the mudras, worked through Kūn (坤), the Earth seal. Email me your questions, and I answer them.",
+    body: "One recorded class a month, also cut into short chunks, and each one trains a working. December's class is a meta map of the mudras, worked through Kūn (坤), the Earth seal. Email me your questions, and I answer them.",
     detail: "$75 CAD a month + tax. The first 20 members keep that rate. Cancel any time.",
     cta: "Join The Secret Menu",
     href: "https://6a86-zac.systeme.io/join-secret-menu?utm_source=zacharylui.ca&utm_medium=site&utm_campaign=secret-menu",

@@ -1,6 +1,7 @@
 import NewsletterSignup from './NewsletterSignup';
 import OperationsMap from './OperationsMap';
 import LineageChart from './LineageChart';
+import ClassSample from './ClassSample';
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
@@ -144,7 +145,7 @@ export function MarkdownPage({ doc }: Props) {
             h6: ({ children, id }) => (
               <h6 id={id} className="heading-6">{children}</h6>
             ),
-            // A paragraph that is exactly OPERATIONS_MAP_DIAGRAM or LINEAGE_CHART_DIAGRAM renders that diagram.
+            // A paragraph that is exactly OPERATIONS_MAP_DIAGRAM, LINEAGE_CHART_DIAGRAM or CLASS_SAMPLE_VIDEO renders that block.
             p: ({ children }) =>
               children === "OPERATIONS_MAP_DIAGRAM" ? (
                 <div className="my-8 not-prose">
@@ -153,6 +154,10 @@ export function MarkdownPage({ doc }: Props) {
               ) : children === "LINEAGE_CHART_DIAGRAM" ? (
                 <div className="my-8 not-prose">
                   <LineageChart />
+                </div>
+              ) : children === "CLASS_SAMPLE_VIDEO" ? (
+                <div className="my-8 not-prose">
+                  <ClassSample />
                 </div>
               ) : (
                 <p className="para">{children}</p>
