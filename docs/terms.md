@@ -5,7 +5,7 @@ permalink: terms
 ---
 # Terms: The Secret Menu
 
-Last updated December 18, 2026.
+Last updated December 29, 2026.
 
 ## Who sells it
 
@@ -15,18 +15,17 @@ The Secret Menu is taught by Zachary Lui.
 
 ## What you get
 
-- One recorded class a month, about one hour, on an operation from the Secret Menu Index.
-- Questions and drill notes you send by email, answered in the next class.
+- One recorded class a month, about one hour, on an operation from the Secret Menu Index. There are no live classes.
+- Questions you send by email, answered by Zachary Lui.
 - The recording of each class, available while you stay subscribed.
 - Every new monograph after the free garlic monograph, available while you stay subscribed.
 - A short self-check at the end of each class, against the sources.
-- One drill each Monday on the month's working, sent by email, except announced breaks.
 
 Do not send health information. Answers cover the class material. They aren't advice on your health or anyone's case.
 
 Recordings and monographs are in the members' area on Systeme, the platform that runs the membership. Your login is the email you joined with. Each class is named for a calendar month. A class is released when it is in the members' area and members have been emailed. If a month's class is not released within 30 days after the end of that month, we refund, without you asking and within 15 days, the charge that covers the last day of that month, including HST, to the card you paid with. This applies to everyone subscribed on the last day of that month, including anyone who cancelled during that month.
 
-If we reduce or replace anything listed under What you get, current members get at least 30 days' notice by email. The notice says what changes and the date it starts. A change never applies to you before that date and never changes the price you locked. If you cancel before that date, any charge for a period that starts on or after that date is refunded in full. The Monday drill added on November 27, 2026 applies to members who joined before that date from December 28, 2026. Through January 17, 2027, members who joined before this change was posted here can also send one drill reply and one question a week, by email or by Instagram direct message to @thezacharylui, and get a voice memo back within seven days, except announced breaks. For members who joined before November 27, 2026, this starts December 28, 2026. From January 18, 2027, drill notes and questions are answered in the next class for everyone.
+If we reduce or replace anything listed under What you get, current members get at least 30 days' notice by email. The notice says what changes and the date it starts. A change never applies to you before that date and never changes the price you locked. If you cancel before that date, any charge for a period that starts on or after that date is refunded in full. The Monday drill was removed from What you get on December 29, 2026. Members who joined before this change was posted here keep the Monday drill, and answers in the next class to the drill notes and questions they email, through January 31, 2027, except announced breaks. Through January 17, 2027, members who joined before December 19, 2026 can also send one drill reply and one question a week, by email or by Instagram direct message to @thezacharylui, and get a voice memo back within seven days, except announced breaks. From February 1, 2027, What you get above applies to everyone.
 
 Recordings and monographs are for your personal use. Do not share, resell or repost them.
 
@@ -56,7 +55,7 @@ After you join, you get an email with a copy of these terms and a separate email
 
 ## Privacy
 
-Your name, email and payment details are used to run your membership and send membership emails. Payment details are handled by Stripe and are not stored by Wuji Xuan Life Wellness Ltd. Stripe and Systeme, which runs the checkout and the members' area, may store and process data outside Canada. Your details are not sold or shared for marketing. Questions and drill notes you email are used to answer them in class. Drills and questions you send through Instagram, and the voice memo replies there, are handled by Meta, which may store and process them outside Canada. Your name is left out of the recording unless you say it can be used. Classes recorded live on Zoom before November 2026 may include the voice or image of members who spoke or turned their camera on; email zac@zacharylui.ca to have yours removed. Email zac@zacharylui.ca to see or correct what is held about you, or to have it deleted when you leave.
+Your name, email and payment details are used to run your membership and send membership emails. Payment details are handled by Stripe and are not stored by Wuji Xuan Life Wellness Ltd. Stripe and Systeme, which runs the checkout and the members' area, may store and process data outside Canada. Your details are not sold or shared for marketing. Questions and drill notes you email are used to answer them. Drills and questions you send through Instagram, and the voice memo replies there, are handled by Meta, which may store and process them outside Canada. Your name is left out of the recording unless you say it can be used. Classes recorded live on Zoom before November 2026 may include the voice or image of members who spoke or turned their camera on; email zac@zacharylui.ca to have yours removed. Email zac@zacharylui.ca to see or correct what is held about you, or to have it deleted when you leave.
 
 ## Scope
 
