@@ -105,7 +105,7 @@ export default function WatchPage() {
       <section className="offer-card-paper mt-16">
         <h2 className="font-display text-3xl font-semibold text-charcoal-950">Work it with me</h2>
         <p className="mt-3 text-lg leading-relaxed text-charcoal-950">
-          One recorded class a month, questions answered in the next class, every monograph after garlic. $75 CAD a month + tax.
+          One recorded class a month, your questions answered, every monograph after garlic. $75 CAD a month + tax.
           Cancel any time.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">

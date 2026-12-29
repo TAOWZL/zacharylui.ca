@@ -22,9 +22,7 @@ December 14 opens a meta map of the mudras. A member asked for Spleen qi deficie
 
 Each class closes with a short self-check against the sources, so you can see where you are.
 
-Every Monday morning one drill on the month's working arrives by email. Practise it through the week, then email me what happened at zac@zacharylui.ca. Put SM at the start so I know it's yours. Leave out health details.
-
-Questions work the same way, and I answer them in the next class.
+Send your questions to zac@zacharylui.ca, and I answer them. Put SM at the start so I know it's yours. Leave out health details.
 
 Each class trains a practice. No specific results are promised.
 
